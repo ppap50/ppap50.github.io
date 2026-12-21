@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國二上英文 闖關</title>
+<meta name="claude:search" content="國中二年級上學期英文（翰林版）按課練習：天氣、感冒、過去進行式、不定詞與動名詞、未來式與花費、問路。每題有兩個提示和解釋。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+/* 設計：靛墨藍灰紙面，朝代時間軸當作視覺主線，答對用玉綠，答錯用磚橙 */
+:root{
+  --paper:#e9edf0;--card:#f8fafb;--ink:#1c2733;--mute:#58677a;--line:#c5ced8;
+  --indigo:#2c4a7a;--on:#ffffff;--ok:#1f7a5c;--okbg:#d8efe6;--bad:#a8431f;--badbg:#f6e0d6;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 var(--sans)}
+button,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+h1{font:900 clamp(28px,7vw,42px)/1.2 var(--serif);margin:8px 0 4px;letter-spacing:.04em}
+.sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+.ribbon{display:flex;align-items:center;overflow-x:auto;padding:14px 4px 10px;margin:0 0 18px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.ribbon span{position:relative;flex:0 0 auto;padding:0 12px;font:600 15px var(--serif);white-space:nowrap}
+.ribbon span::after{content:"";position:absolute;right:-1px;top:50%;width:2px;height:12px;margin-top:-6px;background:var(--line)}
+.ribbon span:last-child::after{display:none}
+.ribbon .on{color:var(--indigo)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px}
+.panel[hidden]{display:none}
+h2{font:900 24px/1.3 var(--serif);margin:0 0 4px}
+h3{font:600 15px var(--serif);color:var(--mute);letter-spacing:.1em;margin:18px 0 6px}
+.hint{color:var(--mute);margin:0 0 16px;font-size:15px}
+.btn{padding:10px 20px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--indigo)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn:focus-visible,.opt:focus-visible,.chc:focus-visible,.inp:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 4px}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:12px 0 4px}
+.chc{text-align:left;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--paper);cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.chc:hover{border-color:var(--indigo)}
+.chc .no{font:700 13px var(--serif);color:var(--mute);letter-spacing:.1em}
+.chc .nm{font:600 18px/1.4 var(--serif)}
+.chc .bs{font-size:14px;color:var(--mute)}
+.chc .bs b{color:var(--ink)}
+.chc.done{border-color:var(--ok)}
+.one{font:600 19px/1.6 var(--serif);margin:6px 0 4px;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper)}
+.pl{margin:0;padding-left:1.2em}
+.pl li{margin:4px 0}
+.mm{margin:0;padding-left:1.2em;color:var(--ok);font-weight:500}
+.mm li{margin:4px 0}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:0 0 12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--indigo);transition:width .3s}
+.qno{font:600 14px var(--serif);color:var(--mute);letter-spacing:.08em}
+.q{font:600 20px/1.6 var(--serif);margin:4px 0 14px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{text-align:left;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--indigo)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.fillrow{display:flex;gap:8px;flex-wrap:wrap}
+.inp{flex:1 1 180px;min-width:0;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);font-size:18px}
+.inp.ok{border-color:var(--ok);background:var(--okbg)}
+.inp.bad{border-color:var(--bad);background:var(--badbg)}
+.fb{margin:14px 0 0}
+.fb[hidden]{display:none}
+.verdict{font:900 20px var(--serif);margin:0 0 4px}
+.verdict.ok{color:var(--ok)}
+.verdict.bad{color:var(--bad)}
+.ans{margin:0 0 10px;font-weight:700}
+.blk{margin:8px 0 0;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper);font-size:16px}
+.blk b{display:block;font:600 13px var(--serif);letter-spacing:.12em;color:var(--mute);margin-bottom:2px}
+.blk.m{border-left-color:var(--ok)}
+.blk.t{border-left-color:var(--bad)}
+.score{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.score li{padding:2px 10px;border:1px solid var(--line);border-radius:99px}
+.end{text-align:center;padding:6px 0 0}
+.end .big{font:900 52px var(--serif);color:var(--indigo);margin:0}
+.miss{text-align:left;margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.miss li{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.miss .mq{font-weight:700;margin:0 0 4px}
+.miss .ma{color:var(--ok);font-weight:700;margin:0 0 4px}
+.note{margin:18px 0 0;font-size:13.5px;color:var(--mute)}
+@media (max-width:520px){.panel{padding:16px 14px}}
+
+.wl{margin:0;padding:0}
+.note2{margin:6px 0 0;font-size:13.5px;color:var(--mute)}
+.btn.sm{padding:8px 14px;font-size:15px}
+.actions .grow{flex:1}
+
+.blk{white-space:pre-line;line-height:1.9}
+.rem{margin:0 0 12px;padding:10px 14px;border-radius:10px;background:var(--badbg);color:var(--ink);font-size:15px;line-height:1.7}
+.rem b{color:var(--bad)}
+.hbox{margin:14px 0 0}
+.hrow{display:flex;gap:8px;flex-wrap:wrap}
+#htxt .blk b{color:var(--indigo)}
+.guess{margin:12px 0 0;padding:12px 14px;border:2px dashed var(--line);border-radius:10px}
+.guess p{margin:0 0 8px;font-weight:700}
+.guess .gm{font-weight:500;color:var(--mute);margin:8px 0 0}
+</style>
+
+<main class="wrap">
+  <h1>國二上英文 闖關</h1>
+  <p class="sub">翰林版 八年級上學期，六課各自練習。每題有提示 1、提示 2，答完有一步一步的解釋。題目是依各課文法原創的，不是歷年原題，也不是課本內容。</p>
+
+  <section class="panel" id="home">
+    <h2>選一課開始</h2>
+    <p class="hint">先點課名看重點，再開始練習。答對答錯都會告訴你怎麼想、怎麼記。</p>
+    <div class="chs" id="chs"></div>
+    <div class="actions"><button class="btn" id="wb" disabled>錯題本</button><button class="btn ghost" id="wl" disabled>看錯題清單</button><button class="btn ghost" id="mix">全部混合挑戰（隨機 12 題）</button></div>
+    <p class="note" id="mixBest"></p>
+  </section>
+
+  <section class="panel" id="chap" hidden>
+    <p class="qno" id="cNo"></p>
+    <h2 id="cName"></h2>
+    <p class="one" id="cOne"></p>
+    <h3>重點</h3>
+    <ul class="pl" id="cPts"></ul>
+    <h3>口訣</h3>
+    <ul class="mm" id="cMem"></ul>
+    <div class="actions">
+      <button class="btn" id="cGo">開始練習</button>
+      <button class="btn ghost" id="cBack">回課列表</button>
+    </div>
+  </section>
+
+  <section class="panel" id="play" hidden>
+    <ul class="score" aria-label="戰績">
+      <li>答對 <b id="sOk">0</b></li>
+      <li>答錯 <b id="sBad">0</b></li>
+    </ul>
+    <div class="bar" aria-hidden="true"><i id="pBar" style="width:0%"></i></div>
+    <p class="rem"><b>不會就不要猜。</b>先按「提示 1」「提示 2」。還是不會，就按「我不會，看解釋」。就算猜對了，也要把下面的解釋看完，知道為什麼才算會。</p>
+    <p class="qno" id="qNo"></p>
+    <p class="q" id="qText"></p>
+    <div id="qBody"></div>
+    <div class="fb" id="fb" hidden aria-live="polite"></div>
+    <div class="actions"><button class="btn ghost" id="prevBtn" hidden>上一題</button><button class="btn" id="nextBtn" hidden>下一題</button><button class="btn ghost sm" id="quitBtn">回首頁</button></div>
+  </section>
+
+  <section class="panel" id="wlp" hidden>
+    <h2>錯題清單</h2>
+    <p class="hint">這裡是你答錯、還沒答對過的題。再答對一次，就會從清單拿掉。紀錄存在這個瀏覽器裡。</p>
+    <div id="wlBody"></div>
+    <div class="actions"><button class="btn" id="wlGo">練習這些錯題</button><button class="btn ghost" id="wlBack">回首頁</button><button class="btn ghost sm" id="wlClr">清除全部紀錄</button></div>
+  </section>
+
+  <section class="panel" id="end" hidden>
+    <div class="end">
+      <h2 id="eTitle">完成</h2>
+      <p class="big" id="eScore">0/0</p>
+      <p class="hint" id="eMsg"></p>
+    </div>
+    <div id="eMiss"></div>
+    <div class="actions" style="justify-content:center">
+      <button class="btn" id="eWrong" hidden>只練錯的題</button>
+      <button class="btn ghost" id="eAgain">再玩一次</button>
+      <button class="btn ghost" id="eHome">回課列表</button>
+    </div>
+  </section>
+</main>
+
+<script>
+/* 題庫：選擇題 o 的第一個選項是正確答案（顯示時會打亂）；填空題 t:'f'，a 是可接受的答案 */
+var CH=[{"name": "Lesson 1　It Rained a Lot Yesterday", "one": "主題是天氣和季節。要會問「昨天天氣怎麼樣」，也要會把 rain、snow 當動詞或名詞用。", "pts": ["問天氣：How was the weather yesterday?　回答：It was sunny / cloudy / rainy / windy / snowy.", "天氣形容詞：sunny 晴、cloudy 多雲、rainy 下雨的、windy 有風、snowy 下雪的、foggy 有霧、stormy 有暴風雨。", "rain、snow 可以當動詞：It rained a lot yesterday.（昨天下很多雨）", "rain、snow 也可以當名詞：There was a lot of rain.（有很多雨）", "過去的事：be 動詞用 was / were，一般動詞加 -ed。", "四季：spring 春、summer 夏、fall（也叫 autumn）秋、winter 冬。"], "mem": ["昨天(yesterday)→過去式：was / rained。", "a lot of 後面接名詞：a lot of rain。", "be 動詞後面接形容詞：It is rainy。"], "qs": [{"q": "How ___ the weather in Australia yesterday?", "o": ["was", "is", "were", "does"], "h1": "看句子裡的 yesterday，那是「昨天」，已經過去了。", "h2": "weather 是「一個天氣」，算單數。過去式的 be 動詞，單數用哪一個？", "tip": "答案：was\n\n為什麼？一步一步想：\n① yesterday 是「昨天」，所以要用過去式。\n② 問天氣用 be 動詞：How was the weather？\n③ weather 是單數，過去式單數用 was。\n④ is 是現在；were 是給 you 或很多個用的；does 放在這裡不通順。", "mem": "昨天→was（單數）／were（you、複數）。", "trap": "常見錯誤：看到 How 就選 does。How was 才是問「怎麼樣」。"}, {"q": "It ___ a lot yesterday.", "o": ["rained", "rains", "rain", "raining"], "h1": "yesterday 代表過去。這裡的 It 後面要接一個「動詞」。", "h2": "rain 當動詞，過去式怎麼變？規則動詞直接加 -ed。", "tip": "答案：rained\n\n為什麼？\n① 句子裡有 yesterday（昨天），要用過去式。\n② rain 是規則動詞，過去式加 -ed → rained。\n③ rains 是現在式；rain 是原形；raining 前面少了 was，不能單獨用。\n\n整句意思：昨天下了很多雨。", "mem": "昨天+動詞→加 ed：rain→rained，snow→snowed。"}, {"q": "There was a lot of ___ in Taipei last week.", "o": ["rain", "rained", "rainy", "raining"], "h1": "a lot of 後面要放「名詞」，不是動詞。", "h2": "哪一個 rain 是「雨」這個東西（名詞）？", "tip": "答案：rain\n\n為什麼？\n① a lot of（很多）後面要接名詞。\n② rain 當名詞，意思是「雨」，所以 a lot of rain = 很多雨。\n③ rained 是動詞；rainy 是形容詞（下雨的）；raining 是動詞變化。\n\n小技巧：There was a lot of 的後面，就像買東西裝進袋子，要裝「名詞」。", "mem": "a lot of + 名詞。rain（名詞）= 雨，rainy（形容詞）= 下雨的。", "trap": "常見錯誤：看到 a lot of 就選 rained。"}, {"q": "The weather is ___ today. Please take your umbrella.", "o": ["rainy", "rain", "rains", "rained"], "h1": "「The weather is ...」要用來形容天氣怎麼樣。", "h2": "is 後面要接形容詞。哪一個字是「下雨的」？", "tip": "答案：rainy\n\n為什麼？\n① The weather is ... 是在說天氣的樣子。\n② is 後面要放形容詞（描述的字）。\n③ rain 加 y 變成 rainy，意思是「下雨的」。\n④ 提示：後面說要帶傘，所以是下雨的天氣。\n\n同樣的變化：sun→sunny、cloud→cloudy、wind→windy、snow→snowy、fog→foggy。", "mem": "名詞+y＝形容詞：rain→rainy，sun→sunny。"}, {"q": "The mountain is ___ in winter.", "o": ["snowy", "snow", "snows", "snowed"], "h1": "is 後面要放形容詞。", "h2": "snow（雪）加上 y，變成「下雪的／有雪的」。", "tip": "答案：snowy\n\n為什麼？\n① The mountain is ... 後面要放形容詞。\n② snow 是名詞（雪）；snows、snowed 是動詞。\n③ snow + y = snowy，意思是「下雪的、有雪的」。\n\n整句意思：山上冬天是下雪的。", "mem": "be 動詞(is/was)後面→形容詞。"}, {"q": "A: How was the weather in Seoul last week?　B: ___", "o": ["It was cold and snowy.", "It is cold and snowy.", "It was a cold and snowy.", "They were cold and snowy."], "h1": "問題問的是「上星期」，所以回答也要用過去式。", "h2": "天氣的主詞用 It。cold and snowy 後面沒有名詞，不能加 a。", "tip": "答案：It was cold and snowy.\n\n為什麼？\n① last week（上星期）→ 過去式 was。\n② 回答天氣，主詞用 It。\n③ cold 和 snowy 都是形容詞，後面沒有名詞，前面不能加 a。\n④ is 是現在；They were 主詞不對。\n\n整句意思：又冷又下雪。", "mem": "問 How was...？答 It was + 形容詞。"}, {"q": "Another word for \"fall\" (秋天) is ___.", "o": ["autumn", "spring", "summer", "winter"], "h1": "fall 是「秋天」。哪一個字也是秋天？", "h2": "spring 春、summer 夏、winter 冬，只剩一個。", "tip": "答案：autumn\n\n為什麼？\n① fall 是「秋天」，美國人常這樣說。\n② autumn 也是「秋天」，英國人常這樣說，意思一樣。\n③ spring 是春天；summer 是夏天；winter 是冬天。\n\n記法：春夏秋冬 = spring、summer、fall（autumn）、winter。", "mem": "秋天有兩個字：fall = autumn。"}, {"q": "It rained for three days. The river was too high, so the school closed. Why did the school close?", "o": ["Because the river was too high.", "Because it was sunny.", "Because it snowed.", "Because the students were sick."], "h1": "找句子裡 so（所以）。so 前面是「原因」。", "h2": "原因在 so 的前面：The river was too high。", "tip": "答案：Because the river was too high.\n\n為什麼？\n① so 的意思是「所以」。\n② so 前面是原因，後面是結果。\n③ 原因：河水太高了。結果：學校停課。\n④ 文章沒有說 sunny、snowed、生病，不能亂猜。\n\n這種文章叫「問題→解決」：先看問題，再看怎麼處理。", "mem": "原因 so 結果。"}]}, {"name": "Lesson 2　Why Didn't You See a Doctor?", "one": "主題是感冒照護。學會問「為什麼」並回答，還要會用 give、send 這類「給」的動詞。", "pts": ["Why 開頭的問句，要用 Because 回答：Why didn't you go to school? Because I had a fever.", "because（因為）接原因；so（所以）接結果。", "授與動詞：give、send、show、tell、teach、bring、lend 後面可以接「人＋東西」：Mom gave me some medicine.", "也可以改成「東西 to 人」：Mom gave some medicine to me.", "buy、make、cook 要用 for：Dad bought a bike for me.", "感冒用字：cold 感冒、fever 發燒、cough 咳嗽、sore throat 喉嚨痛、runny nose 流鼻水、take medicine 吃藥、see a doctor 看醫生。"], "mem": ["Why → Because。", "because 後面是原因；so 後面是結果。", "give 人 東西；buy 要用 for。"], "qs": [{"q": "A: Why didn't you go to school yesterday?　B: ___ I had a fever.", "o": ["Because", "So", "But", "Or"], "h1": "問句開頭是 Why（為什麼）。", "h2": "Why 的問題要回答「原因」，哪一個字是「因為」？", "tip": "答案：Because\n\n為什麼？\n① Why 是問「原因」。\n② 回答原因，要用 Because（因為）。\n③ So 是「所以」，But 是「但是」，Or 是「或者」，意思都不對。\n\n整句意思：因為我發燒了。", "mem": "Why → Because。"}, {"q": "Mom gave ___ some medicine.", "o": ["me", "I", "my", "mine"], "h1": "gave 是 give 的過去式，後面要接「人」。", "h2": "「我」放在動詞後面當被給的人，要用哪一個字？（I 變成什麼？）", "tip": "答案：me\n\n為什麼？\n① Mom gave ___ some medicine = 媽媽給「我」一些藥。\n② 「我」在動詞後面，要用受格 me。\n③ I 是主詞（放句子最前面）；my 是「我的」；mine 是「我的東西」。\n\n小技巧：give 後面的人，I→me、he→him、she→her、we→us、they→them。", "mem": "give 後面的人要用受格：me、him、her、us、them。"}, {"q": "I had a headache, ___ I took some medicine.", "o": ["so", "because", "but", "or"], "h1": "先看這兩件事：頭痛、吃藥。哪一個是原因？哪一個是結果？", "h2": "頭痛是「原因」，吃藥是「結果」。要放「所以」。", "tip": "答案：so\n\n為什麼？\n① 頭痛（原因）→ 吃藥（結果）。\n② 從原因接到結果，要用 so（所以）。\n③ because 是接在原因前面；but 是「但是」；or 是「或者」。\n\n整句意思：我頭痛，所以我吃了藥。", "mem": "原因 + so + 結果。"}, {"q": "He didn't go to school ___ he was sick.", "o": ["because", "so", "but", "or"], "h1": "先看「他沒去學校」和「他生病」，哪一個是原因？", "h2": "生病是原因，原因前面要放「因為」。", "tip": "答案：because\n\n為什麼？\n① 他沒去學校（結果），他生病（原因）。\n② 原因前面要放 because（因為）。\n③ 如果放 so，意思會變成「他生病，所以…」，但 so 要放在結果前面，位置不對。\n\n小提醒：because 後面接原因；so 後面接結果。", "mem": "because + 原因。so + 結果。", "trap": "常見錯誤：because 和 so 同時用在一個句子裡（中文會說因為…所以…，英文只能二選一）。"}, {"q": "Tom sent a card to Mary. = Tom sent ___.", "o": ["Mary a card", "a card Mary", "to Mary a card", "Mary to a card"], "h1": "send 是「給」的動詞，可以排成：send 人 東西。", "h2": "不用 to 的時候，先放人（Mary）再放東西（a card）。", "tip": "答案：Mary a card\n\n為什麼？\n① send 有兩種寫法：\n　寫法一：send 東西 to 人 → sent a card to Mary。\n　寫法二：send 人 東西 → sent Mary a card。\n② 題目要我們改成「不用 to」的寫法，所以人在前，東西在後。\n\n兩句意思一樣：湯姆寄了一張卡片給瑪麗。", "mem": "不用 to：人在前，東西在後。"}, {"q": "Dad bought a bike ___ me.", "o": ["for", "to", "at", "with"], "h1": "buy（買）是這一類的動詞：買東西「為了」某人。", "h2": "有些動詞用 to（give、send、show），有些用 for（buy、make、cook）。", "tip": "答案：for\n\n為什麼？\n① buy（買）後面，把人放在後面時，要用 for。\n② 意思是「為了我」買的。\n\n怎麼分 to 和 for？\n　to：give、send、show、tell、lend（東西直接交給對方）\n　for：buy、make、cook（為了對方而做、買）", "mem": "give 送 show → to；buy 買 make → for。"}, {"q": "Which sentence is correct?", "o": ["The teacher teaches us English.", "The teacher teaches to us English.", "The teacher teaches we English.", "The teacher teach us English."], "h1": "看看每句 teach 後面的人：us、to us、we。", "h2": "主詞 The teacher 是單數，動詞要加 s。人放在動詞後面不用 to，要用 us。", "tip": "答案：The teacher teaches us English.\n\n為什麼？\n① teach 人 東西：teach us English（教我們英文）。\n② 人放在動詞後面，不用 to，也不能用 we，要用 us。\n③ The teacher 是一個人（單數），動詞要加 es：teaches。\n\n其他句子：to us 多了 to；we 是主詞用法；teach 少了 es。", "mem": "單數主詞+動詞 s；動詞後面的人用受格。"}, {"q": "A: Why didn't you drink the hot tea?　B: ___", "o": ["Because it was too hot.", "Yes, I did.", "Don't drink it.", "At home."], "h1": "Why 問的是什麼？是「原因」還是「地點」？", "h2": "要回答「為什麼沒喝」。回答要以 Because 開頭。", "tip": "答案：Because it was too hot.\n\n為什麼？\n① 問題是 Why（為什麼）→ 要回答原因。\n② Because it was too hot = 因為它太燙了。\n③ Yes, I did. 是回答「有沒有」的；At home. 是回答「在哪裡」的；Don't drink it. 是命令，不是原因。\n\n小技巧：先看問句開頭，Why 就找 Because。", "mem": "Why 找 Because。"}, {"q": "You have a fever. What should you do?", "o": ["Stay in bed and rest.", "Run in the park.", "Go swimming.", "Play basketball."], "h1": "發燒時，身體很累，需要做什麼？", "h2": "想一想：發燒時，應該好好休息，還是做激烈運動？", "tip": "答案：Stay in bed and rest.\n\n為什麼？\n① fever 是「發燒」。\n② 發燒時身體需要休息，所以要 stay in bed and rest（待在床上休息）。\n③ run（跑步）、swim（游泳）、play basketball（打籃球）都很費力，不適合。\n\n提醒：如果一直發燒或很不舒服，要看醫生（see a doctor），這是課文的重點。", "mem": "發燒 fever → 休息 rest、看醫生 see a doctor。"}]}, {"name": "Lesson 3　Tina and Billy Were Looking for Water", "one": "主題是寓言故事。學會用「過去進行式」說「那時候正在做某件事」，還有 when、before、after。", "pts": ["過去進行式：was / were ＋ 動詞-ing，表示「過去某個時間正在做…」。", "I / he / she / it 用 was；you / we / they 用 were。", "否定：wasn't / weren't ＋ V-ing。問句：Was / Were ＋ 主詞 ＋ V-ing？", "when 可以連接兩件事：When I called, he was sleeping.（我打電話時，他正在睡覺）", "before（在…之前）、after（在…之後）告訴我們先後順序。", "故事地圖 Story Map：人物 character、地點時間 setting、問題 problem、解決 solution。"], "mem": ["正在做 = was / were + V-ing。", "I、he、she、it → was；you、we、they → were。", "before 先，after 後。"], "qs": [{"q": "Tina ___ for water when she saw a river.", "o": ["was looking", "looked", "is looking", "were looking"], "h1": "看到河的「那時候」，她「正在」找水。", "h2": "「過去正在做」要用 was / were + V-ing。Tina 是一個人，用 was。", "tip": "答案：was looking\n\n為什麼？\n① saw（看到）是過去的事。\n② 看到河之前，她一直在找水（正在進行）。\n③ 過去正在進行，用 was / were + V-ing。\n④ Tina 是單數，用 was → was looking。\n\n意思：蒂娜看到河的時候，正在找水。", "mem": "那時候正在做 = was/were + V-ing。"}, {"q": "They ___ playing in the park when it started to rain.", "o": ["were", "was", "are", "did"], "h1": "看主詞 They（他們）。", "h2": "was 和 were 哪一個是給「他們」用的？", "tip": "答案：were\n\n為什麼？\n① 開始下雨時，他們「正在」玩 → 過去進行式。\n② 過去進行式要有 was / were。\n③ They 是「他們」（很多人），用 were。\n④ was 給單數；are 是現在；did 後面不能接 playing。", "mem": "They、we、you → were。"}, {"q": "I ___ a shower when you called me.", "o": ["was taking", "am taking", "were taking", "take"], "h1": "called（打電話）是過去的事。你打電話時，我「正在」洗澡。", "h2": "主詞是 I。過去進行式，I 用 was 還是 were？", "tip": "答案：was taking\n\n為什麼？\n① 你打電話那一刻，我正在洗澡（正在進行）。\n② 過去進行式 = was / were + V-ing。\n③ 主詞是 I，I 用 was。\n④ am taking 是現在；were 給 you、we、they；take 是原形。\n\n注意：take a shower 的 take 加 ing 要去掉 e：taking。", "mem": "I 用 was。take→taking（去 e 加 ing）。"}, {"q": "When the phone rang, I ___ my homework.", "o": ["was doing", "am doing", "were doing", "do"], "h1": "rang 是過去式。電話響的時候，我「正在」寫作業。", "h2": "主詞是 I，過去正在做，用 was + V-ing。", "tip": "答案：was doing\n\n為什麼？\n① When the phone rang（電話響的時候）：那是過去的一個時間點。\n② 那個時間點，我「正在」做功課 → 過去進行式。\n③ I 用 was → was doing。\n\n小技巧：句子有 when + 過去式 的時候，另一件「正在做」的事，常用 was/were + V-ing。", "mem": "when + 過去式（短的事）；was/were + V-ing（長的事）。"}, {"q": "He ___ sleeping when the thief came in.", "o": ["wasn't", "weren't", "didn't", "isn't"], "h1": "題目後面是 sleeping，有 -ing。前面要有 be 動詞。", "h2": "主詞是 He，過去式 be 動詞單數用 was。否定是 was + not。", "tip": "答案：wasn't\n\n為什麼？\n① 有 sleeping（V-ing），前面需要 be 動詞。\n② 過去式，He 用 was；否定加 not，縮寫是 wasn't。\n③ weren't 給 you、we、they；didn't 後面要接原形動詞；isn't 是現在。\n\n意思：小偷進來的時候，他沒有在睡覺。", "mem": "was + not = wasn't；were + not = weren't。"}, {"q": "What ___ you doing at 8 last night?", "o": ["were", "was", "did", "do"], "h1": "看主詞 you。再看 doing（V-ing）。", "h2": "過去進行式問句：Was / Were + 主詞 + V-ing？你(you) 用哪一個？", "tip": "答案：were\n\n為什麼？\n① last night 是過去，doing 是 V-ing → 過去進行式。\n② 需要 be 動詞：you 用 were。\n③ was 給 I、he、she、it；did、do 後面不能接 doing。\n\n意思：你昨天晚上 8 點正在做什麼？", "mem": "you、we、they → were。"}, {"q": "Wash your hands ___ you eat. It keeps germs away.", "o": ["before", "after", "because", "so"], "h1": "想一想：吃東西以前，還是以後洗手比較好？", "h2": "before 是「在…之前」；after 是「在…之後」。", "tip": "答案：before\n\n為什麼？\n① 吃東西「以前」要先洗手，才能把細菌洗掉。\n② 「在…之前」是 before。\n③ after 是「之後」，意思反了；because 是「因為」；so 是「所以」，放這裡都不對。\n\n記法：before → B 開頭像「先」；after → 後面。", "mem": "before = 之前；after = 之後。"}, {"q": "After the dog ate dinner, it went to sleep. What did the dog do first?", "o": ["It ate dinner.", "It went to sleep.", "It took a shower.", "It ran away."], "h1": "看 After（在…之後）後面那件事。", "h2": "After 後面的事「先」發生，逗號後面的事「後」發生。", "tip": "答案：It ate dinner.\n\n為什麼？\n① After the dog ate dinner = 在狗吃完晚餐「之後」。\n② 所以先吃晚餐，然後才去睡覺。\n③ 另外兩個選項文章裡沒有寫，不能亂猜。\n\n小技巧：After 後面的事先發生；Before 後面的事後發生。", "mem": "After 後面先發生；before 後面後發生。"}, {"q": "In a story map, \"where and when the story happens\" is called the ___.", "o": ["setting", "problem", "character", "solution"], "h1": "故事地圖有四個部分：人物、時間地點、問題、解決辦法。", "h2": "「時間和地點」要用哪個英文字？", "tip": "答案：setting\n\n為什麼？\n① setting = 故事發生的時間和地點。\n② character = 人物；problem = 問題；solution = 解決辦法。\n\n例子：《龜兔賽跑》—— 人物是烏龜和兔子；setting 是一條路上；problem 是兔子驕傲；solution（結果）是烏龜靠努力贏了。", "mem": "人物 character、時間地點 setting、問題 problem、解決 solution。"}]}, {"name": "Lesson 4　I Want to Be a YouTuber", "one": "主題是職業探索。重點是動詞後面接 to V 還是 V-ing，還有用 V-ing 或 It 當主詞。", "pts": ["後面接「to + 原形」：want to、hope to、plan to、decide to、would like to。", "後面接「V-ing」：enjoy、finish、practice、mind。", "like、love 兩種都可以：I like to swim. = I like swimming.", "介系詞（in、at、of、about）後面接 V-ing：He is good at playing games.", "V-ing 當主詞：Playing games is fun.（動名詞當主詞視為單數）", "It 當虛主詞：It is important to get enough sleep.", "分析好處與壞處：優點 advantage / pro，缺點 disadvantage / con。"], "mem": ["想要、希望、決定 → to V。", "享受、完成、練習 → V-ing。", "介系詞後面 → V-ing。"], "qs": [{"q": "I want ___ a YouTuber.", "o": ["to be", "be", "being", "am"], "h1": "want（想要）是一個要接「to + 動詞」的字。", "h2": "want to + 原形動詞。be 的原形就是 be。", "tip": "答案：to be\n\n為什麼？\n① want（想要）後面接 to + 原形動詞。\n② be 的原形是 be → to be。\n③ be 沒有 to 不行；being 是 V-ing；am 不是原形。\n\n意思：我想要當 YouTuber。", "mem": "want、hope、plan、decide → to + 原形。"}, {"q": "She enjoys ___ videos.", "o": ["making", "to make", "make", "makes"], "h1": "enjoy（享受）要接 V-ing。", "h2": "make 加 ing 要把 e 去掉：making。", "tip": "答案：making\n\n為什麼？\n① enjoy（享受）後面接 V-ing。\n② make 結尾是 e，加 ing 時去掉 e → making。\n③ to make 是 want 那一類才用；make 是原形；makes 是動詞加 s，也不對。\n\n意思：她喜歡拍影片。", "mem": "enjoy、finish、practice、mind → V-ing。"}, {"q": "We hope ___ to Japan next year.", "o": ["to go", "going", "go", "went"], "h1": "hope（希望）是要接 to 的動詞。", "h2": "hope to + 原形動詞。go 的原形就是 go。", "tip": "答案：to go\n\n為什麼？\n① hope（希望）後面接 to + 原形。\n② 去 → go，所以 to go。\n③ going 是 V-ing；go 少了 to；went 是過去式。\n\n意思：我們希望明年去日本。", "mem": "hope to go；plan to go；decide to go。"}, {"q": "He finished ___ his homework.", "o": ["doing", "to do", "do", "did"], "h1": "finish（完成）後面要接 V-ing。", "h2": "do 加 ing 就是 doing。", "tip": "答案：doing\n\n為什麼？\n① finish（完成）後面接 V-ing。\n② do + ing = doing。\n③ to do 是 want 那一類；do 是原形；did 是過去式。\n\n意思：他做完了功課。", "mem": "finish + V-ing。"}, {"q": "___ games is fun.", "o": ["Playing", "Play", "To plays", "Plays"], "h1": "句子最前面要放「主詞」，後面接 is。", "h2": "把動詞變成名詞用：V-ing。play 加 ing 就是 playing。", "tip": "答案：Playing\n\n為什麼？\n① 這個句子沒有主詞。\n② 動詞加 ing，可以變成名詞，當主詞用：Playing games（玩遊戲這件事）。\n③ 它被當作「一件事」，後面用 is。\n④ Play 是原形；To plays 錯了（to 後面不加 s）；Plays 是動詞。\n\n意思：玩遊戲很好玩。", "mem": "V-ing 可以當主詞（像一件事）。"}, {"q": "It is important ___ enough sleep.", "o": ["to get", "get", "got", "gets"], "h1": "句子開頭是 It is important，後面要接什麼？", "h2": "It is + 形容詞 + to + 原形動詞。", "tip": "答案：to get\n\n為什麼？\n① 這是常用句型：It is + 形容詞 + to + 原形動詞。\n② It 只是「假裝的主詞」，真正的重點在後面 to get enough sleep（睡得夠）。\n③ get（原形）、got（過去）、gets（單數）前面都沒有 to，不對。\n\n意思：睡得夠很重要。", "mem": "It is + 形容詞 + to V。"}, {"q": "Which sentence is correct?", "o": ["I decided to learn the guitar.", "I decided learning the guitar.", "I decided learn the guitar.", "I decided learned the guitar."], "h1": "decide（決定）是要接 to 的動詞。", "h2": "decide to + 原形動詞。", "tip": "答案：I decided to learn the guitar.\n\n為什麼？\n① decide（決定）後面接 to + 原形。\n② 所以是 decided to learn。\n③ learning（V-ing）、learn（沒有 to）、learned（過去式）都不對。\n\n意思：我決定學吉他。", "mem": "decide to V。"}, {"q": "He is good at ___ games.", "o": ["playing", "play", "to play", "plays"], "h1": "at 是一個「介系詞」。", "h2": "介系詞後面要接 V-ing（動詞加 ing）。", "tip": "答案：playing\n\n為什麼？\n① good at（擅長）裡的 at 是介系詞。\n② 介系詞（in、at、of、about、for）後面，動詞要加 ing。\n③ play 加 ing → playing。\n\n意思：他很擅長玩遊戲。\n\n小技巧：只要看到介系詞，後面的動詞就加 ing。", "mem": "介系詞後面 → V-ing。"}, {"q": "Which sentence is NOT correct?", "o": ["I enjoy to swim.", "I like to swim.", "I like swimming.", "I want to swim."], "h1": "先分出：enjoy 要接什麼？like 可以接什麼？", "h2": "enjoy 只能接 V-ing，不能接 to。", "tip": "答案：I enjoy to swim.\n\n為什麼？\n① enjoy 後面要接 V-ing：I enjoy swimming.\n② like 兩種都可以：like to swim、like swimming。\n③ want to swim 也是對的。\n④ 所以錯的是 I enjoy to swim。\n\n注意：這題問的是「錯的」，不要選成對的。", "mem": "enjoy 只接 V-ing；like 兩種都行。", "trap": "常見錯誤：沒看清楚題目問的是 NOT correct（不正確）。"}, {"q": "A YouTuber can work at home and meet many fans. But he has to make a video every week, and some people say unkind things online. Which one is a good point?", "o": ["He can work at home.", "He has to make a video every week.", "Some people say unkind things.", "He has no fans."], "h1": "先分：哪些句子是「好處」？哪些是「麻煩」？", "h2": "文章裡 But（但是）後面說的都是困難。But 前面是好處。", "tip": "答案：He can work at home.\n\n為什麼？\n① 文章用 But（但是）分成兩邊。\n② But 前面：可以在家工作、認識很多粉絲 → 好處。\n③ But 後面：每週要拍影片、有人說難聽的話 → 壞處。\n④ He has no fans 文章沒有說，而且文章說他有很多粉絲。\n\n讀文章小技巧：看到 But、However，前後意思常常相反。", "mem": "But 前後意思相反：一邊好，一邊壞。"}]}, {"name": "Lesson 5　How Long Will We Stay in Bangkok?", "one": "主題是旅行計畫。學會用「未來式」，還有四個「花費」動詞：spend、pay、cost、take。", "pts": ["未來式 will：will + 原形動詞。I will visit my grandma.", "be going to：be 動詞 + going to + 原形。She is going to buy a phone.", "問停留多久：How long will you stay? → For five days.", "spend：人 spend 時間/錢 on 東西／(in) V-ing。 I spent two hours doing homework.", "pay：人 pay 錢 for 東西。 I paid 500 dollars for the ticket.", "cost：東西 cost 人 錢。 The ticket costs me 500 dollars.", "take：It takes 人 時間 to V。 It takes me ten minutes to walk to school.", "地點字：bank 銀行、museum 博物館、temple 寺廟、palace 皇宮、department store 百貨公司。"], "mem": ["人 spend／pay；東西 cost；時間 take。", "will 後面接原形。", "How long → For + 一段時間。"], "qs": [{"q": "A: How long will you stay in Taipei?　B: ___", "o": ["For three days.", "By bus.", "Three kilometers.", "Next Monday."], "h1": "How long 是問「多久」。", "h2": "「多久」要回答一段時間。哪一個選項是一段時間？", "tip": "答案：For three days.\n\n為什麼？\n① How long ... stay = 要待多久。\n② 回答一段時間：For three days（三天）。\n③ By bus 是搭什麼去；Three kilometers 是多遠；Next Monday 是什麼時候。\n\n小技巧：How long → for + 時間。", "mem": "How long → For + 一段時間。"}, {"q": "I will ___ my grandma tomorrow.", "o": ["visit", "visited", "visiting", "visits"], "h1": "will 是幫手字，後面要接動詞。", "h2": "will 後面一定是「原形動詞」，不加 s、不加 ed、不加 ing。", "tip": "答案：visit\n\n為什麼？\n① tomorrow（明天）是未來，用 will。\n② will + 原形動詞。\n③ visited 是過去式；visiting 是 V-ing；visits 是第三人稱單數，全都不能放在 will 後面。\n\n意思：我明天要去看奶奶。", "mem": "will + 原形。（不加 s、ed、ing）"}, {"q": "She ___ going to buy a new phone.", "o": ["is", "will", "does", "has"], "h1": "句子裡有 going to。前面一定要有一個 be 動詞。", "h2": "She 是一個人，現在式 be 動詞是哪一個？", "tip": "答案：is\n\n為什麼？\n① be going to + 原形動詞，表示「打算」。\n② going 前面要有 be 動詞（am / is / are）。\n③ She 用 is。\n④ will 不能和 going to 一起用；does、has 都不對。\n\n意思：她打算買一支新手機。", "mem": "be going to：I am、he/she is、we/you/they are。"}, {"q": "It usually ___ me ten minutes to walk to school.", "o": ["takes", "costs", "spends", "pays"], "h1": "句子裡有「ten minutes」（十分鐘），是一段時間。", "h2": "時間要用 It takes + 人 + 時間 + to + 動詞。", "tip": "答案：takes\n\n為什麼？\n① 用「十分鐘」這種時間時，要用 take。\n② 句型：It takes + 人 + 時間 + to + 原形動詞。\n③ costs 是東西要花多少錢；spends 和 pays 的主詞是人，不能用 It。\n\n意思：走路到學校通常要花我十分鐘。", "mem": "時間 → It takes ... to V。"}, {"q": "The ticket ___ 500 dollars.", "o": ["costs", "spends", "pays", "takes"], "h1": "主詞是 The ticket（票），是一個東西。", "h2": "東西「值多少錢」，用 cost。", "tip": "答案：costs\n\n為什麼？\n① 主詞是東西（票），後面是價錢（500 元）。\n② 東西要用 cost（價值、花費）。\n③ spend、pay 的主詞要是人；take 是花時間。\n④ The ticket 是單數，cost 要加 s。\n\n意思：這張票要 500 元。", "mem": "東西 + cost + 錢。"}, {"q": "I ___ 500 dollars for the ticket.", "o": ["paid", "cost", "took", "costed"], "h1": "句子裡有 I（人）和 for the ticket（買票）。", "h2": "「為了某物付多少錢」是 pay ... for ...。", "tip": "答案：paid\n\n為什麼？\n① 人 + pay + 錢 + for + 東西。\n② pay 的過去式是 paid。\n③ cost 的主詞要是東西；took 是時間；costed 是錯的字（cost 過去式還是 cost）。\n\n意思：我付了 500 元買票。", "mem": "人 pay 錢 for 東西。"}, {"q": "Tina spent two hours ___ her homework.", "o": ["doing", "to do", "do", "did"], "h1": "spend + 時間 之後，要接什麼？", "h2": "spend 時間 + V-ing。do 加 ing 是什麼？", "tip": "答案：doing\n\n為什麼？\n① 句型：人 + spend + 時間 + (in) V-ing。\n② 後面的動詞要加 ing：do → doing。\n③ to do、do、did 都不對。\n\n意思：蒂娜花了兩小時寫功課。", "mem": "spend 時間 + V-ing。"}, {"q": "Sam ___ $2,000 on the new shoes.", "o": ["spent", "cost", "took", "paid"], "h1": "看 on the new shoes，on 後面接東西。", "h2": "spend 錢 on 東西。pay 要搭 for。", "tip": "答案：spent\n\n為什麼？\n① 人 + spend + 錢 + on + 東西。\n② spend 的過去式是 spent。\n③ paid 要搭配 for（paid $2,000 for the shoes），不是 on。\n④ cost、took 的主詞不是人。\n\n意思：山姆花 2000 元買新鞋子。", "mem": "spend ... on；pay ... for。"}, {"q": "You can see old things and learn about history at a ___.", "o": ["museum", "bakery", "gym", "bank"], "h1": "「看古老的東西、學歷史」，要去哪裡？", "h2": "bakery 是麵包店；gym 是健身房；bank 是銀行。剩下的是博物館。", "tip": "答案：museum\n\n為什麼？\n① museum = 博物館，可以看古老的東西、學歷史。\n② bakery = 麵包店；gym = 健身房；bank = 銀行，都不是看歷史的地方。\n\n其他地點：temple 寺廟、palace 皇宮、department store 百貨公司。", "mem": "museum（博物館）看歷史。"}, {"q": "Day 1: Arrive at 10 a.m.　Day 2: Visit the Grand Palace.　Day 3: Go shopping. Fly home at night.　Q: When will they go shopping?", "o": ["On Day 3.", "On Day 1.", "On Day 2.", "At 10 a.m."], "h1": "找文章裡的 Go shopping。", "h2": "看它前面寫的是 Day 幾。", "tip": "答案：On Day 3.\n\n為什麼？\n① 找到 Go shopping，它寫在 Day 3 後面。\n② Day 1 是到達；Day 2 是參觀皇宮。\n③ At 10 a.m. 是第一天到達的時間，不是購物的時間。\n\n讀行程表：先找關鍵字，再看前面是哪一天。", "mem": "行程表：關鍵字前面就是日期。"}]}, {"name": "Lesson 6　How Do We Get to Joe's House?", "one": "主題是交通和問路。要會問怎麼走、說方向，還要說東西在哪裡。", "pts": ["問路：How do I get to the post office? / Where is the bank?", "指路：Go straight for two blocks. Turn left / right at the corner.", "位置字：next to 旁邊、between A and B 在 A 和 B 中間、across from 對面、in front of 前面、behind 後面、near 附近。", "交通：by bus / by MRT / by bike / on foot（走路）。", "take the bus、ride a bike、drive a car。", "音節：bakery 有 3 個音節 ba‧ker‧y；每個母音通常一個音節。"], "mem": ["Go straight（直走）→ Turn left/right（轉彎）。", "between A and B。", "by + 交通工具（不加 a / the）。"], "qs": [{"q": "A: How do I get to the post office?　B: ___ for two blocks, and turn right.", "o": ["Go straight", "Goes straight", "Going straight", "You straight"], "h1": "指路的時候，是對別人下「指令」。", "h2": "命令句用原形動詞開頭，不加 s 也不加 ing。", "tip": "答案：Go straight\n\n為什麼？\n① 指路是在叫對方去做，是命令句。\n② 命令句用原形動詞開頭：Go straight（直走）。\n③ Goes 是第三人稱；Going 是 V-ing；You straight 沒有動詞。\n\n接著說：Turn right（右轉）。", "mem": "指路用原形動詞：Go、Turn。"}, {"q": "Turn right ___ the traffic light.", "o": ["at", "in", "to", "of"], "h1": "「在紅綠燈那裡」轉彎，用哪個小字？", "h2": "在某一個「點」，用 at。", "tip": "答案：at\n\n為什麼？\n① 轉彎是在某一個「點」發生，例如紅綠燈、轉角。\n② 在某個點用 at。\n③ in 是在裡面；to 是往；of 是「…的」，都不對。\n\n常見說法：turn left at the corner（在轉角左轉）。", "mem": "turn left/right at + 地點。"}, {"q": "The bank is ___ the school and the park.", "o": ["between", "next", "across", "behind"], "h1": "看句子後面：the school and the park，有兩個地方。", "h2": "在兩個東西「中間」，用 between ... and ...。", "tip": "答案：between\n\n為什麼？\n① 後面有兩個地方，用 and 連起來：the school and the park。\n② 在兩個東西中間 → between A and B。\n③ next 要說 next to；across 是對面；behind 是後面，都不是「中間」。\n\n意思：銀行在學校和公園中間。", "mem": "between A and B。（兩個之間）"}, {"q": "The post office is ___ the street from the library.", "o": ["across", "between", "next", "on"], "h1": "「在街的另一邊」要用哪個字？", "h2": "句子的最後有 from the library。across the street from 是固定說法。", "tip": "答案：across\n\n為什麼？\n① across the street from = 在…的對面（隔著一條街）。\n② between 是中間；next 要搭 to；on 是在上面。\n\n意思：郵局在圖書館的對面。", "mem": "across the street from = 在對面。"}, {"q": "The convenience store is ___ to the bank.", "o": ["next", "between", "behind", "across"], "h1": "看後面有一個 to。", "h2": "next to 是固定說法，意思是「在旁邊」。", "tip": "答案：next\n\n為什麼？\n① next to = 在…旁邊。\n② 題目後面已經有 to，所以只要填 next。\n③ between 要搭 and；behind 是後面；across 是對面。\n\n意思：便利商店在銀行的旁邊。", "mem": "next to = 旁邊。"}, {"q": "I go to school ___ bus.", "o": ["by", "on", "in", "with"], "h1": "想一想：搭公車去，要用什麼小字？", "h2": "「by + 交通工具」，後面不加 a 或 the。", "tip": "答案：by\n\n為什麼？\n① 說明用什麼交通工具：by + 交通工具。\n② by bus（搭公車）、by MRT（搭捷運）、by bike（騎腳踏車）。\n③ 注意：by 後面的交通工具前面不加 a、the。\n④ on、in 要說 on the bus / in the car，要加 the；with 不能用。\n\n走路是特別的：on foot。", "mem": "by + 交通工具（不加 a/the）。", "trap": "常見錯誤：寫成 by a bus、by the bus。"}, {"q": "My dad ___ a car to work.", "o": ["drives", "rides", "flies", "walks"], "h1": "看 a car（一輛車）。人坐在車子裡開車。", "h2": "開車的動詞是 drive。主詞 My dad 是單數，動詞要加 s。", "tip": "答案：drives\n\n為什麼？\n① 開車 = drive。\n② My dad 是一個人，drive 要加 s → drives。\n③ ride 用來騎腳踏車、機車、馬；fly 是飛；walk 是走路。\n\n整理：drive a car（開車）；ride a bike（騎腳踏車）；take the bus（搭公車）。", "mem": "drive 開車、ride 騎、take 搭。"}, {"q": "A: How do you go to school?　B: ___", "o": ["By MRT.", "Yes, I do.", "Because it is far.", "At eight."], "h1": "How 是問「怎麼去」。", "h2": "要回答用什麼交通工具。", "tip": "答案：By MRT.\n\n為什麼？\n① How do you go to school? = 你怎麼去學校？\n② 回答交通方式：By MRT（搭捷運）。\n③ Yes, I do. 是回答「是不是」；Because... 是回答 Why；At eight. 是回答時間（幾點）。\n\n小技巧：先看問句開頭，How 找方式，Why 找原因，When 找時間。", "mem": "How 找方式；Why 找原因；When 找時間。"}, {"q": "Go straight for one block. Turn left at the bank. The library is on your right. Which way do you turn at the bank?", "o": ["Left.", "Right.", "You do not turn.", "Back."], "h1": "找文章裡的 bank。", "h2": "看 Turn ... at the bank。Turn 後面是什麼方向？", "tip": "答案：Left.\n\n為什麼？\n① 找到 at the bank，前面寫 Turn left（左轉）。\n② 圖書館在你的右邊（on your right），那是轉彎之後的位置，不是在銀行轉的方向。\n③ 文章有說要轉彎，所以不是 You do not turn。\n\n小心：不要把 right（右邊）和 Turn right（右轉）看錯。", "mem": "先找關鍵地點，再看前面的方向。"}, {"q": "How many syllables does \"bakery\" have?", "o": ["3", "1", "2", "4"], "h1": "音節是念一個單字時，嘴巴開開合合的次數。", "h2": "ba‧ker‧y，一邊念一邊拍手。", "tip": "答案：3\n\n為什麼？\n① bakery 念起來：ba‧ker‧y。\n② 一邊念一邊拍手，拍三下，所以是 3 個音節。\n\n分類：1 個音節叫單音節（cat）；2 個叫雙音節（apple）；3 個以上叫多音節（bakery、banana）。", "mem": "拍手法：一拍＝一音節。"}]}];
+</script>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S=null;
+var best={};
+function loadBest(){try{best=JSON.parse(localStorage.getItem('e3best')||'{}')||{}}catch(e){best={}}}
+function saveBest(){try{localStorage.setItem('e3best',JSON.stringify(best))}catch(e){}}
+var log={};
+function loadLog(){try{log=JSON.parse(localStorage.getItem('e3log')||'{}')||{}}catch(e){log={}}}
+function saveLog(){try{localStorage.setItem('e3log',JSON.stringify(log))}catch(e){}}
+function qid(it){return it.ch+'|'+it.q.q}
+function rec(it,ok){var id=qid(it),r=log[id]||{n:0,w:0};r.n++;if(!ok)r.w++;r.last=ok?'ok':'bad';r.d=Date.now();log[id]=r;saveLog()}
+function fixLog(it){var r=log[qid(it)];if(r){r.last='ok';if(r.w>0)r.w--;saveLog()}}
+function wrongItems(){var r=[];allQs().forEach(function(it){var l=log[qid(it)];if(l&&l.last==='bad')r.push(it)});return r}
+function wcount(i){var n=0;wrongItems().forEach(function(it){if(it.ch===i)n++});return n?'待複習 '+n+' 題 · ':''}
+function updWb(){var n=wrongItems().length;$('wb').textContent='錯題本（'+n+' 題）';$('wb').disabled=!n;$('wl').disabled=!n}
+function renderWl(){var l=wrongItems(),h='';
+  if(!l.length){h='<p class="hint">目前沒有待複習的錯題。</p>'}
+  else{h='<ul class="miss">';l.forEach(function(it){var q=it.q,a=q.t==='f'?q.s:q.o[0],lg=log[qid(it)];
+    h+='<li><p class="qno">'+NL(it.ch)+'</p><p class="mq">'+esc(q.q)+'</p><p class="ma">正確答案：'+esc(a)+'</p><div class="blk"><b>怎麼想</b>'+esc(q.tip)+'</div><div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div><p class="note2">累積答錯 '+lg.w+' 次</p></li>'});h+='</ul>'}
+  $('wlBody').innerHTML=h;$('wlGo').hidden=!l.length}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function norm(s){return String(s).normalize('NFKC').replace(/[\s\u3000。，、．.]/g,'')}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+var views=['home','chap','play','end','wlp'];
+function show(v){views.forEach(function(x){$(x).hidden=(x!==v)});window.scrollTo(0,0)}
+
+function renderHome(){
+  var box=$('chs');box.innerHTML='';
+  CH.forEach(function(c,i){
+    var b=document.createElement('button');b.className='chc';b.type='button';
+    var bs=best[i];
+    if(bs!=null){b.classList.add('done')}
+    b.innerHTML='<span class="no">'+NL(i)+'</span><span class="nm">'+esc(c.name)+'</span><span class="bs">'+c.qs.length+' 題 · '+wcount(i)+(bs!=null?'最佳 <b>'+bs+'/'+c.qs.length+'</b>':'還沒玩過')+'</span>';
+    b.addEventListener('click',function(){openChap(i)});
+    box.appendChild(b);
+  });
+  $('mixBest').textContent=best.mix!=null?'混合挑戰最佳：'+best.mix+'/12':'';
+  updWb();
+}
+function openChap(i){
+  var c=CH[i];S={chap:i};
+  $('cNo').textContent=NL(i);
+  $('cName').textContent=c.name;
+  $('cOne').textContent=c.one;
+  $('cPts').innerHTML=c.pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+  $('cMem').innerHTML=c.mem.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+  $('cGo').textContent='開始練習（'+c.qs.length+' 題）';
+  show('chap');
+}
+function allQs(){var r=[];CH.forEach(function(c,i){c.qs.forEach(function(q){r.push({q:q,ch:i})})});return r}
+function startQuiz(items,mode,chap){
+  items.forEach(function(it){it.res=null;it.ord=null;it.hs=0});
+  S={items:items,i:0,ok:0,bad:0,missed:[],mode:mode,chap:chap,answered:false};
+  $('sOk').textContent='0';$('sBad').textContent='0';
+  show('play');renderQ();
+}
+function NL(i){return 'Lesson '+(i+1)}
+function label(it){return NL(it.ch)}
+function renderQ(){
+  var it=S.items[S.i],q=it.q;S.answered=false;S.cur=it;
+  $('pBar').style.width=(S.i/S.items.length*100)+'%';
+  $('qNo').textContent='第 '+(S.i+1)+' / '+S.items.length+' 題 · '+label(it)+(q.t==='f'?' · 填空':'');
+  $('qText').textContent=q.q;
+  $('fb').hidden=true;$('fb').innerHTML='';
+  $('nextBtn').hidden=true;$('prevBtn').hidden=(S.i===0);
+  var body=$('qBody');body.innerHTML='';
+  if(q.t==='f'){
+    var row=document.createElement('div');row.className='fillrow';
+    var inp=document.createElement('input');inp.type='text';inp.className='inp';inp.id='fin';inp.setAttribute('autocomplete','off');inp.setAttribute('aria-label','你的答案');inp.placeholder='輸入答案';
+    var go=document.createElement('button');go.type='button';go.className='btn';go.textContent='送出';
+    row.appendChild(inp);row.appendChild(go);body.appendChild(row);
+    var send=function(){if(S.answered)return;if(!inp.value.trim()){inp.focus();return}answerFill(it,inp,go)};
+    go.addEventListener('click',send);
+    inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();send()}});
+    inp.focus();
+  }else{
+    if(!it.ord)it.ord=shuffle(q.o.map(function(t,k){return k}));var opts=it.ord.map(function(k){return{t:q.o[k],ok:k===0}});
+    var wrap=document.createElement('div');wrap.className='opts';
+    opts.forEach(function(o){
+      var b=document.createElement('button');b.type='button';b.className='opt';b.textContent=o.t;b._ok=o.ok;
+      b.addEventListener('click',function(){answerMc(it,b,wrap)});
+      wrap.appendChild(b);
+    });
+    body.appendChild(wrap);
+  }
+  if(q.t!=='f'&&q.h1)buildHints(it);
+  if(it.res)restore(it);
+}
+function buildHints(it){var q=it.q,box=document.createElement('div');box.className='hbox';
+  box.innerHTML='<div class="hrow"><button type="button" class="btn ghost sm" id="h1b">提示 1</button><button type="button" class="btn ghost sm" id="h2b">提示 2</button><button type="button" class="btn ghost sm" id="idkb">我不會，看解釋</button></div><div id="htxt"></div>';
+  $('qBody').appendChild(box);
+  var show=function(){var t='';
+    if(it.hs>=1)t+='<div class="blk"><b>提示 1</b>'+esc(q.h1)+'</div>';
+    if(it.hs>=2)t+='<div class="blk"><b>提示 2</b>'+esc(q.h2)+'</div>';
+    $('htxt').innerHTML=t;
+    $('h1b').disabled=it.hs>=1||!!it.res;
+    $('h2b').disabled=it.hs<1||it.hs>=2||!!it.res;
+    $('idkb').disabled=!!it.res};
+  $('h1b').onclick=function(){if(S.answered)return;it.hs=1;show();$('h2b').focus()};
+  $('h2b').onclick=function(){if(S.answered)return;it.hs=2;show()};
+  $('idkb').onclick=function(){if(S.answered)return;idk(it)};
+  show()}
+function idk(it){var wrap=$('qBody').firstChild;
+  Array.prototype.forEach.call(wrap.children,function(b){b.disabled=true;if(b._ok)b.classList.add('ok')});
+  it.res={ok:false,pick:null,idk:true};mark(false,it);feedback(false,it.q.o[0],it.q);afterAnswer();
+  ['h1b','h2b','idkb'].forEach(function(i){$(i).disabled=true})}
+function restore(it){var q=it.q,r=it.res;S.answered=true;
+  if(q.t==='f'){var inp=$('fin');inp.value=r.pick;inp.disabled=true;inp.classList.add(r.ok?'ok':'bad');var g=inp.nextSibling;if(g)g.disabled=true;feedback(r.ok,q.s,q)}
+  else{Array.prototype.forEach.call($('qBody').firstChild.children,function(b){b.disabled=true;if(b._ok)b.classList.add('ok');else if(b.textContent===r.pick)b.classList.add('bad')});feedback(r.ok,q.o[0],q)}
+  afterAnswer()}
+function vtext(ok){var r=S.cur&&S.cur.res;
+  if(r&&r.idk)return '不會沒關係，老實說最好。看下面的解釋';
+  if(r&&r.guess)return '猜對不算會，把解釋看完';
+  if(ok)return (S.cur&&S.cur.hs>0)?'答對了（有用提示，很好）':'答對了';
+  return '答錯了，沒關係，看看為什麼'}
+function feedback(ok,ansText,q){
+  var h='<p class="verdict '+(ok?'ok':'bad')+'">'+vtext(ok)+'</p>';
+  h+='<p class="ans">正確答案：'+esc(ansText)+'</p>';
+  h+='<div class="blk"><b>為什麼是這個答案</b>'+esc(q.tip)+'</div>';
+  h+='<div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div>';
+  if(q.trap){h+='<div class="blk t"><b>容易錯</b>'+esc(q.trap)+'</div>'}
+  var fb=$('fb');fb.innerHTML=h;fb.hidden=false;
+  var cu=S.cur;
+  if(ok&&cu&&cu.res&&!cu.res.idk&&cu.q.h1){
+    var g=document.createElement('div');g.className='guess';
+    g.innerHTML='<p>這題你是真的會，還是猜的？</p><div class="hrow"><button type="button" class="btn ghost sm" id="gY">我真的會</button><button type="button" class="btn ghost sm" id="gN">我是猜的</button></div><p class="gm" id="gM"></p>';
+    fb.appendChild(g);
+    var done=function(){$('gY').disabled=true;$('gN').disabled=true};
+    if(cu.res.guess){done();$('gM').textContent='已記成「猜的」，這題放進錯題本，之後再練。'}
+    else if(cu.res.sure){done();$('gM').textContent='好，你說你會。'}
+    $('gY').onclick=function(){cu.res.sure=true;done();$('gM').textContent='好，你說你會。'};
+    $('gN').onclick=function(){if(cu.res.guess)return;cu.res.guess=true;cu.res.ok=false;
+      S.ok--;S.bad++;S.missed.push(cu);$('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+      var r=log[qid(cu)];if(r){r.last='bad';r.w++;saveLog()}
+      var vd=document.querySelector('#fb .verdict');if(vd){vd.className='verdict bad';vd.textContent=vtext(false)}
+      done();$('gM').textContent='誠實最棒。這題放進錯題本，之後再練到真的會。'}
+  }
+}
+function afterAnswer(){
+  var last=S.i===S.items.length-1;
+  var nb=$('nextBtn');nb.textContent=last?'看結果':'下一題';nb.hidden=false;nb.focus();
+}
+function mark(ok,it){
+  S.answered=true;
+  if(ok){S.ok++}else{S.bad++;S.missed.push(it)}
+  rec(it,ok);
+  $('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+}
+function answerMc(it,btn,wrap){
+  if(S.answered)return;
+  var ok=!!btn._ok;
+  Array.prototype.forEach.call(wrap.children,function(b){
+    b.disabled=true;
+    if(b._ok)b.classList.add('ok');
+    else if(b===btn)b.classList.add('bad');
+  });
+  it.res={ok:ok,pick:btn.textContent};
+  mark(ok,it);
+  feedback(ok,it.q.o[0],it.q);
+  afterAnswer();
+}
+function answerFill(it,inp,go){
+  var v=norm(inp.value);
+  var ok=it.q.a.some(function(a){return norm(a)===v});
+  inp.disabled=true;go.disabled=true;
+  inp.classList.add(ok?'ok':'bad');
+  it.res={ok:ok,pick:inp.value};
+  mark(ok,it);
+  feedback(ok,it.q.s,it.q);
+  if(!ok){
+    var fix=document.createElement('button');fix.type='button';fix.className='btn ghost';fix.textContent='我的答案意思一樣，算我對';
+    fix.addEventListener('click',function(){
+      if(S.bad>0){S.bad--;S.ok++;if(it.res)it.res.ok=true;fixLog(it);var k=S.missed.indexOf(it);if(k>=0)S.missed.splice(k,1)}
+      $('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+      fix.disabled=true;fix.textContent='已改成答對';
+      var vd=document.querySelector('#fb .verdict');if(vd){vd.className='verdict ok';vd.textContent='答對了（你自己判斷）'}
+      inp.classList.remove('bad');inp.classList.add('ok');
+    });
+    $('fb').appendChild(fix);
+  }
+  afterAnswer();
+}
+function next(){
+  if(!S.answered)return;
+  if(S.i===S.items.length-1){finish();return}
+  S.i++;renderQ();
+}
+function finish(){
+  var n=S.items.length;
+  $('pBar').style.width='100%';
+  var retry=S.mode==='wrong';
+  $('eTitle').textContent=retry?'錯題練習完成':(S.mode==='mix'?'混合挑戰完成':NL(S.chap)+'完成');
+  $('eScore').textContent=S.ok+'/'+n;
+  var r=S.ok/n,msg;
+  if(r>=0.9)msg='很熟了。可以換下一課，或做混合挑戰。';
+  else if(r>=0.6)msg='不錯。把下面錯的題看一遍，再玩一次會更穩。';
+  else msg='先回去看這課的重點和口訣，再玩一次。';
+  $('eMsg').textContent=msg;
+  if(!retry){
+    var key=S.mode==='mix'?'mix':S.chap;
+    if(best[key]==null||S.ok>best[key]){best[key]=S.ok;saveBest()}
+  }
+  var m=$('eMiss');
+  if(S.missed.length){
+    var h='<h3>這次錯的題</h3><ul class="miss">';
+    S.missed.forEach(function(it){
+      var q=it.q,a=q.t==='f'?q.s:q.o[0];
+      h+='<li><p class="mq">'+esc(q.q)+'</p><p class="ma">正確答案：'+esc(a)+'</p><div class="blk"><b>為什麼是這個答案</b>'+esc(q.tip)+'</div><div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div></li>';
+    });
+    h+='</ul>';m.innerHTML=h;
+  }else{m.innerHTML=''}
+  $('eWrong').hidden=!S.missed.length;
+  S.final={items:S.items,mode:S.mode,chap:S.chap,missed:S.missed.slice()};
+  show('end');
+}
+function chapItems(i){return shuffle(CH[i].qs.map(function(q){return{q:q,ch:i}}))}
+$('cGo').addEventListener('click',function(){startQuiz(chapItems(S.chap),'chap',S.chap)});
+$('cBack').addEventListener('click',function(){renderHome();show('home')});
+$('mix').addEventListener('click',function(){startQuiz(shuffle(allQs()).slice(0,12),'mix',null)});
+$('nextBtn').addEventListener('click',next);
+$('eHome').addEventListener('click',function(){renderHome();show('home')});
+$('eAgain').addEventListener('click',function(){
+  var f=S.final;
+  if(f.mode==='mix')startQuiz(shuffle(allQs()).slice(0,12),'mix',null);
+  else if(f.mode==='wrong'&&f.items.length){startQuiz(shuffle(f.items),'wrong',f.chap)}
+  else startQuiz(chapItems(f.chap),'chap',f.chap);
+});
+$('eWrong').addEventListener('click',function(){
+  var f=S.final;
+  startQuiz(shuffle(f.missed),'wrong',f.chap);
+});
+$('prevBtn').addEventListener('click',function(){if(S.i>0){S.i--;renderQ()}});
+$('quitBtn').addEventListener('click',function(){renderHome();show('home')});
+$('wb').addEventListener('click',function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),'wrong',null)});
+$('wl').addEventListener('click',function(){renderWl();show('wlp')});
+$('wlGo').addEventListener('click',function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),'wrong',null)});
+$('wlBack').addEventListener('click',function(){renderHome();show('home')});
+$('wlClr').addEventListener('click',function(){if(confirm('確定要清除全部答題紀錄嗎？清掉就找不回來。')){log={};saveLog();best={};saveBest();renderWl();renderHome()}});
+loadBest();loadLog();renderHome();show('home');
+})();
+</script>
+</body>
+</html>

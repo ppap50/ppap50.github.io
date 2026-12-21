@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國二上數學 章節闖關</title>
+<meta name="claude:search" content="國中二年級上學期數學（翰林版）按章練習：乘法公式與多項式、二次方根與畢氏定理、因式分解、一元二次方程式、統計。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+/* 設計：靛墨藍灰紙面，朝代時間軸當作視覺主線，答對用玉綠，答錯用磚橙 */
+:root{
+  --paper:#e9edf0;--card:#f8fafb;--ink:#1c2733;--mute:#58677a;--line:#c5ced8;
+  --indigo:#2c4a7a;--on:#ffffff;--ok:#1f7a5c;--okbg:#d8efe6;--bad:#a8431f;--badbg:#f6e0d6;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 var(--sans)}
+button,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+h1{font:900 clamp(28px,7vw,42px)/1.2 var(--serif);margin:8px 0 4px;letter-spacing:.04em}
+.sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+.ribbon{display:flex;align-items:center;overflow-x:auto;padding:14px 4px 10px;margin:0 0 18px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.ribbon span{position:relative;flex:0 0 auto;padding:0 12px;font:600 15px var(--serif);white-space:nowrap}
+.ribbon span::after{content:"";position:absolute;right:-1px;top:50%;width:2px;height:12px;margin-top:-6px;background:var(--line)}
+.ribbon span:last-child::after{display:none}
+.ribbon .on{color:var(--indigo)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px}
+.panel[hidden]{display:none}
+h2{font:900 24px/1.3 var(--serif);margin:0 0 4px}
+h3{font:600 15px var(--serif);color:var(--mute);letter-spacing:.1em;margin:18px 0 6px}
+.hint{color:var(--mute);margin:0 0 16px;font-size:15px}
+.btn{padding:10px 20px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--indigo)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn:focus-visible,.opt:focus-visible,.chc:focus-visible,.inp:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 4px}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:12px 0 4px}
+.chc{text-align:left;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--paper);cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.chc:hover{border-color:var(--indigo)}
+.chc .no{font:700 13px var(--serif);color:var(--mute);letter-spacing:.1em}
+.chc .nm{font:600 18px/1.4 var(--serif)}
+.chc .bs{font-size:14px;color:var(--mute)}
+.chc .bs b{color:var(--ink)}
+.chc.done{border-color:var(--ok)}
+.one{font:600 19px/1.6 var(--serif);margin:6px 0 4px;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper)}
+.pl{margin:0;padding-left:1.2em}
+.pl li{margin:4px 0}
+.mm{margin:0;padding-left:1.2em;color:var(--ok);font-weight:500}
+.mm li{margin:4px 0}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:0 0 12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--indigo);transition:width .3s}
+.qno{font:600 14px var(--serif);color:var(--mute);letter-spacing:.08em}
+.q{font:600 20px/1.6 var(--serif);margin:4px 0 14px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{text-align:left;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--indigo)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.fillrow{display:flex;gap:8px;flex-wrap:wrap}
+.inp{flex:1 1 180px;min-width:0;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);font-size:18px}
+.inp.ok{border-color:var(--ok);background:var(--okbg)}
+.inp.bad{border-color:var(--bad);background:var(--badbg)}
+.fb{margin:14px 0 0}
+.fb[hidden]{display:none}
+.verdict{font:900 20px var(--serif);margin:0 0 4px}
+.verdict.ok{color:var(--ok)}
+.verdict.bad{color:var(--bad)}
+.ans{margin:0 0 10px;font-weight:700}
+.blk{margin:8px 0 0;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper);font-size:16px;white-space:pre-line;line-height:1.9}
+.blk b{display:block;font:600 13px var(--serif);letter-spacing:.12em;color:var(--mute);margin-bottom:2px}
+.blk.m{border-left-color:var(--ok)}
+.blk.t{border-left-color:var(--bad)}
+.score{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.score li{padding:2px 10px;border:1px solid var(--line);border-radius:99px}
+.end{text-align:center;padding:6px 0 0}
+.end .big{font:900 52px var(--serif);color:var(--indigo);margin:0}
+.miss{text-align:left;margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.miss li{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.miss .mq{font-weight:700;margin:0 0 4px}
+.miss .ma{color:var(--ok);font-weight:700;margin:0 0 4px}
+.note{margin:18px 0 0;font-size:13.5px;color:var(--mute)}
+@media (max-width:520px){.panel{padding:16px 14px}}
+
+.wl{margin:0;padding:0}
+.note2{margin:6px 0 0;font-size:13.5px;color:var(--mute)}
+.btn.sm{padding:8px 14px;font-size:15px}
+.actions .grow{flex:1}
+</style>
+
+<main class="wrap">
+  <h1>國二上數學 章節闖關</h1>
+  <p class="sub">翰林版 八年級上學期，五章各自練習。每題都有一行一行的算式、答案、解題技巧。題目是依常考重點原創的，不是歷年原題。</p>
+
+  <section class="panel" id="home">
+    <h2>選一章開始</h2>
+    <p class="hint">先點章名看重點，再開始練習。答對答錯都會告訴你怎麼想、怎麼記。</p>
+    <div class="chs" id="chs"></div>
+    <div class="actions"><button class="btn" id="wb" disabled>錯題本</button><button class="btn ghost" id="wl" disabled>看錯題清單</button><button class="btn ghost" id="mix">全部混合挑戰（隨機 12 題）</button></div>
+    <p class="note" id="mixBest"></p>
+  </section>
+
+  <section class="panel" id="chap" hidden>
+    <p class="qno" id="cNo"></p>
+    <h2 id="cName"></h2>
+    <p class="one" id="cOne"></p>
+    <h3>重點</h3>
+    <ul class="pl" id="cPts"></ul>
+    <h3>口訣</h3>
+    <ul class="mm" id="cMem"></ul>
+    <div class="actions">
+      <button class="btn" id="cGo">開始練習</button>
+      <button class="btn ghost" id="cBack">回章列表</button>
+    </div>
+  </section>
+
+  <section class="panel" id="play" hidden>
+    <ul class="score" aria-label="戰績">
+      <li>答對 <b id="sOk">0</b></li>
+      <li>答錯 <b id="sBad">0</b></li>
+    </ul>
+    <div class="bar" aria-hidden="true"><i id="pBar" style="width:0%"></i></div>
+    <p class="qno" id="qNo"></p>
+    <p class="q" id="qText"></p>
+    <div id="qBody"></div>
+    <div class="fb" id="fb" hidden aria-live="polite"></div>
+    <div class="actions"><button class="btn ghost" id="prevBtn" hidden>上一題</button><button class="btn" id="nextBtn" hidden>下一題</button><button class="btn ghost sm" id="quitBtn">回首頁</button></div>
+  </section>
+
+  <section class="panel" id="wlp" hidden>
+    <h2>錯題清單</h2>
+    <p class="hint">這裡是你答錯、還沒答對過的題。再答對一次，就會從清單拿掉。紀錄存在這個瀏覽器裡。</p>
+    <div id="wlBody"></div>
+    <div class="actions"><button class="btn" id="wlGo">練習這些錯題</button><button class="btn ghost" id="wlBack">回首頁</button><button class="btn ghost sm" id="wlClr">清除全部紀錄</button></div>
+  </section>
+
+  <section class="panel" id="end" hidden>
+    <div class="end">
+      <h2 id="eTitle">完成</h2>
+      <p class="big" id="eScore">0/0</p>
+      <p class="hint" id="eMsg"></p>
+    </div>
+    <div id="eMiss"></div>
+    <div class="actions" style="justify-content:center">
+      <button class="btn" id="eWrong" hidden>只練錯的題</button>
+      <button class="btn ghost" id="eAgain">再玩一次</button>
+      <button class="btn ghost" id="eHome">回章列表</button>
+    </div>
+  </section>
+</main>
+
+<script>
+/* 題庫：選擇題 o 的第一個選項是正確答案（顯示時會打亂）；填空題 t:'f'，a 是可接受的答案 */
+var CH=[{"name":"乘法公式與多項式","one":"四個乘法公式要背熟，多項式加減要小心括號前的負號，乘除用直式或橫式都可以。","pts":["(a+b)² ＝ a²＋2ab＋b²；(a−b)² ＝ a²−2ab＋b²。","(a+b)(a−b) ＝ a²−b²（平方差）。","(a+b)(c+d) ＝ ac＋ad＋bc＋bd（一個一個乘）。","多項式的項、係數、次數：3x²−5x＋2，二次項係數 3、一次項係數 −5、常數項 2。","加減：括號前是負號，括號裡每一項都要變號。","除法：被除式＝除式×商＋餘式。"],"mem":["(a±b)²＝a²±2ab＋b²，中間是「2ab」，不是「ab」。","平方差：(a+b)(a−b)＝a²−b²。","括號前面是負號，裡面全變號。"],"qs":[{"q":"(x＋3)² ＝ ？","o":["x²＋6x＋9","x²＋9","x²＋3x＋9","x²＋6x＋6"],"tip":"公式：(a＋b)² ＝ a² ＋ 2ab ＋ b²\n這題 a＝x，b＝3\n第一項：a² ＝ x²\n中間項：2ab ＝ 2×x×3 ＝ 6x\n最後一項：b² ＝ 3² ＝ 9\n合起來：x²＋6x＋9\n答案：x²＋6x＋9\n技巧：中間項是「2ab」，不能漏掉 2，也不能寫成 x²＋9。","mem":"(a＋b)²＝a²＋2ab＋b²。"},{"q":"(2x−5)² ＝ ？","o":["4x²−20x＋25","4x²＋25","2x²−20x＋25","4x²−10x＋25"],"tip":"公式：(a−b)² ＝ a² − 2ab ＋ b²\n這題 a＝2x，b＝5\n第一項：a² ＝ (2x)² ＝ 4x²（2 和 x 都要平方）\n中間項：−2ab ＝ −2×2x×5 ＝ −20x\n最後一項：b² ＝ 5² ＝ 25\n合起來：4x²−20x＋25\n答案：4x²−20x＋25\n技巧：a 如果是 2x，平方時係數 2 也要平方變 4。","mem":"(a−b)²＝a²−2ab＋b²。"},{"q":"(x＋7)(x−7) ＝ ？","o":["x²−49","x²＋49","x²−14x−49","x²−7"],"tip":"公式：(a＋b)(a−b) ＝ a² − b²（平方差）\n這題 a＝x，b＝7\n第一步：a² ＝ x²\n第二步：b² ＝ 7² ＝ 49\n第三步：相減 → x²−49\n答案：x²−49\n技巧：兩個括號只差「＋」和「−」，中間項會互相抵消，只剩平方相減。","mem":"平方差：兩邊一加一減。"},{"t":"f","q":"利用乘法公式算 99²，答案是多少？（填數字）","a":["9801"],"s":"9801","tip":"想法：99 很接近 100，把它拆開。\n第一步：99 ＝ 100−1\n第二步：99² ＝ (100−1)²\n第三步：套用 (a−b)²＝a²−2ab＋b²\n　　　a²＝100²＝10000\n　　　2ab＝2×100×1＝200\n　　　b²＝1\n第四步：10000−200＋1 ＝ 9801\n答案：9801\n技巧：接近整百的數，拆成「整百±小數」再用乘法公式。","mem":"接近 100，用 (100−1)²。"},{"t":"f","q":"利用乘法公式算 51×49，答案是多少？（填數字）","a":["2499"],"s":"2499","tip":"想法：51 和 49 的平均是 50，一個多 1、一個少 1。\n第一步：51 ＝ 50＋1，49 ＝ 50−1\n第二步：51×49 ＝ (50＋1)(50−1)\n第三步：套用平方差 a²−b²\n　　　50² ＝ 2500\n　　　1² ＝ 1\n第四步：2500−1 ＝ 2499\n答案：2499\n技巧：兩數中間隔著一個整數，用平方差最快。","mem":"一個多、一個少，平方差。"},{"q":"(x＋2)(x＋5) ＝ ？","o":["x²＋7x＋10","x²＋10","x²＋7x＋7","x²＋3x＋10"],"tip":"方法：用分配律，一個一個乘（共 4 項）。\n① x × x ＝ x²\n② x × 5 ＝ 5x\n③ 2 × x ＝ 2x\n④ 2 × 5 ＝ 10\n合在一起：x²＋5x＋2x＋10\n合併同類項：5x＋2x ＝ 7x\n答案：x²＋7x＋10\n技巧：(x＋a)(x＋b) ＝ x²＋(a＋b)x＋ab，a＝2，b＝5，和是 7，積是 10。","mem":"(x＋a)(x＋b)＝x²＋(a＋b)x＋ab。"},{"q":"多項式 3x²−5x＋2 的一次項係數是多少？","o":["−5","5","3","2"],"tip":"第一步：把多項式寫清楚：3x² ＋ (−5x) ＋ 2\n第二步：一次項是 x 的那一項，也就是 −5x\n第三步：係數是 x 前面的數字，連符號一起算 → −5\n答案：−5\n技巧：係數要帶著正負號，不能只寫 5。","mem":"係數要帶著符號。"},{"q":"(3x²＋2x−1)−(x²−4x＋3) ＝ ？","o":["2x²＋6x−4","2x²−2x＋2","2x²＋6x＋2","4x²−2x−4"],"tip":"第一步：去括號。減號後面的括號，裡面每一項都要變號：\n　　−(x²−4x＋3) ＝ −x²＋4x−3\n第二步：寫成一行：3x²＋2x−1−x²＋4x−3\n第三步：同類項放一起：\n　　x² 項：3x²−x² ＝ 2x²\n　　x 項：2x＋4x ＝ 6x\n　　常數項：−1−3 ＝ −4\n第四步：合起來：2x²＋6x−4\n答案：2x²＋6x−4\n技巧：最常錯的是括號裡只變第一項的號，要「每一項」都變。","mem":"負號進括號，每項變號。"},{"q":"(x＋4)(x²−2x＋1) ＝ ？","o":["x³＋2x²−7x＋4","x³−2x²＋4","x³＋6x²＋x＋4","x³＋2x²＋x＋4"],"tip":"方法：把 (x＋4) 的每一項，分別乘後面整個括號。\n第一步：x × (x²−2x＋1) ＝ x³−2x²＋x\n第二步：4 × (x²−2x＋1) ＝ 4x²−8x＋4\n第三步：兩個結果相加：x³−2x²＋x＋4x²−8x＋4\n第四步：合併同類項：\n　　x² 項：−2x²＋4x² ＝ 2x²\n　　x 項：x−8x ＝ −7x\n第五步：x³＋2x²−7x＋4\n答案：x³＋2x²−7x＋4\n技巧：先分配、再合併。可以代 x＝1 檢查：左邊 5×0＝0，右邊 1＋2−7＋4＝0 ✓。","mem":"分配兩次，再合併。"},{"t":"f","q":"(x²＋5x＋6)÷(x＋2) 的商是什麼？（填式子，例如 x+1）","a":["x+3"],"s":"x＋3","tip":"方法一：因式分解再約分\n第一步：x²＋5x＋6 要找兩個數，相乘＝6、相加＝5 → 2 和 3\n第二步：x²＋5x＋6 ＝ (x＋2)(x＋3)\n第三步：除以 (x＋2)，上下約掉 (x＋2)\n第四步：剩下 x＋3\n方法二：長除法\n　　x²÷x＝x，x×(x＋2)＝x²＋2x，相減剩 3x＋6\n　　3x÷x＝3，3×(x＋2)＝3x＋6，相減剩 0\n　　商是 x＋3，餘數 0\n答案：x＋3\n技巧：能分解就先分解，除法變約分。","mem":"先分解，再約分。"},{"t":"f","q":"已知 (x＋y)²＝25，xy＝6，則 x²＋y² ＝ ？（填數字）","a":["13"],"s":"13","tip":"想法：已知 (x＋y)² 和 xy，要求 x²＋y²，把公式拆開。\n第一步：(x＋y)² ＝ x²＋2xy＋y²\n第二步：代入已知：25 ＝ x²＋y²＋2×6\n第三步：25 ＝ x²＋y²＋12\n第四步：x²＋y² ＝ 25−12 ＝ 13\n答案：13\n技巧：x²＋y² ＝ (x＋y)² − 2xy，這個變形很常考。","mem":"x²＋y²＝(x＋y)²−2xy。"}]},{"name":"二次方根與畢氏定理","one":"平方根有正有負；√ 只代表正的那個。根式要化簡，直角三角形用畢氏定理。","pts":["正數 a 有兩個平方根：√a 和 −√a；√a 專指正的。0 的平方根是 0，負數沒有（實數）平方根。","√(a²)＝|a|，例如 √((−3)²)＝3。","√a·√b＝√(ab)；√12＝2√3（把平方數提出）。","同類根式才能加減：3√2＋5√2＝8√2。","分母有理化：1/√3＝√3/3。","畢氏定理：直角三角形，兩股平方和＝斜邊平方，a²＋b²＝c²。常見：3-4-5、5-12-13。"],"mem":["√ 是正的，平方根有 ±。","√(a²)＝|a|。","a²＋b²＝c²，c 是斜邊。"],"qs":[{"q":"49 的平方根是什麼？","o":["±7","7","−7","49"],"tip":"第一步：想「哪個數的平方是 49」\n　　7² ＝ 49，(−7)² ＝ 49\n第二步：所以 49 的平方根有兩個：7 和 −7\n答案：±7\n技巧：問「平方根」要寫正負；問「√49」才只有 7。","mem":"平方根有正有負。"},{"q":"√81 ＝ ？","o":["9","±9","81","3"],"tip":"第一步：√81 是在問「哪個正數的平方是 81」\n第二步：9² ＝ 81\n第三步：√ 符號只代表正的那個\n答案：9\n技巧：看到 √ 就只取正值；要正負要自己寫 ±√。","mem":"√ 只取正。"},{"q":"√12 化簡後是多少？","o":["2√3","3√2","4√3","6"],"tip":"第一步：把 12 拆成「平方數 × 另一個數」：12 ＝ 4 × 3\n第二步：√12 ＝ √(4×3) ＝ √4 × √3\n第三步：√4 ＝ 2\n第四步：所以 √12 ＝ 2√3\n答案：2√3\n技巧：找根號裡最大的平方數（4、9、16、25…）提出來。","mem":"提出平方數。"},{"t":"f","q":"√2 × √8 ＝ ？（填數字）","a":["4"],"s":"4","tip":"第一步：根號相乘，裡面直接相乘：√2 × √8 ＝ √(2×8)\n第二步：2×8 ＝ 16\n第三步：√16 ＝ 4\n答案：4\n技巧：√a × √b ＝ √(ab)。也可以先化簡 √8＝2√2，再算 √2×2√2＝2×2＝4。","mem":"√a·√b＝√(ab)。"},{"q":"3√2 ＋ 5√2 ＝ ？","o":["8√2","8√4","15√2","8"],"tip":"第一步：兩項的根號都是 √2，是「同類根式」，可以合併\n第二步：把 √2 當成 x：3x＋5x ＝ 8x\n第三步：把 x 換回 √2 → 8√2\n答案：8√2\n技巧：只加係數，根號裡的數不變（不是 √4，也不是 15√2）。","mem":"同類根式，係數加減。"},{"q":"1/√3 分母有理化後是多少？","o":["√3/3","3√3","1/3","√3"],"tip":"目標：把分母的根號去掉（有理化）。\n第一步：分子分母同時乘 √3：(1×√3)／(√3×√3)\n第二步：分母 √3×√3 ＝ 3\n第三步：分子 1×√3 ＝ √3\n第四步：結果 √3／3\n答案：√3／3\n技巧：分母是什麼根號，就乘什麼根號。","mem":"上下同乘根號。"},{"t":"f","q":"直角三角形兩股長 6 和 8，斜邊長多少？（填數字）","a":["10"],"s":"10","tip":"公式：直角三角形 a²＋b²＝c²（c 是斜邊）\n第一步：6² ＝ 36\n第二步：8² ＝ 64\n第三步：36＋64 ＝ 100\n第四步：斜邊 c ＝ √100 ＝ 10\n答案：10\n技巧：6、8、10 是 3、4、5 的兩倍，看到就能直接答。","mem":"3-4-5 家族。"},{"t":"f","q":"直角三角形斜邊 13，一股 5，另一股長多少？（填數字）","a":["12"],"s":"12","tip":"公式：a²＋b²＝c²，已知斜邊 c＝13，一股 a＝5\n第一步：移項：b² ＝ c²−a²\n第二步：13² ＝ 169，5² ＝ 25\n第三步：b² ＝ 169−25 ＝ 144\n第四步：b ＝ √144 ＝ 12\n答案：12\n技巧：求「股」用相減，求「斜邊」才用相加。5、12、13 是常考的一組。","mem":"5-12-13。"},{"q":"√50 介於哪兩個連續整數之間？","o":["7 和 8","6 和 7","8 和 9","5 和 6"],"tip":"方法：找兩個最接近的「完全平方數」把 50 夾住。\n第一步：7² ＝ 49，8² ＝ 64\n第二步：49 ＜ 50 ＜ 64\n第三步：開根號：7 ＜ √50 ＜ 8\n答案：7 和 8\n技巧：先背 1 到 15 的平方，估算根號就很快。","mem":"夾在平方數之間。"},{"q":"三邊長 7、24、25 的三角形，是直角三角形嗎？","o":["是，因為 7²＋24²＝25²","不是，因為 7＋24＞25","不是，因為 7²＋24²＜25²","無法判斷"],"tip":"方法：畢氏逆定理：最長邊的平方，等不等於另外兩邊平方和？\n第一步：最長邊是 25\n第二步：7² ＋ 24² ＝ 49 ＋ 576 ＝ 625\n第三步：25² ＝ 625\n第四步：625 ＝ 625，成立 → 是直角三角形，25 是斜邊\n答案：是\n技巧：不是看「7＋24＞25」，那只是能不能組成三角形。","mem":"畢氏逆定理。"},{"q":"邊長 1 的正方形，對角線長是多少？","o":["√2","2","1","√3"],"tip":"第一步：畫一條對角線，把正方形切成兩個直角三角形\n第二步：兩股都是 1，對角線是斜邊\n第三步：1² ＋ 1² ＝ 2\n第四步：斜邊 ＝ √2\n答案：√2\n技巧：正方形對角線 ＝ 邊長 × √2。","mem":"正方形對角線＝邊×√2。"},{"q":"√((−3)²) ＝ ？","o":["3","−3","±3","9"],"tip":"第一步：先算括號裡：(−3)² ＝ 9\n第二步：再開根號：√9 ＝ 3\n答案：3\n技巧：√(a²) ＝ |a|（絕對值），結果不會是負的。不要直接消掉平方寫成 −3。","mem":"√(a²)＝|a|。"}]},{"name":"因式分解","one":"因式分解是把多項式變成乘積。先提公因式，再看能不能用公式或十字交乘。","pts":["提公因式：ax＋ay＝a(x＋y)。","平方差：a²−b²＝(a＋b)(a−b)。","完全平方：a²±2ab＋b²＝(a±b)²。","十字交乘：x²＋(p＋q)x＋pq＝(x＋p)(x＋q)。","先提公因式，再用公式；分解完可以乘回去檢查。"],"mem":["先提公因式，再用公式。","x²＋(和)x＋(積)＝(x＋p)(x＋q)。","乘回去檢查。"],"qs":[{"q":"6x²＋9x 因式分解是？","o":["3x(2x＋3)","3(2x²＋3x)","x(6x＋9)","6x(x＋9)"],"tip":"方法：提公因式。\n第一步：看係數：6 和 9 的最大公因數是 3\n第二步：看字母：x² 和 x 的公因式是 x\n第三步：最大公因式 ＝ 3x\n第四步：6x² ÷ 3x ＝ 2x；9x ÷ 3x ＝ 3\n第五步：寫成 3x(2x＋3)\n檢查：3x×2x＋3x×3 ＝ 6x²＋9x ✓\n答案：3x(2x＋3)\n技巧：要提到「最大」，係數和字母都要提。","mem":"公因式要提到最大。"},{"q":"x²−16 因式分解是？","o":["(x＋4)(x−4)","(x−4)²","(x＋4)²","(x＋8)(x−2)"],"tip":"方法：平方差 a²−b² ＝ (a＋b)(a−b)\n第一步：x² ＝ x²，16 ＝ 4²\n第二步：a＝x，b＝4\n第三步：寫成 (x＋4)(x−4)\n檢查：乘開 x²−4x＋4x−16 ＝ x²−16 ✓\n答案：(x＋4)(x−4)\n技巧：兩個平方「相減」才是平方差；相加不能這樣分。","mem":"平方差一加一減。"},{"q":"x²＋10x＋25 因式分解是？","o":["(x＋5)²","(x＋5)(x−5)","(x＋10)²","(x＋25)(x＋1)"],"tip":"方法：完全平方 a²＋2ab＋b² ＝ (a＋b)²\n第一步：首項 x² ＝ x²，a＝x\n第二步：末項 25 ＝ 5²，b＝5\n第三步：檢查中間項：2ab ＝ 2×x×5 ＝ 10x ✓（剛好是 10x）\n第四步：所以 ＝ (x＋5)²\n答案：(x＋5)²\n技巧：首尾是平方、中間是「2 倍乘積」，就是完全平方。","mem":"首尾平方，中間兩倍。"},{"q":"x²＋5x＋6 因式分解是？","o":["(x＋2)(x＋3)","(x＋1)(x＋6)","(x−2)(x−3)","(x＋5)(x＋6)"],"tip":"方法：十字交乘（常數項 6，一次項係數 5）\n第一步：找兩個數，相乘＝6：1×6、2×3\n第二步：哪一組相加＝5？2＋3＝5 ✓\n第三步：寫成 (x＋2)(x＋3)\n檢查：x²＋3x＋2x＋6 ＝ x²＋5x＋6 ✓\n答案：(x＋2)(x＋3)\n技巧：先看「積」，再看「和」。","mem":"積是常數項，和是一次項係數。"},{"q":"x²−x−12 因式分解是？","o":["(x−4)(x＋3)","(x＋4)(x−3)","(x−6)(x＋2)","(x−12)(x＋1)"],"tip":"方法：十字交乘（常數項 −12，一次項係數 −1）\n第一步：積是 −12 → 兩數一正一負\n第二步：列出：1×12、2×6、3×4\n第三步：和要等於 −1，所以差 1 的那一組：3 和 4，絕對值大的 4 要是負的\n第四步：兩數是 −4 和 3（−4＋3＝−1 ✓，−4×3＝−12 ✓）\n第五步：(x−4)(x＋3)\n答案：(x−4)(x＋3)\n技巧：和是負的，絕對值大的那個數是負的。","mem":"積負，一正一負。"},{"q":"2x²−8 因式分解是？","o":["2(x＋2)(x−2)","(2x＋2)(x−4)","2(x−2)²","(x＋2)(x−4)"],"tip":"方法：先提公因式，再用公式。\n第一步：2x² 和 −8 的公因數是 2\n第二步：提出 2：2(x²−4)\n第三步：括號裡 x²−4 是平方差：(x＋2)(x−2)\n第四步：合起來：2(x＋2)(x−2)\n檢查：2(x²−4) ＝ 2x²−8 ✓\n答案：2(x＋2)(x−2)\n技巧：每次先看有沒有公因式，最後還要檢查能不能再分。","mem":"先提，再公式。"},{"q":"4x²−12x＋9 因式分解是？","o":["(2x−3)²","(2x＋3)²","(4x−3)²","(2x−3)(2x＋3)"],"tip":"方法：完全平方 a²−2ab＋b² ＝ (a−b)²\n第一步：4x² ＝ (2x)²，a＝2x\n第二步：9 ＝ 3²，b＝3\n第三步：檢查中間：2ab ＝ 2×2x×3 ＝ 12x，題目是 −12x ✓（所以是減號）\n第四步：(2x−3)²\n答案：(2x−3)²\n技巧：中間項的符號，決定括號裡是加還是減。","mem":"中間是負，括號裡是減。"},{"q":"2x²＋7x＋3 因式分解是？","o":["(2x＋1)(x＋3)","(2x＋3)(x＋1)","(x＋1)(2x＋3)","(2x＋7)(x＋3)"],"tip":"方法：十字交乘（二次項有係數 2）\n第一步：左邊兩數相乘＝2：2x 和 x\n第二步：右邊兩數相乘＝3：1 和 3\n第三步：交叉相乘再相加，要等於 7x：\n　　2x×3 ＋ 1×x ＝ 6x＋x ＝ 7x ✓\n第四步：寫成 (2x＋1)(x＋3)\n檢查：2x²＋6x＋x＋3 ＝ 2x²＋7x＋3 ✓\n答案：(2x＋1)(x＋3)\n技巧：另一種擺法 (2x＋3)(x＋1) 交叉是 2x＋3x＝5x，不對，要試。","mem":"十字交乘，交叉相加。"},{"t":"f","q":"利用平方差，算 101²−99² ＝ ？（填數字）","a":["400"],"s":"400","tip":"方法：平方差 a²−b² ＝ (a＋b)(a−b)\n第一步：a＝101，b＝99\n第二步：a＋b ＝ 101＋99 ＝ 200\n第三步：a−b ＝ 101−99 ＝ 2\n第四步：相乘：200×2 ＝ 400\n答案：400\n技巧：兩個平方「相減」，先想平方差，比直接算 10201−9801 快很多。","mem":"平方差速算。"},{"q":"若 x²＋kx＋9 是完全平方式（k＞0），則 k ＝ ？","o":["6","3","9","18"],"tip":"想法：完全平方式 ＝ (x＋b)² ＝ x²＋2bx＋b²\n第一步：常數項 9 ＝ b²，所以 b ＝ 3（k＞0 取正）\n第二步：(x＋3)² ＝ x²＋2×3×x＋9 ＝ x²＋6x＋9\n第三步：對比 x²＋kx＋9，k ＝ 6\n答案：6\n技巧：k 就是「2 倍的根號常數」，k＝2×3＝6。若 k 可以是負的，k＝−6 也行。","mem":"k＝2×根號常數。"}]},{"name":"一元二次方程式","one":"ax²＋bx＋c＝0（a≠0）。可以用因式分解、配方、公式解。判別式能判斷有幾個解。","pts":["因式分解法：把一邊化成 0，另一邊分解成 (…)(…)＝0，每個括號等於 0。","開平方法：x²＝k（k≥0），x＝±√k。","公式解：x＝[−b±√(b²−4ac)]／(2a)。","判別式 D＝b²−4ac：D＞0 兩個相異實根，D＝0 兩個相等實根（重根），D＜0 無實根。","配方法：x²＋bx 要加 (b/2)²。","應用題：要檢查解合不合理（例如長度不能是負的）。"],"mem":["移項變 0，再分解。","D＞0 兩根，D＝0 一根，D＜0 沒有。","長度不能是負數。"],"qs":[{"q":"解 x²−5x＋6＝0，x ＝ ？","o":["2 或 3","−2 或 −3","1 或 6","−1 或 −6"],"tip":"方法：因式分解法\n第一步：已經是一邊為 0：x²−5x＋6＝0\n第二步：十字交乘：相乘＝6、相加＝−5 → −2 和 −3\n第三步：(x−2)(x−3) ＝ 0\n第四步：兩個括號乘起來是 0，至少有一個是 0\n　　x−2＝0 → x＝2\n　　x−3＝0 → x＝3\n答案：2 或 3\n技巧：解出來要代回去檢查：2²−10＋6＝0 ✓。","mem":"(x−a)(x−b)＝0 → x＝a 或 b。"},{"q":"解 x²＝9，x ＝ ？","o":["3 或 −3","3","−3","9"],"tip":"方法：開平方法\n第一步：x² ＝ 9\n第二步：兩邊開平方：x ＝ ±√9\n第三步：√9 ＝ 3，所以 x ＝ 3 或 x ＝ −3\n答案：3 或 −3\n技巧：開平方一定有正負兩個，不能只寫 3。","mem":"開平方有 ±。"},{"q":"解 x²＋4x＝0，x ＝ ？","o":["0 或 −4","4","0 或 4","−4"],"tip":"方法：提公因式（不要除以 x）\n第一步：x²＋4x ＝ 0\n第二步：提出 x：x(x＋4) ＝ 0\n第三步：x＝0 或 x＋4＝0\n第四步：x＝0 或 x＝−4\n答案：0 或 −4\n技巧：如果兩邊同除 x，會漏掉 x＝0 這個解。","mem":"不要除以 x，要提公因式。"},{"q":"解 2x²−x−1＝0，x ＝ ？","o":["1 或 −1/2","−1 或 1/2","2 或 −1","1 或 1/2"],"tip":"方法：因式分解法（十字交乘）\n第一步：2x²−x−1：左邊 2x 和 x，右邊 1 和 −1\n第二步：交叉：2x×(−1)＋1×x ＝ −2x＋x ＝ −x ✓\n第三步：(2x＋1)(x−1) ＝ 0\n第四步：2x＋1＝0 → x＝−1/2\n　　　　x−1＝0 → x＝1\n答案：1 或 −1/2\n技巧：解 2x＋1＝0 時，是 2x＝−1，再除以 2。","mem":"二次項有係數時用十字交乘。"},{"q":"用公式解解 x²−2x−1＝0，x ＝ ？","o":["1±√2","−1±√2","2±√2","1±2√2"],"tip":"方法：公式解 x ＝ [−b ± √(b²−4ac)] ÷ 2a\n第一步：寫出係數：a＝1，b＝−2，c＝−1\n第二步：算判別式：b²−4ac ＝ (−2)²−4×1×(−1) ＝ 4＋4 ＝ 8\n第三步：代入：x ＝ [2 ± √8] ÷ 2\n第四步：化簡 √8 ＝ 2√2：x ＝ [2 ± 2√2] ÷ 2\n第五步：約分：x ＝ 1 ± √2\n答案：1±√2\n技巧：−b 是「b 的相反數」，b＝−2，所以 −b＝2。","mem":"x＝(−b±√D)／2a。"},{"q":"x²−4x＋4＝0 的判別式是多少？有幾個解？","o":["D＝0，一個解（重根）","D＞0，兩個解","D＜0，沒有解","D＝16，兩個解"],"tip":"公式：判別式 D ＝ b²−4ac\n第一步：係數 a＝1，b＝−4，c＝4\n第二步：b² ＝ (−4)² ＝ 16\n第三步：4ac ＝ 4×1×4 ＝ 16\n第四步：D ＝ 16−16 ＝ 0\n第五步：D＝0 → 有兩個相等的實根（重根）\n　　　　驗證：(x−2)²＝0，x＝2\n答案：D＝0，重根\n技巧：D＞0 兩個解，D＝0 一個解（重根），D＜0 沒有實數解。","mem":"D＝0 重根。"},{"q":"x²＋x＋1＝0 的實數解有幾個？","o":["0 個","1 個","2 個","無限多個"],"tip":"公式：D ＝ b²−4ac\n第一步：係數 a＝1，b＝1，c＝1\n第二步：D ＝ 1²−4×1×1 ＝ 1−4 ＝ −3\n第三步：D＜0 → 沒有實數解\n答案：0 個\n技巧：算出來是負數，根號裡不能是負的，所以沒有實數解。","mem":"D＜0 無實根。"},{"q":"配方法：x²＋6x 要加上多少才是完全平方？","o":["9","6","3","36"],"tip":"目的：把 x²＋6x 變成 (x＋m)² 的樣子。\n第一步：看一次項係數：6\n第二步：取一半：6÷2 ＝ 3\n第三步：再平方：3² ＝ 9\n第四步：x²＋6x＋9 ＝ (x＋3)²\n答案：9\n技巧：口訣「一半再平方」。","mem":"加 (b/2)²。"},{"t":"f","q":"長方形的長比寬多 3，面積是 40，寬是多少？（填數字）","a":["5"],"s":"5","tip":"步驟：列方程式 → 解 → 檢查\n第一步：設寬 ＝ x，長 ＝ x＋3\n第二步：面積 ＝ 長×寬：x(x＋3) ＝ 40\n第三步：展開：x²＋3x ＝ 40，移項：x²＋3x−40 ＝ 0\n第四步：分解：相乘＝−40、相加＝3 → 8 和 −5\n　　　　(x＋8)(x−5) ＝ 0 → x＝−8 或 x＝5\n第五步：檢查：寬不能是負的，x＝−8 不合\n第六步：寬 ＝ 5（長 ＝ 8，面積 5×8＝40 ✓）\n答案：5\n技巧：應用題解出來要檢查合不合理。","mem":"長度不能是負數。"},{"t":"f","q":"x＝2 是 x²−kx＋6＝0 的一個根，k ＝ ？（填數字）","a":["5"],"s":"5","tip":"方法：x＝2 是根，代入方程式，等式一定成立。\n第一步：x²−kx＋6＝0，把 x＝2 代入\n第二步：2²−k×2＋6 ＝ 0\n第三步：4−2k＋6 ＝ 0\n第四步：10−2k ＝ 0\n第五步：2k ＝ 10，k ＝ 5\n檢查：x²−5x＋6 ＝ (x−2)(x−3)，確實有根 2 ✓\n答案：5\n技巧：「是它的根」＝代入後等式成立。","mem":"根代入，等式成立。"},{"q":"一個數的平方，等於它的 4 倍，這個數是多少？","o":["0 或 4","4","0","−4"],"tip":"方法：列方程式 → 因式分解\n第一步：設這個數是 x。「平方」是 x²，「4 倍」是 4x\n第二步：x² ＝ 4x\n第三步：移項：x²−4x ＝ 0\n第四步：提公因式：x(x−4) ＝ 0\n第五步：x＝0 或 x＝4\n檢查：0²＝0＝4×0 ✓；4²＝16＝4×4 ✓\n答案：0 或 4\n技巧：不要兩邊除以 x，會漏掉 0。","mem":"移項，提公因式。"}]},{"name":"統計資料處理","one":"一組資料可以用平均數、中位數、眾數來描述，也可以用全距看分散程度。","pts":["平均數＝全部加起來÷個數。","中位數：由小到大排好，中間那個；個數是偶數，取中間兩個的平均。","眾數：出現次數最多的數。","全距＝最大值−最小值，看資料分散多少。","四分位數：把排好的資料分成四等分的切點，四分位距＝Q3−Q1。","每個數都加同一個數：平均數也加那個數，全距不變。"],"mem":["先排序，再找中位數。","全距＝最大−最小。","平均＝總和÷個數。"],"qs":[{"q":"資料 3、5、7、9 的平均數是多少？","o":["6","5","7","24"],"tip":"公式：平均數 ＝ 總和 ÷ 個數\n第一步：總和：3＋5＋7＋9 ＝ 24\n第二步：個數：4 個\n第三步：24 ÷ 4 ＝ 6\n答案：6\n技巧：先加總，再除以「個數」。","mem":"平均＝總和÷個數。"},{"q":"資料 2、9、4、7、5 的中位數是多少？","o":["5","4","7","9"],"tip":"方法：先排序，再找中間。\n第一步：由小到大排：2、4、5、7、9\n第二步：共 5 個，中間是第 3 個\n第三步：第 3 個是 5\n答案：5\n技巧：沒有先排序是最常見的錯誤。","mem":"先排序。"},{"q":"資料 1、2、2、3、3、3、4 的眾數是多少？","o":["3","2","4","2.5"],"tip":"方法：數每個數出現幾次。\n第一步：1 出現 1 次\n第二步：2 出現 2 次\n第三步：3 出現 3 次\n第四步：4 出現 1 次\n第五步：3 次最多，眾數是 3\n答案：3\n技巧：眾數看的是「出現次數」，不是數字大小。","mem":"眾數＝出現最多次。"},{"q":"資料 4、6、8、10 的中位數是多少？","o":["7","6","8","8.5"],"tip":"方法：個數是偶數，中位數＝中間兩個數的平均。\n第一步：已排序：4、6、8、10（共 4 個）\n第二步：中間兩個是 6 和 8\n第三步：平均：(6＋8) ÷ 2 ＝ 7\n答案：7\n技巧：偶數個沒有「正中間的數」，要取中間兩個的平均。","mem":"偶數個，取中間兩個平均。"},{"t":"f","q":"資料 12、5、20、8 的全距是多少？（填數字）","a":["15"],"s":"15","tip":"公式：全距 ＝ 最大值 − 最小值\n第一步：最大值：20\n第二步：最小值：5\n第三步：20 − 5 ＝ 15\n答案：15\n技巧：全距只看最大和最小，和中間的數無關。","mem":"全距＝最大−最小。"},{"t":"f","q":"5 個數的平均數是 8，這 5 個數的總和是多少？（填數字）","a":["40"],"s":"40","tip":"想法：平均數的公式反過來用。\n第一步：平均數 ＝ 總和 ÷ 個數\n第二步：所以 總和 ＝ 平均數 × 個數\n第三步：8 × 5 ＝ 40\n答案：40\n技巧：「平均 × 個數 ＝ 總和」，求缺少的數時很好用。","mem":"總和＝平均×個數。"},{"q":"資料 1、2、3、4、5、6、7、8 的四分位距（Q3−Q1）是多少？","o":["4","2","6","3"],"tip":"方法：四分位距 ＝ Q3 − Q1（先排序，分成前後兩半）\n第一步：已排序：1、2、3、4、5、6、7、8（共 8 個）\n第二步：整組中位數＝(4＋5)÷2＝4.5，分成前半和後半\n第三步：前半：1、2、3、4 → Q1 ＝ (2＋3)÷2 ＝ 2.5\n第四步：後半：5、6、7、8 → Q3 ＝ (6＋7)÷2 ＝ 6.5\n第五步：Q3 − Q1 ＝ 6.5 − 2.5 ＝ 4\n答案：4\n技巧：Q1 是前半的中位數，Q3 是後半的中位數。","mem":"四分位距＝Q3−Q1。"},{"q":"一組資料每個數都加 5，下列哪個說法正確？","o":["平均數加 5，全距不變","平均數不變，全距加 5","平均數和全距都加 5","兩個都不變"],"tip":"方法：用一個小例子驗證。\n例：資料 1、2、3（平均 2，全距 2）\n每個都加 5：6、7、8\n新平均：7 ＝ 2＋5（平均數也加 5）\n新全距：8−6 ＝ 2（全距不變）\n答案：平均數加 5，全距不變\n技巧：全部一起平移，位置變了，但彼此的距離沒變。","mem":"平移：平均變，全距不變。"}]}];
+</script>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S=null;
+var best={};
+function loadBest(){try{best=JSON.parse(localStorage.getItem('m3best')||'{}')||{}}catch(e){best={}}}
+function saveBest(){try{localStorage.setItem('m3best',JSON.stringify(best))}catch(e){}}
+var log={};
+function loadLog(){try{log=JSON.parse(localStorage.getItem('m3log')||'{}')||{}}catch(e){log={}}}
+function saveLog(){try{localStorage.setItem('m3log',JSON.stringify(log))}catch(e){}}
+function qid(it){return it.ch+'|'+it.q.q}
+function rec(it,ok){var id=qid(it),r=log[id]||{n:0,w:0};r.n++;if(!ok)r.w++;r.last=ok?'ok':'bad';r.d=Date.now();log[id]=r;saveLog()}
+function fixLog(it){var r=log[qid(it)];if(r){r.last='ok';if(r.w>0)r.w--;saveLog()}}
+function wrongItems(){var r=[];allQs().forEach(function(it){var l=log[qid(it)];if(l&&l.last==='bad')r.push(it)});return r}
+function wcount(i){var n=0;wrongItems().forEach(function(it){if(it.ch===i)n++});return n?'待複習 '+n+' 題 · ':''}
+function updWb(){var n=wrongItems().length;$('wb').textContent='錯題本（'+n+' 題）';$('wb').disabled=!n;$('wl').disabled=!n}
+function renderWl(){var l=wrongItems(),h='';
+  if(!l.length){h='<p class="hint">目前沒有待複習的錯題。</p>'}
+  else{h='<ul class="miss">';l.forEach(function(it){var q=it.q,a=q.t==='f'?q.s:q.o[0],lg=log[qid(it)];
+    h+='<li><p class="qno">'+NL(it.ch)+'</p><p class="mq">'+esc(q.q)+'</p><p class="ma">正確答案：'+esc(a)+'</p><div class="blk"><b>怎麼想</b>'+esc(q.tip)+'</div><div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div><p class="note2">累積答錯 '+lg.w+' 次</p></li>'});h+='</ul>'}
+  $('wlBody').innerHTML=h;$('wlGo').hidden=!l.length}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function norm(s){return String(s).normalize('NFKC').replace(/[\s\u3000。，、．.]/g,'')}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+var views=['home','chap','play','end','wlp'];
+function show(v){views.forEach(function(x){$(x).hidden=(x!==v)});window.scrollTo(0,0)}
+
+function renderHome(){
+  var box=$('chs');box.innerHTML='';
+  CH.forEach(function(c,i){
+    var b=document.createElement('button');b.className='chc';b.type='button';
+    var bs=best[i];
+    if(bs!=null){b.classList.add('done')}
+    b.innerHTML='<span class="no">'+NL(i)+'</span><span class="nm">'+esc(c.name)+'</span><span class="bs">'+c.qs.length+' 題 · '+wcount(i)+(bs!=null?'最佳 <b>'+bs+'/'+c.qs.length+'</b>':'還沒玩過')+'</span>';
+    b.addEventListener('click',function(){openChap(i)});
+    box.appendChild(b);
+  });
+  $('mixBest').textContent=best.mix!=null?'混合挑戰最佳：'+best.mix+'/12':'';
+  updWb();
+}
+function openChap(i){
+  var c=CH[i];S={chap:i};
+  $('cNo').textContent=NL(i);
+  $('cName').textContent=c.name;
+  $('cOne').textContent=c.one;
+  $('cPts').innerHTML=c.pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+  $('cMem').innerHTML=c.mem.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+  $('cGo').textContent='開始練習（'+c.qs.length+' 題）';
+  show('chap');
+}
+function allQs(){var r=[];CH.forEach(function(c,i){c.qs.forEach(function(q){r.push({q:q,ch:i})})});return r}
+function startQuiz(items,mode,chap){
+  items.forEach(function(it){it.res=null;it.ord=null;it.hs=0});
+  S={items:items,i:0,ok:0,bad:0,missed:[],mode:mode,chap:chap,answered:false};
+  $('sOk').textContent='0';$('sBad').textContent='0';
+  show('play');renderQ();
+}
+function NL(i){return '第 '+['一','二','三','四','五','六','七','八','九','十'][i]+' 章'}
+function label(it){return NL(it.ch)}
+function renderQ(){
+  var it=S.items[S.i],q=it.q;S.answered=false;
+  $('pBar').style.width=(S.i/S.items.length*100)+'%';
+  $('qNo').textContent='第 '+(S.i+1)+' / '+S.items.length+' 題 · '+label(it)+(q.t==='f'?' · 填空':'');
+  $('qText').textContent=q.q;
+  $('fb').hidden=true;$('fb').innerHTML='';
+  $('nextBtn').hidden=true;$('prevBtn').hidden=(S.i===0);
+  var body=$('qBody');body.innerHTML='';
+  if(q.t==='f'){
+    var row=document.createElement('div');row.className='fillrow';
+    var inp=document.createElement('input');inp.type='text';inp.className='inp';inp.id='fin';inp.setAttribute('autocomplete','off');inp.setAttribute('aria-label','你的答案');inp.placeholder='輸入答案';
+    var go=document.createElement('button');go.type='button';go.className='btn';go.textContent='送出';
+    row.appendChild(inp);row.appendChild(go);body.appendChild(row);
+    var send=function(){if(S.answered)return;if(!inp.value.trim()){inp.focus();return}answerFill(it,inp,go)};
+    go.addEventListener('click',send);
+    inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();send()}});
+    inp.focus();
+  }else{
+    if(!it.ord)it.ord=shuffle(q.o.map(function(t,k){return k}));var opts=it.ord.map(function(k){return{t:q.o[k],ok:k===0}});
+    var wrap=document.createElement('div');wrap.className='opts';
+    opts.forEach(function(o){
+      var b=document.createElement('button');b.type='button';b.className='opt';b.textContent=o.t;b._ok=o.ok;
+      b.addEventListener('click',function(){answerMc(it,b,wrap)});
+      wrap.appendChild(b);
+    });
+    body.appendChild(wrap);
+  }
+  if(it.res)restore(it);
+}
+function restore(it){var q=it.q,r=it.res;S.answered=true;
+  if(q.t==='f'){var inp=$('fin');inp.value=r.pick;inp.disabled=true;inp.classList.add(r.ok?'ok':'bad');var g=inp.nextSibling;if(g)g.disabled=true;feedback(r.ok,q.s,q)}
+  else{Array.prototype.forEach.call($('qBody').firstChild.children,function(b){b.disabled=true;if(b._ok)b.classList.add('ok');else if(b.textContent===r.pick)b.classList.add('bad')});feedback(r.ok,q.o[0],q)}
+  afterAnswer()}
+function feedback(ok,ansText,q){
+  var h='<p class="verdict '+(ok?'ok':'bad')+'">'+(ok?'答對了':'答錯了，沒關係，看看怎麼想')+'</p>';
+  h+='<p class="ans">正確答案：'+esc(ansText)+'</p>';
+  h+='<div class="blk"><b>算式與技巧</b>'+esc(q.tip)+'</div>';
+  h+='<div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div>';
+  if(q.trap){h+='<div class="blk t"><b>容易錯</b>'+esc(q.trap)+'</div>'}
+  var fb=$('fb');fb.innerHTML=h;fb.hidden=false;
+}
+function afterAnswer(){
+  var last=S.i===S.items.length-1;
+  var nb=$('nextBtn');nb.textContent=last?'看結果':'下一題';nb.hidden=false;nb.focus();
+}
+function mark(ok,it){
+  S.answered=true;
+  if(ok){S.ok++}else{S.bad++;S.missed.push(it)}
+  rec(it,ok);
+  $('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+}
+function answerMc(it,btn,wrap){
+  if(S.answered)return;
+  var ok=!!btn._ok;
+  Array.prototype.forEach.call(wrap.children,function(b){
+    b.disabled=true;
+    if(b._ok)b.classList.add('ok');
+    else if(b===btn)b.classList.add('bad');
+  });
+  it.res={ok:ok,pick:btn.textContent};
+  mark(ok,it);
+  feedback(ok,it.q.o[0],it.q);
+  afterAnswer();
+}
+function answerFill(it,inp,go){
+  var v=norm(inp.value);
+  var ok=it.q.a.some(function(a){return norm(a)===v});
+  inp.disabled=true;go.disabled=true;
+  inp.classList.add(ok?'ok':'bad');
+  it.res={ok:ok,pick:inp.value};
+  mark(ok,it);
+  feedback(ok,it.q.s,it.q);
+  if(!ok){
+    var fix=document.createElement('button');fix.type='button';fix.className='btn ghost';fix.textContent='我的答案意思一樣，算我對';
+    fix.addEventListener('click',function(){
+      if(S.bad>0){S.bad--;S.ok++;if(it.res)it.res.ok=true;fixLog(it);var k=S.missed.indexOf(it);if(k>=0)S.missed.splice(k,1)}
+      $('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+      fix.disabled=true;fix.textContent='已改成答對';
+      var vd=document.querySelector('#fb .verdict');if(vd){vd.className='verdict ok';vd.textContent='答對了（你自己判斷）'}
+      inp.classList.remove('bad');inp.classList.add('ok');
+    });
+    $('fb').appendChild(fix);
+  }
+  afterAnswer();
+}
+function next(){
+  if(!S.answered)return;
+  if(S.i===S.items.length-1){finish();return}
+  S.i++;renderQ();
+}
+function finish(){
+  var n=S.items.length;
+  $('pBar').style.width='100%';
+  var retry=S.mode==='wrong';
+  $('eTitle').textContent=retry?'錯題練習完成':(S.mode==='mix'?'混合挑戰完成':NL(S.chap)+'完成');
+  $('eScore').textContent=S.ok+'/'+n;
+  var r=S.ok/n,msg;
+  if(r>=0.9)msg='很熟了。可以換下一章，或做混合挑戰。';
+  else if(r>=0.6)msg='不錯。把下面錯的題看一遍，再玩一次會更穩。';
+  else msg='先回去看這章的重點和口訣，再玩一次。';
+  $('eMsg').textContent=msg;
+  if(!retry){
+    var key=S.mode==='mix'?'mix':S.chap;
+    if(best[key]==null||S.ok>best[key]){best[key]=S.ok;saveBest()}
+  }
+  var m=$('eMiss');
+  if(S.missed.length){
+    var h='<h3>這次錯的題</h3><ul class="miss">';
+    S.missed.forEach(function(it){
+      var q=it.q,a=q.t==='f'?q.s:q.o[0];
+      h+='<li><p class="mq">'+esc(q.q)+'</p><p class="ma">正確答案：'+esc(a)+'</p><div class="blk"><b>算式與技巧</b>'+esc(q.tip)+'</div><div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div></li>';
+    });
+    h+='</ul>';m.innerHTML=h;
+  }else{m.innerHTML=''}
+  $('eWrong').hidden=!S.missed.length;
+  S.final={items:S.items,mode:S.mode,chap:S.chap,missed:S.missed.slice()};
+  show('end');
+}
+function chapItems(i){return shuffle(CH[i].qs.map(function(q){return{q:q,ch:i}}))}
+$('cGo').addEventListener('click',function(){startQuiz(chapItems(S.chap),'chap',S.chap)});
+$('cBack').addEventListener('click',function(){renderHome();show('home')});
+$('mix').addEventListener('click',function(){startQuiz(shuffle(allQs()).slice(0,12),'mix',null)});
+$('nextBtn').addEventListener('click',next);
+$('eHome').addEventListener('click',function(){renderHome();show('home')});
+$('eAgain').addEventListener('click',function(){
+  var f=S.final;
+  if(f.mode==='mix')startQuiz(shuffle(allQs()).slice(0,12),'mix',null);
+  else if(f.mode==='wrong'&&f.items.length){startQuiz(shuffle(f.items),'wrong',f.chap)}
+  else startQuiz(chapItems(f.chap),'chap',f.chap);
+});
+$('eWrong').addEventListener('click',function(){
+  var f=S.final;
+  startQuiz(shuffle(f.missed),'wrong',f.chap);
+});
+$('prevBtn').addEventListener('click',function(){if(S.i>0){S.i--;renderQ()}});
+$('quitBtn').addEventListener('click',function(){renderHome();show('home')});
+$('wb').addEventListener('click',function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),'wrong',null)});
+$('wl').addEventListener('click',function(){renderWl();show('wlp')});
+$('wlGo').addEventListener('click',function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),'wrong',null)});
+$('wlBack').addEventListener('click',function(){renderHome();show('home')});
+$('wlClr').addEventListener('click',function(){if(confirm('確定要清除全部答題紀錄嗎？清掉就找不回來。')){log={};saveLog();best={};saveBest();renderWl();renderHome()}});
+loadBest();loadLog();renderHome();show('home');
+})();
+</script>
+</body>
+</html>

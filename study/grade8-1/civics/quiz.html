@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國二上公民 章節闖關</title>
+<meta name="claude:search" content="國中二年級上學期公民（翰林版）按章練習：國家與民主治理、法治社會、權利保障與權力分立、中央政府、地方政府、政治參與。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+/* 設計：靛墨藍灰紙面，朝代時間軸當作視覺主線，答對用玉綠，答錯用磚橙 */
+:root{
+  --paper:#e9edf0;--card:#f8fafb;--ink:#1c2733;--mute:#58677a;--line:#c5ced8;
+  --indigo:#2c4a7a;--on:#ffffff;--ok:#1f7a5c;--okbg:#d8efe6;--bad:#a8431f;--badbg:#f6e0d6;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 var(--sans)}
+button,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+h1{font:900 clamp(28px,7vw,42px)/1.2 var(--serif);margin:8px 0 4px;letter-spacing:.04em}
+.sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+.ribbon{display:flex;align-items:center;overflow-x:auto;padding:14px 4px 10px;margin:0 0 18px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.ribbon span{position:relative;flex:0 0 auto;padding:0 12px;font:600 15px var(--serif);white-space:nowrap}
+.ribbon span::after{content:"";position:absolute;right:-1px;top:50%;width:2px;height:12px;margin-top:-6px;background:var(--line)}
+.ribbon span:last-child::after{display:none}
+.ribbon .on{color:var(--indigo)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px}
+.panel[hidden]{display:none}
+h2{font:900 24px/1.3 var(--serif);margin:0 0 4px}
+h3{font:600 15px var(--serif);color:var(--mute);letter-spacing:.1em;margin:18px 0 6px}
+.hint{color:var(--mute);margin:0 0 16px;font-size:15px}
+.btn{padding:10px 20px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--indigo)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn:focus-visible,.opt:focus-visible,.chc:focus-visible,.inp:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 4px}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:12px 0 4px}
+.chc{text-align:left;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--paper);cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.chc:hover{border-color:var(--indigo)}
+.chc .no{font:700 13px var(--serif);color:var(--mute);letter-spacing:.1em}
+.chc .nm{font:600 18px/1.4 var(--serif)}
+.chc .bs{font-size:14px;color:var(--mute)}
+.chc .bs b{color:var(--ink)}
+.chc.done{border-color:var(--ok)}
+.one{font:600 19px/1.6 var(--serif);margin:6px 0 4px;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper)}
+.pl{margin:0;padding-left:1.2em}
+.pl li{margin:4px 0}
+.mm{margin:0;padding-left:1.2em;color:var(--ok);font-weight:500}
+.mm li{margin:4px 0}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:0 0 12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--indigo);transition:width .3s}
+.qno{font:600 14px var(--serif);color:var(--mute);letter-spacing:.08em}
+.q{font:600 20px/1.6 var(--serif);margin:4px 0 14px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{text-align:left;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--indigo)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.fillrow{display:flex;gap:8px;flex-wrap:wrap}
+.inp{flex:1 1 180px;min-width:0;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);font-size:18px}
+.inp.ok{border-color:var(--ok);background:var(--okbg)}
+.inp.bad{border-color:var(--bad);background:var(--badbg)}
+.fb{margin:14px 0 0}
+.fb[hidden]{display:none}
+.verdict{font:900 20px var(--serif);margin:0 0 4px}
+.verdict.ok{color:var(--ok)}
+.verdict.bad{color:var(--bad)}
+.ans{margin:0 0 10px;font-weight:700}
+.blk{margin:8px 0 0;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper);font-size:16px}
+.blk b{display:block;font:600 13px var(--serif);letter-spacing:.12em;color:var(--mute);margin-bottom:2px}
+.blk.m{border-left-color:var(--ok)}
+.blk.t{border-left-color:var(--bad)}
+.score{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.score li{padding:2px 10px;border:1px solid var(--line);border-radius:99px}
+.end{text-align:center;padding:6px 0 0}
+.end .big{font:900 52px var(--serif);color:var(--indigo);margin:0}
+.miss{text-align:left;margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.miss li{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.miss .mq{font-weight:700;margin:0 0 4px}
+.miss .ma{color:var(--ok);font-weight:700;margin:0 0 4px}
+.note{margin:18px 0 0;font-size:13.5px;color:var(--mute)}
+@media (max-width:520px){.panel{padding:16px 14px}}
+
+.wl{margin:0;padding:0}
+.note2{margin:6px 0 0;font-size:13.5px;color:var(--mute)}
+.btn.sm{padding:8px 14px;font-size:15px}
+.actions .grow{flex:1}
+</style>
+
+<main class="wrap">
+  <h1>國二上公民 章節闖關</h1>
+  <p class="sub">翰林版 八年級上學期，民主政治的運作，六章各自練習。題目是依常考重點原創的，不是歷年原題。</p>
+
+  <section class="panel" id="home">
+    <h2>選一章開始</h2>
+    <p class="hint">先點章名看重點，再開始練習。答對答錯都會告訴你怎麼想、怎麼記。</p>
+    <div class="chs" id="chs"></div>
+    <div class="actions"><button class="btn" id="wb" disabled>錯題本</button><button class="btn ghost" id="wl" disabled>看錯題清單</button><button class="btn ghost" id="mix">全部混合挑戰（隨機 12 題）</button></div>
+    <p class="note" id="mixBest"></p>
+  </section>
+
+  <section class="panel" id="chap" hidden>
+    <p class="qno" id="cNo"></p>
+    <h2 id="cName"></h2>
+    <p class="one" id="cOne"></p>
+    <h3>重點</h3>
+    <ul class="pl" id="cPts"></ul>
+    <h3>口訣</h3>
+    <ul class="mm" id="cMem"></ul>
+    <div class="actions">
+      <button class="btn" id="cGo">開始練習</button>
+      <button class="btn ghost" id="cBack">回章列表</button>
+    </div>
+  </section>
+
+  <section class="panel" id="play" hidden>
+    <ul class="score" aria-label="戰績">
+      <li>答對 <b id="sOk">0</b></li>
+      <li>答錯 <b id="sBad">0</b></li>
+    </ul>
+    <div class="bar" aria-hidden="true"><i id="pBar" style="width:0%"></i></div>
+    <p class="qno" id="qNo"></p>
+    <p class="q" id="qText"></p>
+    <div id="qBody"></div>
+    <div class="fb" id="fb" hidden aria-live="polite"></div>
+    <div class="actions"><button class="btn ghost" id="prevBtn" hidden>上一題</button><button class="btn" id="nextBtn" hidden>下一題</button><button class="btn ghost sm" id="quitBtn">回首頁</button></div>
+  </section>
+
+  <section class="panel" id="wlp" hidden>
+    <h2>錯題清單</h2>
+    <p class="hint">這裡是你答錯、還沒答對過的題。再答對一次，就會從清單拿掉。紀錄存在這個瀏覽器裡。</p>
+    <div id="wlBody"></div>
+    <div class="actions"><button class="btn" id="wlGo">練習這些錯題</button><button class="btn ghost" id="wlBack">回首頁</button><button class="btn ghost sm" id="wlClr">清除全部紀錄</button></div>
+  </section>
+
+  <section class="panel" id="end" hidden>
+    <div class="end">
+      <h2 id="eTitle">完成</h2>
+      <p class="big" id="eScore">0/0</p>
+      <p class="hint" id="eMsg"></p>
+    </div>
+    <div id="eMiss"></div>
+    <div class="actions" style="justify-content:center">
+      <button class="btn" id="eWrong" hidden>只練錯的題</button>
+      <button class="btn ghost" id="eAgain">再玩一次</button>
+      <button class="btn ghost" id="eHome">回章列表</button>
+    </div>
+  </section>
+</main>
+
+<script>
+/* 題庫：選擇題 o 的第一個選項是正確答案（顯示時會打亂）；填空題 t:'f'，a 是可接受的答案 */
+var CH=[
+{name:'國家與民主治理',
+ one:'國家有四個要素；政府是國家的治理機構。民主的核心是主權在民，人民可以參與政策。',
+ pts:['國家四要素：人民、領土、政府、主權。','國家和政府不同：政府是治理國家的機構，可以更換；國家的領土和人民不會因為政府換人就消失。','民主政治的特色：主權在民、多數決同時尊重少數、人民可以透過選舉更換政府。','民主治理：政府訂政策前，要給人民表達意見的機會，例如公聽會、座談、陳情。'],
+ mem:['國家四要素：人、地、政府、主權。','政府會換，國家還在。','主權在民。'],
+ qs:[
+ {q:'下列哪一項不是國家的四要素之一？',o:['政黨','人民','領土','主權'],tip:'國家四要素是人民、領土、政府、主權。政黨不是構成國家的要素。',mem:'人地府權。'},
+ {q:'選舉後換了新的執政團隊，這代表什麼？',o:['政府換人了，國家還是同一個國家','國家換成新國家','領土改變','人民換掉了'],tip:'政府是治理的機構，會更換；國家是長期存在的。',mem:'政府會換，國家不換。'},
+ {q:'「主權在民」是什麼意思？',o:['國家最高的權力屬於全體人民','只有總統才有權力','主權屬於政黨','主權屬於軍隊'],tip:'民主國家的權力來自人民，人民透過選舉等方式行使。',mem:'權力來自人民。'},
+ {q:'民主國家的「多數決」要注意什麼？',o:['要同時尊重少數人的權利','少數人不必被尊重','多數永遠對','多數決就是投票決定一切'],tip:'多數決是做決定的方法，但不能侵害少數人的基本權利。',mem:'多數決，也要尊重少數。'},
+ {q:'政府在訂定重要政策前，舉辦公聽會，主要目的是什麼？',o:['讓人民表達意見，讓決策更周全','拖延時間','讓官員休息','只是形式，沒有作用'],tip:'民主治理要讓人民有參與和表達意見的機會。',mem:'政策前，先聽人民。'},
+ {q:'下列哪一個是民主政府和專制政府的差別？',o:['民主政府可由人民透過選舉更換','民主政府沒有法律','專制政府一定比較有效率','民主政府沒有領導人'],tip:'民主的關鍵：人民有管道更換執政者。',mem:'人民能換掉政府＝民主。'},
+ {q:'下列哪個說法正確？',o:['政府是國家的一部分，用來治理國家','政府就是國家','國家就是總統','政府永遠不會換'],tip:'政府只是治理的機構，不等於國家。',mem:'政府≠國家。'},
+ {q:'「人民」在國家要素裡是指什麼？',o:['構成國家的全體國民','只有當官的人','只有有錢人','只有投票的人'],tip:'人民是國家的組成者，不分職業和身分。',mem:'人民＝國民。'},
+ {t:'f',q:'國家四要素是人民、領土、政府，還有什麼？（填兩個字）',a:['主權'],s:'主權',tip:'主權是國家對內最高、對外獨立的權力。',mem:'人地府權。'}
+ ]},
+{name:'法治社會',
+ one:'法治就是依法律來治理，人人（包括掌權的人）都要守法；法律也有高低位階。',
+ pts:['法治：依法律治理，人人守法，包括政府官員；人治：依統治者個人想法治理。','法治的好處：規則公開、可預期、比較公平。','法律位階：憲法 ＞ 法律 ＞ 命令。','下位階的規定不能牴觸上位階的規定：命令不能牴觸法律，法律不能牴觸憲法。','法律由立法院制定，總統公布；命令由行政機關訂定。'],
+ mem:['憲法最大，法律次之，命令最小。','下位不能違反上位。','法律由立法院通過。'],
+ qs:[
+ {q:'法治和人治最大的差別是什麼？',o:['法治依法律，人治依統治者個人意志','法治沒有領導人','人治比較公平','法治只管人民'],tip:'法治：人人守法，連掌權者也要守；人治容易因人而異。',mem:'法治看法律，人治看人。'},
+ {q:'法律位階由高到低，正確的是？',o:['憲法、法律、命令','法律、憲法、命令','命令、法律、憲法','憲法、命令、法律'],tip:'憲法是國家最高的法，法律不能違反憲法，命令不能違反法律。',mem:'憲、法、命。'},
+ {q:'行政機關訂的命令，如果和法律牴觸，會怎樣？',o:['不能適用（無效）','以命令為準','兩個都有效','法律失效'],tip:'位階低的不能違反位階高的。',mem:'命令不能違反法律。'},
+ {q:'我國的「法律」是由哪個機關制定的？',o:['立法院','行政院','司法院','監察院'],tip:'立法院是最高立法機關，通過後由總統公布。',mem:'法律＝立法院。'},
+ {q:'下列哪一項是法治社會的特色？',o:['政府官員也要依法行事','官員可以不受法律限制','法律只用來管人民','規則可以隨時由首長決定'],tip:'法治要求所有人，包括掌權者，都受法律拘束。',mem:'人人守法，包含官員。'},
+ {q:'一條法律違反憲法，會怎樣？',o:['不能有效','還是有效','只有部分人要遵守','自動變成命令'],tip:'憲法是最高位階，法律不能違反。',mem:'法律不能違憲。'},
+ {q:'法治的好處，下列何者最正確？',o:['規則公開，大家可以預期結果','官員說了算','不用規則','讓少數人得利'],tip:'法律事先公布，大家知道怎麼做會有什麼結果。',mem:'可預期、較公平。'},
+ {q:'「依統治者個人想法決定怎麼處理」，這比較接近哪一種？',o:['人治','法治','民主','自治'],tip:'沒有固定規則，看掌權者心情，是人治。',mem:'看人決定＝人治。'},
+ {t:'f',q:'依法律來治理國家，叫做什麼？（填兩個字）',a:['法治'],s:'法治',tip:'相反是人治。',mem:'依法＝法治。'}
+ ]},
+{name:'權利保障與權力分立',
+ one:'憲法是保障人民權利的書，也限制政府權力。權力分開、互相制衡，才不容易濫權。',
+ pts:['憲法被稱為人民權利的保障書；政府的權力要依憲法規定。','權力分立：把政府的權力分給不同機關，互相制衡，防止濫用權力。','三權：行政、立法、司法。我國中央政府是行政、立法、司法、考試、監察五個機關（五院）。','人民基本權利例如：平等權、自由權（如言論自由）、參政權（如投票）。','限制人民的權利，要有正當理由，並且要以法律規定。'],
+ mem:['憲法保障人權，限制政府。','權力分開，互相制衡。','限制人權，要有理由、要有法律。'],
+ qs:[
+ {q:'為什麼說憲法是「人民權利的保障書」？',o:['它規定人民的基本權利，也限制政府的權力','它只規定人民的義務','它是政府的命令','它規定誰可以當官'],tip:'憲法一方面保障權利，一方面限制政府，避免侵害人民。',mem:'保障人民，限制政府。'},
+ {q:'實施「權力分立與制衡」，最主要目的是什麼？',o:['防止權力集中、被濫用','讓政府沒有效率','讓人民不必投票','讓法官決定一切'],tip:'權力分給不同機關，互相監督，就不容易被濫用。',mem:'分權，防濫權。'},
+ {q:'一般所說的「三權」是指哪三個？',o:['行政、立法、司法','總統、立法、監察','考試、監察、司法','行政、考試、監察'],tip:'行政執行、立法訂法、司法審判。我國另外有考試和監察，合成五權。',mem:'行立司。'},
+ {q:'「言論自由」屬於哪一類基本權利？',o:['自由權','平等權','參政權','社會權'],tip:'表達意見、信仰、居住遷徙等，都屬於自由權。',mem:'說話、信仰＝自由。'},
+ {q:'「年滿一定年齡的公民可以投票」屬於哪一類權利？',o:['參政權','自由權','平等權','財產權'],tip:'參與政治，如選舉、罷免，是參政權。',mem:'投票＝參政。'},
+ {q:'「在法律之前，人人平等」是什麼權利的精神？',o:['平等權','參政權','受益權','自由權'],tip:'不因性別、種族、宗教、階級等不同而被不合理對待。',mem:'一視同仁＝平等。'},
+ {q:'政府要限制人民的某項權利，下列何者正確？',o:['要有正當理由，且依法律規定','首長認為需要就可以','只要多數人同意就可以','不用任何規定'],tip:'限制人權必須有正當理由，且要以法律為依據。',mem:'有理由，要依法。'},
+ {q:'三權分立若失去制衡，最可能發生什麼？',o:['權力被濫用，侵害人民','政府效率一定變好','人民更自由','法律不用遵守'],tip:'沒有制衡，權力集中就容易濫用。',mem:'沒制衡，易濫權。'},
+ {t:'f',q:'我國中央政府有行政、立法、司法、考試和什麼五個機關？（填兩個字）',a:['監察'],s:'監察',tip:'五院：行政院、立法院、司法院、考試院、監察院。',mem:'行立司考監。'}
+ ]},
+{name:'中央政府',
+ one:'我國中央政府有總統和五院。要記每個機關做什麼事。',
+ pts:['總統是國家元首，由人民直接選舉產生，任期 4 年，可連任一次。','行政院是最高行政機關，院長由總統任命。','立法院是最高立法機關，立法委員由人民選出，任期 4 年。','司法院是最高司法機關，掌管審判（法院）和憲法的解釋與審理。','考試院掌管考試和公務人員的任用；監察院行使彈劾、糾舉、糾正和審計等職權。'],
+ mem:['行政院執行、立法院訂法、司法院審判。','考試院管考試，監察院管糾舉彈劾。','總統任期 4 年。'],
+ qs:[
+ {q:'我國的「國家元首」是誰？',o:['總統','行政院長','立法院長','司法院長'],tip:'總統是國家元首，代表國家。行政院長是最高行政機關首長。',mem:'元首＝總統。'},
+ {q:'我國最高的行政機關是哪個？',o:['行政院','立法院','司法院','考試院'],tip:'行政院負責執行法律、推動政策。',mem:'執行＝行政院。'},
+ {q:'負責制定法律的是哪個機關？',o:['立法院','行政院','監察院','考試院'],tip:'立法院審查法案、預算，是最高立法機關。',mem:'訂法＝立法院。'},
+ {q:'法院審理案件，屬於哪個院系統？',o:['司法院','立法院','行政院','考試院'],tip:'司法院負責審判，各級法院屬於司法系統。',mem:'審判＝司法院。'},
+ {q:'負責辦理公務人員考試的是哪個院？',o:['考試院','監察院','行政院','司法院'],tip:'考試院掌管考試、銓敘等。',mem:'考試＝考試院。'},
+ {q:'負責彈劾公務人員的是哪個院？',o:['監察院','考試院','立法院','行政院'],tip:'監察院有彈劾、糾舉、糾正和審計權，用來監督公務人員。',mem:'彈劾＝監察院。'},
+ {q:'總統是怎麼產生的？',o:['由人民直接選舉','由立法院選出','由行政院長指定','由法官選出'],tip:'我國總統由人民直接選舉產生。',mem:'總統民選。'},
+ {q:'行政院長是怎麼來的？',o:['由總統任命','由人民直接選舉','由立法院抽籤','由司法院推選'],tip:'行政院長由總統任命。',mem:'院長由總統任。'},
+ {t:'f',q:'我國總統的任期是幾年？（填數字）',a:['4','四','４'],s:'4',tip:'任期 4 年，連選得連任一次。',mem:'4 年一任。'}
+ ]},
+{name:'地方政府',
+ one:'地方有直轄市和縣（市），要有地方首長和地方議會。地方自治讓地方的事由地方決定。',
+ pts:['我國地方政府分為直轄市、縣（市）。縣以下還有鄉（鎮、市）等。','地方首長：直轄市長、縣（市）長，由人民選出，任期 4 年。','地方議會：直轄市議會、縣（市）議會，負責審預算、訂自治法規，由議員組成。','地方自治：地方的事，原則上由地方自己決定，但不能違反法律。','中央和地方事務分工：國防、外交等是中央；地方的公共交通、市區建設等多由地方處理。'],
+ mem:['地方：首長＋議會。','地方自治規定，不能違反法律。','國防外交歸中央。'],
+ qs:[
+ {q:'下列哪一個是我國的地方政府層級？',o:['直轄市、縣（市）','只有縣','只有鄉鎮','只有省'],tip:'現行地方政府：直轄市、縣（市）、再往下有鄉（鎮、市）。',mem:'直轄市＋縣市。'},
+ {q:'直轄市的行政首長稱為什麼？',o:['市長','縣長','院長','署長'],tip:'直轄市是市長；縣是縣長；縣轄市也有市長。',mem:'直轄市→市長。'},
+ {q:'縣（市）議會的主要工作是什麼？',o:['審預算、制定地方自治法規','執行中央政策','審判案件','考試用人'],tip:'議會是地方的立法和監督機關。',mem:'議會＝審預算、訂自治法規。'},
+ {q:'地方自治的意思最接近下列哪一項？',o:['地方的事務由地方自己決定','地方可以不守法律','地方不需要經費','中央完全不管'],tip:'地方有自己的組織和權限，但不能違反法律。',mem:'地方事，地方管。'},
+ {q:'地方政府訂的自治法規，不能違反什麼？',o:['法律和憲法','地方習慣','市長心情','鄰近縣市的規定'],tip:'位階比法律低，所以不能抵觸。',mem:'下位不能違反上位。'},
+ {q:'下列哪一項事務主要是中央政府負責？',o:['國防','社區公園','縣市內公車路線','路燈維修'],tip:'國防、外交等是全國性的事務，由中央負責。',mem:'全國性＝中央。'},
+ {q:'縣（市）長是怎麼產生的？',o:['由人民選舉','由總統指定','由議會議長指定','由法院選出'],tip:'地方首長由人民選舉產生，任期 4 年。',mem:'地方首長民選。'},
+ {q:'地方政府的組成有哪兩部分？',o:['行政首長和議會','總統和議會','法院和監察院','考試院和議會'],tip:'地方行政首長負責執行，議會負責審議和監督。',mem:'首長＋議會。'},
+ {t:'f',q:'地方首長（市長、縣長）的任期是幾年？（填數字）',a:['4','四','４'],s:'4',tip:'任期 4 年。',mem:'4 年。'}
+ ]},
+{name:'政治參與',
+ one:'人民可以用投票、連署、參加團體等方式參與政治。選舉要公平，有四大原則。',
+ pts:['政治參與：人民用各種方式影響公共事務，例如投票、參加公聽會、陳情、連署、加入政黨或團體。','投票是最常見的政治參與方式。','公平選舉的原則：普通（符合資格的人都可投）、平等（一人一票）、直接（直接投給候選人）、無記名（秘密投票）。','不只選舉，平時也可以關心公共事務、參與討論。'],
+ mem:['普、平、直、無記名。','一人一票。','參與不只投票。'],
+ qs:[
+ {q:'下列哪一種屬於政治參與？',o:['參加公聽會表達意見','在家睡覺','只在朋友間抱怨','只看電視不討論'],tip:'政治參與是用實際的方式影響公共事務，例如公聽會、陳情、投票。',mem:'有行動才是參與。'},
+ {q:'「一人一票」符合選舉的哪個原則？',o:['平等','普通','直接','無記名'],tip:'每個人票數一樣，票票等值，就是平等。',mem:'一人一票＝平等。'},
+ {q:'「符合資格的公民，不因性別、財產等區別而都能投票」是哪個原則？',o:['普通','平等','直接','無記名'],tip:'普通＝資格符合的人都能投。',mem:'人人有資格＝普通。'},
+ {q:'投票時不寫姓名，是為了什麼？',o:['保護投票人的自由，避免被施壓','節省紙張','讓計票更快','讓候選人知道誰投他'],tip:'無記名（秘密）投票，才能依自己的想法選。',mem:'無記名保護自由。'},
+ {q:'「選民自己親自把票投給候選人，不是由別人轉投」是哪個原則？',o:['直接','普通','平等','無記名'],tip:'直接＝由選民直接選出，不經過中間人轉投。',mem:'不經轉手＝直接。'},
+ {q:'下列哪一項不屬於選舉的四大原則？',o:['公開','普通','平等','直接'],tip:'四大原則：普通、平等、直接、無記名。「公開」與無記名相反。',mem:'普平直無記名。'},
+ {q:'除了投票，下列哪一種也是政治參與的方式？',o:['連署支持一項提案','拒絕所有公共事務','只在網路匿名罵人','不關心也不討論'],tip:'連署、陳情、參加團體，都是理性的參與方式。',mem:'連署、陳情也算。'},
+ {q:'為什麼說「投票是重要的政治參與」？',o:['人民可以選出代表、表達意見','因為一定會贏','因為能領錢','因為不投會被罰'],tip:'投票讓人民決定由誰代表自己做決策。',mem:'投票＝表達意見。'},
+ {t:'f',q:'「普通、平等、直接」和什麼投票，合稱選舉四原則？（填四個字）',a:['無記名','無記名投票'],s:'無記名',tip:'普通、平等、直接、無記名。',mem:'普平直無記名。'}
+ ]}
+];
+</script>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S=null;
+var best={};
+function loadBest(){try{best=JSON.parse(localStorage.getItem('v3best')||'{}')||{}}catch(e){best={}}}
+function saveBest(){try{localStorage.setItem('v3best',JSON.stringify(best))}catch(e){}}
+var log={};
+function loadLog(){try{log=JSON.parse(localStorage.getItem('v3log')||'{}')||{}}catch(e){log={}}}
+function saveLog(){try{localStorage.setItem('v3log',JSON.stringify(log))}catch(e){}}
+function qid(it){return it.ch+'|'+it.q.q}
+function rec(it,ok){var id=qid(it),r=log[id]||{n:0,w:0};r.n++;if(!ok)r.w++;r.last=ok?'ok':'bad';r.d=Date.now();log[id]=r;saveLog()}
+function fixLog(it){var r=log[qid(it)];if(r){r.last='ok';if(r.w>0)r.w--;saveLog()}}
+function wrongItems(){var r=[];allQs().forEach(function(it){var l=log[qid(it)];if(l&&l.last==='bad')r.push(it)});return r}
+function wcount(i){var n=0;wrongItems().forEach(function(it){if(it.ch===i)n++});return n?'待複習 '+n+' 題 · ':''}
+function updWb(){var n=wrongItems().length;$('wb').textContent='錯題本（'+n+' 題）';$('wb').disabled=!n;$('wl').disabled=!n}
+function renderWl(){var l=wrongItems(),h='';
+  if(!l.length){h='<p class="hint">目前沒有待複習的錯題。</p>'}
+  else{h='<ul class="miss">';l.forEach(function(it){var q=it.q,a=q.t==='f'?q.s:q.o[0],lg=log[qid(it)];
+    h+='<li><p class="qno">'+NL(it.ch)+'</p><p class="mq">'+esc(q.q)+'</p><p class="ma">正確答案：'+esc(a)+'</p><div class="blk"><b>怎麼想</b>'+esc(q.tip)+'</div><div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div><p class="note2">累積答錯 '+lg.w+' 次</p></li>'});h+='</ul>'}
+  $('wlBody').innerHTML=h;$('wlGo').hidden=!l.length}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function norm(s){return String(s).normalize('NFKC').replace(/[\s\u3000。，、．.]/g,'')}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+var views=['home','chap','play','end','wlp'];
+function show(v){views.forEach(function(x){$(x).hidden=(x!==v)});window.scrollTo(0,0)}
+
+function renderHome(){
+  var box=$('chs');box.innerHTML='';
+  CH.forEach(function(c,i){
+    var b=document.createElement('button');b.className='chc';b.type='button';
+    var bs=best[i];
+    if(bs!=null){b.classList.add('done')}
+    b.innerHTML='<span class="no">'+NL(i)+'</span><span class="nm">'+esc(c.name)+'</span><span class="bs">'+c.qs.length+' 題 · '+wcount(i)+(bs!=null?'最佳 <b>'+bs+'/'+c.qs.length+'</b>':'還沒玩過')+'</span>';
+    b.addEventListener('click',function(){openChap(i)});
+    box.appendChild(b);
+  });
+  $('mixBest').textContent=best.mix!=null?'混合挑戰最佳：'+best.mix+'/12':'';
+  updWb();
+}
+function openChap(i){
+  var c=CH[i];S={chap:i};
+  $('cNo').textContent=NL(i);
+  $('cName').textContent=c.name;
+  $('cOne').textContent=c.one;
+  $('cPts').innerHTML=c.pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+  $('cMem').innerHTML=c.mem.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+  $('cGo').textContent='開始練習（'+c.qs.length+' 題）';
+  show('chap');
+}
+function allQs(){var r=[];CH.forEach(function(c,i){c.qs.forEach(function(q){r.push({q:q,ch:i})})});return r}
+function startQuiz(items,mode,chap){
+  items.forEach(function(it){it.res=null;it.ord=null;it.hs=0});
+  S={items:items,i:0,ok:0,bad:0,missed:[],mode:mode,chap:chap,answered:false};
+  $('sOk').textContent='0';$('sBad').textContent='0';
+  show('play');renderQ();
+}
+function NL(i){return '第 '+['一','二','三','四','五','六','七','八','九','十'][i]+' 章'}
+function label(it){return NL(it.ch)}
+function renderQ(){
+  var it=S.items[S.i],q=it.q;S.answered=false;
+  $('pBar').style.width=(S.i/S.items.length*100)+'%';
+  $('qNo').textContent='第 '+(S.i+1)+' / '+S.items.length+' 題 · '+label(it)+(q.t==='f'?' · 填空':'');
+  $('qText').textContent=q.q;
+  $('fb').hidden=true;$('fb').innerHTML='';
+  $('nextBtn').hidden=true;$('prevBtn').hidden=(S.i===0);
+  var body=$('qBody');body.innerHTML='';
+  if(q.t==='f'){
+    var row=document.createElement('div');row.className='fillrow';
+    var inp=document.createElement('input');inp.type='text';inp.className='inp';inp.id='fin';inp.setAttribute('autocomplete','off');inp.setAttribute('aria-label','你的答案');inp.placeholder='輸入答案';
+    var go=document.createElement('button');go.type='button';go.className='btn';go.textContent='送出';
+    row.appendChild(inp);row.appendChild(go);body.appendChild(row);
+    var send=function(){if(S.answered)return;if(!inp.value.trim()){inp.focus();return}answerFill(it,inp,go)};
+    go.addEventListener('click',send);
+    inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();send()}});
+    inp.focus();
+  }else{
+    if(!it.ord)it.ord=shuffle(q.o.map(function(t,k){return k}));var opts=it.ord.map(function(k){return{t:q.o[k],ok:k===0}});
+    var wrap=document.createElement('div');wrap.className='opts';
+    opts.forEach(function(o){
+      var b=document.createElement('button');b.type='button';b.className='opt';b.textContent=o.t;b._ok=o.ok;
+      b.addEventListener('click',function(){answerMc(it,b,wrap)});
+      wrap.appendChild(b);
+    });
+    body.appendChild(wrap);
+  }
+  if(it.res)restore(it);
+}
+function restore(it){var q=it.q,r=it.res;S.answered=true;
+  if(q.t==='f'){var inp=$('fin');inp.value=r.pick;inp.disabled=true;inp.classList.add(r.ok?'ok':'bad');var g=inp.nextSibling;if(g)g.disabled=true;feedback(r.ok,q.s,q)}
+  else{Array.prototype.forEach.call($('qBody').firstChild.children,function(b){b.disabled=true;if(b._ok)b.classList.add('ok');else if(b.textContent===r.pick)b.classList.add('bad')});feedback(r.ok,q.o[0],q)}
+  afterAnswer()}
+function feedback(ok,ansText,q){
+  var h='<p class="verdict '+(ok?'ok':'bad')+'">'+(ok?'答對了':'答錯了，沒關係，看看怎麼想')+'</p>';
+  h+='<p class="ans">正確答案：'+esc(ansText)+'</p>';
+  h+='<div class="blk"><b>解題技巧</b>'+esc(q.tip)+'</div>';
+  h+='<div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div>';
+  if(q.trap){h+='<div class="blk t"><b>容易錯</b>'+esc(q.trap)+'</div>'}
+  var fb=$('fb');fb.innerHTML=h;fb.hidden=false;
+}
+function afterAnswer(){
+  var last=S.i===S.items.length-1;
+  var nb=$('nextBtn');nb.textContent=last?'看結果':'下一題';nb.hidden=false;nb.focus();
+}
+function mark(ok,it){
+  S.answered=true;
+  if(ok){S.ok++}else{S.bad++;S.missed.push(it)}
+  rec(it,ok);
+  $('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+}
+function answerMc(it,btn,wrap){
+  if(S.answered)return;
+  var ok=!!btn._ok;
+  Array.prototype.forEach.call(wrap.children,function(b){
+    b.disabled=true;
+    if(b._ok)b.classList.add('ok');
+    else if(b===btn)b.classList.add('bad');
+  });
+  it.res={ok:ok,pick:btn.textContent};
+  mark(ok,it);
+  feedback(ok,it.q.o[0],it.q);
+  afterAnswer();
+}
+function answerFill(it,inp,go){
+  var v=norm(inp.value);
+  var ok=it.q.a.some(function(a){return norm(a)===v});
+  inp.disabled=true;go.disabled=true;
+  inp.classList.add(ok?'ok':'bad');
+  it.res={ok:ok,pick:inp.value};
+  mark(ok,it);
+  feedback(ok,it.q.s,it.q);
+  if(!ok){
+    var fix=document.createElement('button');fix.type='button';fix.className='btn ghost';fix.textContent='我的答案意思一樣，算我對';
+    fix.addEventListener('click',function(){
+      if(S.bad>0){S.bad--;S.ok++;if(it.res)it.res.ok=true;fixLog(it);var k=S.missed.indexOf(it);if(k>=0)S.missed.splice(k,1)}
+      $('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+      fix.disabled=true;fix.textContent='已改成答對';
+      var vd=document.querySelector('#fb .verdict');if(vd){vd.className='verdict ok';vd.textContent='答對了（你自己判斷）'}
+      inp.classList.remove('bad');inp.classList.add('ok');
+    });
+    $('fb').appendChild(fix);
+  }
+  afterAnswer();
+}
+function next(){
+  if(!S.answered)return;
+  if(S.i===S.items.length-1){finish();return}
+  S.i++;renderQ();
+}
+function finish(){
+  var n=S.items.length;
+  $('pBar').style.width='100%';
+  var retry=S.mode==='wrong';
+  $('eTitle').textContent=retry?'錯題練習完成':(S.mode==='mix'?'混合挑戰完成':NL(S.chap)+'完成');
+  $('eScore').textContent=S.ok+'/'+n;
+  var r=S.ok/n,msg;
+  if(r>=0.9)msg='很熟了。可以換下一章，或做混合挑戰。';
+  else if(r>=0.6)msg='不錯。把下面錯的題看一遍，再玩一次會更穩。';
+  else msg='先回去看這章的重點和口訣，再玩一次。';
+  $('eMsg').textContent=msg;
+  if(!retry){
+    var key=S.mode==='mix'?'mix':S.chap;
+    if(best[key]==null||S.ok>best[key]){best[key]=S.ok;saveBest()}
+  }
+  var m=$('eMiss');
+  if(S.missed.length){
+    var h='<h3>這次錯的題</h3><ul class="miss">';
+    S.missed.forEach(function(it){
+      var q=it.q,a=q.t==='f'?q.s:q.o[0];
+      h+='<li><p class="mq">'+esc(q.q)+'</p><p class="ma">正確答案：'+esc(a)+'</p><div class="blk"><b>解題技巧</b>'+esc(q.tip)+'</div><div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div></li>';
+    });
+    h+='</ul>';m.innerHTML=h;
+  }else{m.innerHTML=''}
+  $('eWrong').hidden=!S.missed.length;
+  S.final={items:S.items,mode:S.mode,chap:S.chap,missed:S.missed.slice()};
+  show('end');
+}
+function chapItems(i){return shuffle(CH[i].qs.map(function(q){return{q:q,ch:i}}))}
+$('cGo').addEventListener('click',function(){startQuiz(chapItems(S.chap),'chap',S.chap)});
+$('cBack').addEventListener('click',function(){renderHome();show('home')});
+$('mix').addEventListener('click',function(){startQuiz(shuffle(allQs()).slice(0,12),'mix',null)});
+$('nextBtn').addEventListener('click',next);
+$('eHome').addEventListener('click',function(){renderHome();show('home')});
+$('eAgain').addEventListener('click',function(){
+  var f=S.final;
+  if(f.mode==='mix')startQuiz(shuffle(allQs()).slice(0,12),'mix',null);
+  else if(f.mode==='wrong'&&f.items.length){startQuiz(shuffle(f.items),'wrong',f.chap)}
+  else startQuiz(chapItems(f.chap),'chap',f.chap);
+});
+$('eWrong').addEventListener('click',function(){
+  var f=S.final;
+  startQuiz(shuffle(f.missed),'wrong',f.chap);
+});
+$('prevBtn').addEventListener('click',function(){if(S.i>0){S.i--;renderQ()}});
+$('quitBtn').addEventListener('click',function(){renderHome();show('home')});
+$('wb').addEventListener('click',function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),'wrong',null)});
+$('wl').addEventListener('click',function(){renderWl();show('wlp')});
+$('wlGo').addEventListener('click',function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),'wrong',null)});
+$('wlBack').addEventListener('click',function(){renderHome();show('home')});
+$('wlClr').addEventListener('click',function(){if(confirm('確定要清除全部答題紀錄嗎？清掉就找不回來。')){log={};saveLog();best={};saveBest();renderWl();renderHome()}});
+loadBest();loadLog();renderHome();show('home');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國二上理化 圖解重點（翰林版）</title>
+<meta name="claude:search" content="國中二年級上學期理化（翰林版）圖解重點：基本測量、物質的世界、波動與聲音、光、溫度與熱、原子。可點開看說明。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e9edf0;--card:#f8fafb;--ink:#1c2733;--mute:#58677a;--line:#c5ced8;
+  --indigo:#2c4a7a;--on:#ffffff;--ok:#1f7a5c;--okbg:#d8efe6;--bad:#a8431f;--badbg:#f6e0d6;--gold:#8a6a14;--goldbg:#f3e9c9;
+  --land:#dfe7ee;--nbf:#cdd7e0;--lineg:#9fb0c1;--river:#2a6fb0;--mtn:#7a5a34;
+  --r1:#a9bfe0;--r2:#a8d6c2;--r3:#efd890;--r4:#eab5a2;
+  --z1:#b6dccf;--z2:#ecd9a6;--z3:#cfc3e4;--sea:#dbe9f4;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;--gold:#e5c46a;--goldbg:#3a3014;
+  --land:#2a3745;--nbf:#222d39;--lineg:#4a5b6d;--river:#7db6ee;--mtn:#d1a96e;
+  --r1:#3a5886;--r2:#2c6a52;--r3:#7d6a22;--r4:#8a4b36;
+  --z1:#2b6558;--z2:#7a6a2e;--z3:#54487a;--sea:#17222d;color-scheme:dark;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 var(--sans)}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.wrap{max-width:820px;margin:0 auto;padding:18px 14px 60px}
+h1{font:900 clamp(26px,6.5vw,40px)/1.2 var(--serif);margin:6px 0 2px;letter-spacing:.04em}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:6px 0 12px;position:sticky;top:0;background:var(--paper);z-index:5;border-bottom:1px solid var(--line)}
+nav button{flex:0 0 auto;min-height:44px;padding:6px 14px;border:2px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;font-weight:700;white-space:nowrap}
+nav button[aria-selected="true"]{background:var(--indigo);color:var(--on);border-color:var(--indigo)}
+nav button:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+section.ch{display:none;padding-top:16px}
+section.ch.on{display:block}
+.kick{font:700 13px var(--serif);letter-spacing:.12em;color:var(--mute);margin:0}
+h2{font:900 clamp(22px,5.5vw,30px)/1.3 var(--serif);margin:2px 0 10px}
+h3{font:600 15px var(--serif);letter-spacing:.1em;color:var(--mute);margin:22px 0 8px}
+.one{font:600 19px/1.65 var(--serif);margin:0 0 14px;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--card);border-radius:0 10px 10px 0}
+figure{margin:12px 0;padding:12px 10px 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow-x:auto;cursor:zoom-in}
+figure.zoom{cursor:zoom-out}
+figure svg{display:block;width:100%;height:auto}
+figure.zoom svg{min-width:860px}
+figcaption{position:sticky;left:0;font-size:14px;color:var(--mute);padding:4px 6px 2px}
+.lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute);padding:4px 6px 0;position:sticky;left:0}
+.lg i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:2px solid #fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.cd{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.cd b{display:block;font:600 17px var(--serif);margin-bottom:2px}
+.cd p{margin:0;font-size:15.5px}
+.kz{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.kz li{background:var(--okbg);color:var(--ok);border-radius:99px;padding:5px 14px;font-weight:700;font-size:15.5px}
+.trap{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.trap li{background:var(--badbg);border-left:4px solid var(--bad);border-radius:0 10px 10px 0;padding:8px 12px;font-size:15.5px}
+.note{background:var(--goldbg);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:8px 12px;font-size:14.5px;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--paper);font-weight:700}
+.go{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.go button{min-height:44px;padding:8px 18px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+svg text{font-family:var(--sans);fill:var(--ink)}
+.bx{fill:var(--paper);stroke:var(--indigo);stroke-width:2}
+.bx2{fill:var(--okbg);stroke:var(--ok);stroke-width:2}
+.bx3{fill:var(--badbg);stroke:var(--bad);stroke-width:2}
+.bx4{fill:var(--goldbg);stroke:var(--gold);stroke-width:2}
+.seab{fill:var(--sea);stroke:var(--river);stroke-width:2}
+.ln{stroke:var(--indigo);stroke-width:2.5;fill:none}
+.ar{stroke:var(--indigo);stroke-width:3;fill:none;marker-end:url(#ah)}
+.ar2{stroke:var(--ok);stroke-width:3;fill:none;marker-end:url(#ahg)}
+.ar3{stroke:var(--bad);stroke-width:3;fill:none;marker-end:url(#ahr)}
+.t1{font-size:22px;font-weight:700}
+.t2{font-size:19px;fill:var(--mute)}
+.t3{font-size:17px;fill:var(--mute)}
+/* 地圖 */
+.pv{fill:var(--land);stroke:var(--lineg);stroke-width:.8;stroke-linejoin:round}
+.nb{fill:var(--nbf);stroke:var(--lineg);stroke-width:.6}
+.tw{fill:var(--land);stroke:var(--lineg);stroke-width:.8}
+.sea{fill:var(--sea)}.lnd{fill:var(--land);stroke:var(--lineg);stroke-width:.4}.cn3{fill:var(--r3);stroke:var(--gold);stroke-width:.8;opacity:.9}
+.tibet{fill:var(--gold);opacity:.38;stroke:var(--gold);stroke-width:1.5}
+.river{fill:none;stroke:var(--river);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.mtn{fill:none;stroke:var(--mtn);stroke-width:6;stroke-linecap:round;stroke-dasharray:1 9}
+.hit{fill:none;stroke:transparent;stroke-width:24;pointer-events:stroke;stroke-linecap:round}
+.pin{fill:var(--indigo);stroke:#fff;stroke-width:2}
+.pk{fill:#b98a1f}.pb{fill:#c0603a}.pp{fill:#1f7a5c}.ph{fill:#7a56b0}.pe{fill:#a8431f}.pc{fill:#1c2733}.pi{fill:#2c4a7a}.ps{fill:#d4551f}
+@media (prefers-color-scheme:dark){.pc{fill:#e6ebf0}.pin{stroke:#12181f}}
+.pinp{stroke:#fff;stroke-width:2;fill:none;pointer-events:none}
+@media (prefers-color-scheme:dark){.pc+.pinp{stroke:#12181f}}
+svg text.ml{font-size:18px;font-weight:600;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.ms{font-size:15.5px;fill:var(--mute);paint-order:stroke;stroke:var(--card);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+svg text.mb{font-size:22px;font-weight:800;paint-order:stroke;stroke:var(--card);stroke-width:5px;stroke-linejoin:round;pointer-events:none}
+svg text.mb2{font-size:17px;font-weight:800;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mr{font-size:16px;font-weight:700;fill:var(--river);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mtl{font-size:15px;font-weight:700;fill:var(--mtn);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mq{font-size:16px;font-weight:800;fill:var(--bad);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mw{font-size:15.5px;font-weight:700;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mp{font-size:15px;font-weight:700;fill:var(--indigo);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mx{font-size:15px;font-style:italic;fill:var(--river);pointer-events:none}
+svg text.mrg{font-size:30px;font-weight:900;opacity:.85;paint-order:stroke;stroke:var(--card);stroke-width:5px;pointer-events:none}
+.zmon{fill:var(--z1);stroke:none}.zdry{fill:var(--z2);stroke:none}.ztib{fill:var(--z3);stroke:none}
+.znw{fill:var(--z2);opacity:.75;stroke:none}.zse{fill:var(--z1);opacity:.7;stroke:none}
+.hu{fill:none;stroke:var(--bad);stroke-width:5;stroke-dasharray:14 7;stroke-linecap:round}
+.nl{fill:none;stroke:var(--gold);stroke-width:4.5;stroke-dasharray:3 8;stroke-linecap:round}
+.qh{fill:none;stroke:var(--bad);stroke-width:5;stroke-linecap:round}
+.wsum{stroke:var(--ok);stroke-width:5;fill:none;marker-end:url(#ahg)}
+.wwin{stroke:var(--indigo);stroke-width:5;fill:none;marker-end:url(#ah)}
+.rg-east{fill:var(--r1);stroke:var(--lineg);stroke-width:.8}.rg-central{fill:var(--r2);stroke:var(--lineg);stroke-width:.8}
+.rg-west{fill:var(--r3);stroke:var(--lineg);stroke-width:.8}.rg-northeast{fill:var(--r4);stroke:var(--lineg);stroke-width:.8}
+.bl{fill:none;stroke:var(--bad);stroke-width:4;stroke-dasharray:10 6;stroke-linecap:round}
+.rd{fill:none;stroke:var(--indigo);stroke-width:4;stroke-dasharray:3 7;stroke-linecap:round}
+.jp{fill:var(--r2);stroke:var(--ok);stroke-width:1.2}.sk{fill:var(--r1);stroke:var(--indigo);stroke-width:1.2}.nk{fill:var(--r4);stroke:var(--bad);stroke-width:1.2}.cnl{fill:var(--nbf);stroke:var(--lineg);stroke-width:.8}
+.trench{fill:none;stroke:var(--bad);stroke-width:6;stroke-linecap:round;stroke-dasharray:2 9}
+.parr{stroke:var(--indigo);stroke-width:5;fill:none;marker-end:url(#ah)}
+.dmz{fill:none;stroke:var(--bad);stroke-width:5;stroke-dasharray:5 6}
+/* 點開說明 */
+g.hot{cursor:pointer}
+g.hot:hover>.bx,g.hot:hover>.bx2,g.hot:hover>.bx3,g.hot:hover>.bx4{stroke-width:4}
+g.hot:hover>path.pv,g.hot:hover>path:not(.hit):not(.zmon){filter:brightness(1.12)}
+g.hot:hover .pin{stroke-width:4}
+g.hot:focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
+.badge{fill:var(--indigo)}
+.badge-p{stroke:#fff;stroke-width:2;fill:none}
+#md{position:fixed;inset:0;background:rgba(10,16,24,.55);display:none;align-items:center;justify-content:center;padding:14px;z-index:50}
+#md.on{display:flex}
+#mdc{background:var(--card);color:var(--ink);border-radius:16px;max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:18px 18px 16px;border:1px solid var(--line)}
+#mdc h4{font:900 22px/1.3 var(--serif);margin:0 0 6px}
+#mdc .sc{background:var(--paper);border-radius:12px;padding:8px 6px 2px;margin:8px 0 12px}
+#mdc .sc svg{display:block;width:100%;height:auto;max-height:130px}
+#mdc p{margin:0 0 9px;font-size:16.5px}
+#mdc .kk{background:var(--goldbg);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:8px 12px;font-weight:700;margin-top:10px;font-size:15.5px}
+#mdc button{margin-top:14px;min-height:44px;padding:8px 22px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.i1{fill:var(--card);stroke:var(--indigo);stroke-width:2.5;stroke-linejoin:round}
+.i2{fill:var(--goldbg);stroke:var(--gold);stroke-width:2.5;stroke-linejoin:round}
+.i3{fill:var(--okbg);stroke:var(--ok);stroke-width:2.5;stroke-linejoin:round}
+.is{stroke:var(--indigo);stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.id{fill:var(--indigo)}
+.hot2{cursor:pointer}
+.cd.hot2:hover,.kz li.hot2:hover{box-shadow:0 0 0 2px var(--indigo)}
+.hot2:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.plus{color:var(--indigo);font-weight:900;margin-left:6px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 9px;border-radius:99px;background:var(--goldbg);color:var(--gold);margin-left:6px;vertical-align:2px}
+.ex{background:var(--paper);border-radius:8px;padding:6px 10px;font-size:15.5px;margin-top:6px}
+
+.t1{font-size:28px}.t2{font-size:24px}.t3{font-size:21px}
+#c0 table{font-size:14.5px}#c0 td,#c0 th{padding:6px 5px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2c4a7a"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f7a5c"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a8431f"/></marker>
+</defs></svg>
+<div id="md" role="dialog" aria-modal="true" aria-labelledby="mdt"><div id="mdc"><h4 id="mdt"></h4><div class="sc" id="mds"></div><div id="mdb"></div><button type="button" id="mdx">關閉</button></div></div>
+<main class="wrap">
+<h1>國二上理化 圖解重點</h1>
+<p class="sub">翰林版 八年級上學期。每章一張圖和重點，圖裡的方塊、卡片和口訣都可以點，會跳出說明。點圖的空白處可以放大。</p>
+<nav id="nav" role="tablist" aria-label="章節"><button role="tab" data-k="0" aria-selected="true">總覽</button><button role="tab" data-k="1" aria-selected="false">1 基本測量</button><button role="tab" data-k="2" aria-selected="false">2 物質的世界</button><button role="tab" data-k="3" aria-selected="false">3 波動與聲音</button><button role="tab" data-k="4" aria-selected="false">4 光</button><button role="tab" data-k="5" aria-selected="false">5 溫度與熱</button><button role="tab" data-k="6" aria-selected="false">6 物質結構</button><button role="tab" data-k="7" aria-selected="false">闖關</button></nav>
+<section class="ch on" id="c0">
+<p class="kick">整學期一條線</p><h2>國二上理化：六章</h2>
+<p class="one">先學怎麼測量，再看物質、波、光、熱，最後看原子。</p>
+<h3>六章一張表</h3><table><tr><th>章</th><th>章名</th><th>最重要</th></tr><tr><td>1</td><td>基本測量</td><td>密度＝質量÷體積</td></tr><tr><td>2</td><td>物質的世界</td><td>三態、濃度、分離</td></tr><tr><td>3</td><td>波動與聲音</td><td>三要素、v＝fλ</td></tr><tr><td>4</td><td>光、影像與顏色</td><td>反射、折射、透鏡</td></tr><tr><td>5</td><td>溫度與熱</td><td>傳導、對流、輻射</td></tr><tr><td>6</td><td>物質的基本結構</td><td>原子、元素、週期表</td></tr></table><h3>點章跳到那一章</h3><div class="cards"><div class="cd" data-go="1" data-ic="ruler"><b>第 一 章　基本測量</b><p>密度＝質量÷體積</p></div><div class="cd" data-go="2" data-ic="flask"><b>第 二 章　物質的世界</b><p>三態、濃度、分離</p></div><div class="cd" data-go="3" data-ic="sound"><b>第 三 章　波動與聲音</b><p>音量、音調、音色</p></div><div class="cd" data-go="4" data-ic="bulb"><b>第 四 章　光、影像與顏色</b><p>反射、折射、透鏡</p></div><div class="cd" data-go="5" data-ic="flame"><b>第 五 章　溫度與熱</b><p>三種傳熱</p></div><div class="cd" data-go="6" data-ic="atom"><b>第 六 章　物質的基本結構</b><p>原子與元素</p></div></div><p class="note">這份是依課程計畫整理的，不是課本原文。我查到的章節來自彰化縣一所國中的 115 學年度八上翰林版課程計畫，不同學校的順序可能不同。請對照小朋友的課本。</p>
+<div class="go"><button data-nav="1">下一章：1 基本測量</button></div>
+</section>
+<section class="ch" id="c1">
+<p class="kick">第一章</p><h2>基本測量</h2>
+<p class="one">測量要選對工具、讀對刻度；密度＝質量÷體積。</p>
+<figure><svg viewBox="0 0 760 380" role="img" aria-label="基本測量重點"><g class="hot" data-k="m-len" data-ic="ruler"><rect class="bx" x="10" y="10" width="230" height="130" rx="10"/><text x="125" y="96" text-anchor="middle" class="t1">長度</text><text x="125" y="124" text-anchor="middle" class="t3">公尺 m</text></g><g class="hot" data-k="m-mass" data-ic="coin"><rect class="bx" x="265" y="10" width="230" height="130" rx="10"/><text x="380" y="96" text-anchor="middle" class="t1">質量</text><text x="380" y="124" text-anchor="middle" class="t3">公斤 kg</text></g><g class="hot" data-k="m-time" data-ic="clock"><rect class="bx" x="520" y="10" width="230" height="130" rx="10"/><text x="635" y="96" text-anchor="middle" class="t1">時間</text><text x="635" y="124" text-anchor="middle" class="t3">秒 s</text></g><g class="hot" data-k="m-vol"><rect class="bx4" x="10" y="160" width="230" height="110" rx="10"/><text x="125" y="216" text-anchor="middle" class="t1">體積</text><text x="125" y="244" text-anchor="middle" class="t3">1 mL＝1 cm³</text></g><g class="hot" data-k="m-den"><rect class="bx2" x="265" y="160" width="230" height="110" rx="10"/><text x="380" y="227" text-anchor="middle" class="t2">密度＝質量÷體積</text></g><g class="hot" data-k="m-float"><rect class="bx" x="520" y="160" width="230" height="110" rx="10"/><text x="635" y="216" text-anchor="middle" class="t1">沉浮</text><text x="635" y="244" text-anchor="middle" class="t3">比水大沉</text></g><g class="hot" data-k="m-err"><rect class="bx3" x="200" y="290" width="360" height="70" rx="10"/><text x="380" y="335" text-anchor="middle" class="t3">誤差：多量取平均</text></g></svg><figcaption>三個基本量、體積、密度、沉浮和誤差。點方塊看說明。</figcaption></figure><h3>口訣</h3><ul class="kz"><li data-k="k-m1">密度＝質量÷體積</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>1 L ＝ 1000 mL</b>，不是 100。</li><li>密度的公式<b>質量在上</b>。</li><li>估讀要估到<b>最小刻度的下一位</b>。</li></ul>
+<div class="go"><button data-nav="2">下一章：2 物質的世界</button></div>
+</section>
+<section class="ch" id="c2">
+<p class="kick">第二章</p><h2>物質的世界</h2>
+<p class="one">物質有三態；溶液有溶質和溶劑；混合物可以分離。</p>
+<figure><svg viewBox="0 0 760 440" role="img" aria-label="三態變化和混合物分離"><g class="hot" data-k="s-solid"><rect class="bx" x="10" y="10" width="200" height="100" rx="10"/><text x="110" y="61" text-anchor="middle" class="t1">固體</text><text x="110" y="89" text-anchor="middle" class="t3">緊密振動</text></g><g class="hot" data-k="s-liq"><rect class="bx" x="280" y="10" width="200" height="100" rx="10"/><text x="380" y="61" text-anchor="middle" class="t1">液體</text><text x="380" y="89" text-anchor="middle" class="t3">可滑動</text></g><g class="hot" data-k="s-gas"><rect class="bx" x="550" y="10" width="200" height="100" rx="10"/><text x="650" y="61" text-anchor="middle" class="t1">氣體</text><text x="650" y="89" text-anchor="middle" class="t3">自由飛</text></g><path class="ar" d="M212 40L278 40"/><text x="245" y="30" text-anchor="middle" class="t3">熔化</text><path class="ar3" d="M278 82L212 82"/><text x="245" y="108" text-anchor="middle" class="t3">凝固</text><path class="ar" d="M482 40L548 40"/><text x="515" y="30" text-anchor="middle" class="t3">汽化</text><path class="ar3" d="M548 82L482 82"/><text x="515" y="108" text-anchor="middle" class="t3">凝結</text><g class="hot" data-k="s-chg"><rect class="bx4" x="230" y="128" width="300" height="56" rx="10"/><text x="380" y="166" text-anchor="middle" class="t3">點開看六種變化</text></g><g class="hot" data-k="s-fil"><rect class="bx2" x="10" y="206" width="170" height="118" rx="10"/><text x="95" y="266" text-anchor="middle" class="t1">過濾</text><text x="95" y="294" text-anchor="middle" class="t3">泥沙＋水</text></g><g class="hot" data-k="s-eva"><rect class="bx2" x="200" y="206" width="170" height="118" rx="10"/><text x="285" y="266" text-anchor="middle" class="t1">蒸發</text><text x="285" y="294" text-anchor="middle" class="t3">鹽水→鹽</text></g><g class="hot" data-k="s-dis"><rect class="bx2" x="390" y="206" width="170" height="118" rx="10"/><text x="475" y="266" text-anchor="middle" class="t1">蒸餾</text><text x="475" y="294" text-anchor="middle" class="t3">酒精＋水</text></g><g class="hot" data-k="s-chr"><rect class="bx2" x="580" y="206" width="170" height="118" rx="10"/><text x="665" y="266" text-anchor="middle" class="t1">層析</text><text x="665" y="294" text-anchor="middle" class="t3">色素</text></g><g class="hot" data-k="s-phy"><rect class="bx" x="10" y="342" width="360" height="78" rx="10"/><text x="190" y="393" text-anchor="middle" class="t2">物理 vs 化學變化</text></g><g class="hot" data-k="s-sol"><rect class="bx" x="390" y="342" width="360" height="78" rx="10"/><text x="570" y="393" text-anchor="middle" class="t2">溶液與濃度</text></g></svg><figcaption>上排：三態和變化；中排：四種分離法；下排：兩個重點。</figcaption></figure><h3>口訣</h3><ul class="kz"><li data-k="k-s">泥過、鹽蒸、酒蒸餾</li></ul><h3>容易搞混</h3><ul class="trap"><li>濃度的分母是<b>整杯溶液</b>（溶質＋溶劑）。</li><li><b>熔化</b>（固→液）和<b>溶解</b>（溶在水裡）不一樣。</li><li>蒸發和蒸餾：蒸餾是為了<b>收集蒸出來的液體</b>。</li></ul>
+<div class="go"><button data-nav="1">上一章</button><button data-nav="3">下一章：3 波動與聲音</button></div>
+</section>
+<section class="ch" id="c3">
+<p class="kick">第三章</p><h2>波動與聲音</h2>
+<p class="one">波傳遞能量；聲音是縱波，要有介質才能傳。</p>
+<figure><svg viewBox="0 0 760 340" role="img" aria-label="波與聲音三要素"><g class="hot" data-k="w-wave"><rect class="bx" x="10" y="10" width="430" height="170" rx="10"/><path d="M30 130Q75 40 120 130T210 130T300 130T390 130" fill="none" stroke="#2c4a7a" stroke-width="4"/><path d="M30 130H400" stroke="#9fb0c1" stroke-width="2" stroke-dasharray="6 6"/><path class="ar2" d="M30 80H120"/><text x="75" y="68" text-anchor="middle" class="t3">波長 λ</text><path d="M120 130V85" stroke="#a8431f" stroke-width="3"/><text x="150" y="110" class="t3" style="fill:#a8431f">振幅</text></g><g class="hot" data-k="w-trans"><rect class="bx4" x="460" y="10" width="290" height="80" rx="10"/><text x="605" y="62" text-anchor="middle" class="t2">橫波 vs 縱波</text></g><g class="hot" data-k="w-med"><rect class="bx4" x="460" y="100" width="290" height="80" rx="10"/><text x="605" y="152" text-anchor="middle" class="t2">聲音要有介質</text></g><g class="hot" data-k="w-vol"><rect class="bx2" x="10" y="200" width="230" height="120" rx="10"/><text x="125" y="261" text-anchor="middle" class="t1">音量</text><text x="125" y="289" text-anchor="middle" class="t3">看振幅</text></g><g class="hot" data-k="w-pitch"><rect class="bx2" x="265" y="200" width="230" height="120" rx="10"/><text x="380" y="261" text-anchor="middle" class="t1">音調</text><text x="380" y="289" text-anchor="middle" class="t3">看頻率</text></g><g class="hot" data-k="w-timbre"><rect class="bx2" x="520" y="200" width="230" height="120" rx="10"/><text x="635" y="261" text-anchor="middle" class="t1">音色</text><text x="635" y="289" text-anchor="middle" class="t3">看波形</text></g></svg><figcaption>左上是波的樣子；右上是波的分類；下面是聲音三要素。</figcaption></figure><h3>口訣</h3><ul class="kz"><li data-k="k-w">量幅、調頻、色形</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>音量</b>看振幅，<b>音調</b>看頻率，不要換。</li><li>回聲計算要<b>除以 2</b>（聲音來回走）。</li><li>真空不能傳聲，但<b>光</b>可以在真空傳。</li></ul>
+<div class="go"><button data-nav="2">上一章</button><button data-nav="4">下一章：4 光</button></div>
+</section>
+<section class="ch" id="c4">
+<p class="kick">第四章</p><h2>光、影像與顏色</h2>
+<p class="one">光走直線，遇鏡反射，進水折射；透鏡能聚光或散光。</p>
+<figure><svg viewBox="0 0 760 430" role="img" aria-label="光的重點"><g class="hot" data-k="o-refl"><rect class="bx" x="10" y="10" width="360" height="260" rx="10"/><path d="M60 220H340" stroke="#1c2733" stroke-width="6"/><path d="M200 220V60" stroke="#9fb0c1" stroke-width="2" stroke-dasharray="6 6"/><path class="ar" d="M90 80L196 214"/><path class="ar2" d="M204 214L310 80"/><text x="140" y="60" class="t3">入射</text><text x="250" y="60" class="t3">反射</text><text x="206" y="52" class="t3">法線</text></g><g class="hot" data-k="o-refr" data-ic="drop"><rect class="bx" x="390" y="10" width="360" height="128" rx="10"/><text x="570" y="96" text-anchor="middle" class="t1">折射</text><text x="570" y="124" text-anchor="middle" class="t3">空氣→水：靠近法線</text></g><g class="hot" data-k="o-line" data-ic="bulb"><rect class="bx" x="390" y="148" width="360" height="128" rx="10"/><text x="570" y="234" text-anchor="middle" class="t1">光走直線</text><text x="570" y="262" text-anchor="middle" class="t3">有影子</text></g><g class="hot" data-k="o-conv"><rect class="bx2" x="10" y="290" width="230" height="120" rx="10"/><text x="125" y="351" text-anchor="middle" class="t1">凸透鏡</text><text x="125" y="379" text-anchor="middle" class="t3">會聚光</text></g><g class="hot" data-k="o-conc"><rect class="bx2" x="265" y="290" width="230" height="120" rx="10"/><text x="380" y="351" text-anchor="middle" class="t1">凹透鏡</text><text x="380" y="379" text-anchor="middle" class="t3">發散光</text></g><g class="hot" data-k="o-disp"><rect class="bx4" x="520" y="290" width="230" height="120" rx="10"/><text x="635" y="351" text-anchor="middle" class="t1">色散</text><text x="635" y="379" text-anchor="middle" class="t3">紅偏折小</text></g></svg><figcaption>左上：反射；右邊：折射和直進；下面：透鏡和色散。</figcaption></figure><h3>凸透鏡成像（記這張表）</h3><table><tr><th>物距 u</th><th>像的性質</th><th>生活例子</th></tr><tr><td>u ＞ 2f</td><td>倒立、縮小、實像</td><td>相機</td></tr><tr><td>2f ＞ u ＞ f</td><td>倒立、放大、實像</td><td>投影機</td></tr><tr><td>u ＜ f</td><td>正立、放大、虛像</td><td>放大鏡</td></tr></table><h3>口訣</h3><ul class="kz"><li data-k="k-o">反射角＝入射角</li></ul><h3>容易搞混</h3><ul class="trap"><li>反射角要從<b>法線</b>量，不是從鏡面量。</li><li>實像可以印在屏幕上；<b>虛像</b>不行（如放大鏡看到的像）。</li><li>紅光偏折<b>最小</b>，紫光偏折<b>最大</b>。</li></ul>
+<div class="go"><button data-nav="3">上一章</button><button data-nav="5">下一章：5 溫度與熱</button></div>
+</section>
+<section class="ch" id="c5">
+<p class="kick">第五章</p><h2>溫度與熱</h2>
+<p class="one">熱由高溫傳向低溫，傳法有三種：傳導、對流、輻射。</p>
+<figure><svg viewBox="0 0 760 300" role="img" aria-label="溫度與熱重點"><g class="hot" data-k="h-cond" data-ic="flame"><rect class="bx" x="10" y="10" width="230" height="150" rx="10"/><text x="125" y="96" text-anchor="middle" class="t1">傳導</text><text x="125" y="124" text-anchor="middle" class="t3">固體（湯匙）</text></g><g class="hot" data-k="h-conv" data-ic="drop"><rect class="bx" x="265" y="10" width="230" height="150" rx="10"/><text x="380" y="96" text-anchor="middle" class="t1">對流</text><text x="380" y="124" text-anchor="middle" class="t3">液體、氣體</text></g><g class="hot" data-k="h-rad" data-ic="sun"><rect class="bx" x="520" y="10" width="230" height="150" rx="10"/><text x="635" y="96" text-anchor="middle" class="t1">輻射</text><text x="635" y="124" text-anchor="middle" class="t3">不需介質</text></g><g class="hot" data-k="h-temp"><rect class="bx4" x="10" y="180" width="230" height="100" rx="10"/><text x="125" y="242" text-anchor="middle" class="t2">溫度 vs 熱量</text></g><g class="hot" data-k="h-spec"><rect class="bx4" x="265" y="180" width="230" height="100" rx="10"/><text x="380" y="231" text-anchor="middle" class="t1">比熱</text><text x="380" y="259" text-anchor="middle" class="t3">H＝m s Δt</text></g><g class="hot" data-k="h-bal"><rect class="bx4" x="520" y="180" width="230" height="100" rx="10"/><text x="635" y="231" text-anchor="middle" class="t1">熱平衡</text><text x="635" y="259" text-anchor="middle" class="t3">高→低</text></g></svg><figcaption>上排：三種傳熱；下排：三個重點。</figcaption></figure><h3>口訣</h3><ul class="kz"><li data-k="k-h">導固、對流體、輻不用介質</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>溫度</b>是冷熱程度；<b>熱量</b>是能量，不一樣。</li><li>太陽的熱靠<b>輻射</b>，不是傳導或對流。</li><li>比熱大的物質<b>不容易變溫度</b>。</li></ul>
+<div class="go"><button data-nav="4">上一章</button><button data-nav="6">下一章：6 物質結構</button></div>
+</section>
+<section class="ch" id="c6">
+<p class="kick">第六章</p><h2>物質的基本結構</h2>
+<p class="one">物質由原子組成；原子有核和電子；元素排在週期表。</p>
+<figure><svg viewBox="0 0 760 400" role="img" aria-label="原子與元素"><g class="hot" data-k="a-atom"><rect class="bx" x="10" y="10" width="380" height="250" rx="10"/><circle cx="190" cy="130" r="26" fill="#f3e9c9" stroke="#8a6a14" stroke-width="3"/><text x="190" y="136" text-anchor="middle" class="t3">核</text><ellipse cx="190" cy="130" rx="130" ry="70" fill="none" stroke="#2c4a7a" stroke-width="3" stroke-dasharray="4 8"/><circle cx="320" cy="130" r="12" fill="#2c4a7a"/><circle cx="60" cy="130" r="12" fill="#2c4a7a"/><text x="320" y="190" text-anchor="middle" class="t3">電子（負）</text></g><g class="hot" data-k="a-ele"><rect class="bx2" x="410" y="10" width="340" height="70" rx="10"/><text x="580" y="55" text-anchor="middle" class="t3">元素：一種原子</text></g><g class="hot" data-k="a-comp"><rect class="bx2" x="410" y="92" width="340" height="70" rx="10"/><text x="580" y="137" text-anchor="middle" class="t3">化合物：兩種以上</text></g><g class="hot" data-k="a-table"><rect class="bx4" x="410" y="174" width="340" height="86" rx="10"/><text x="580" y="218" text-anchor="middle" class="t1">週期表</text><text x="580" y="246" text-anchor="middle" class="t3">直行同族像</text></g><g class="hot" data-k="a-hist"><rect class="bx" x="10" y="280" width="360" height="100" rx="10"/><text x="190" y="331" text-anchor="middle" class="t1">科學史</text><text x="190" y="359" text-anchor="middle" class="t3">道耳吞→湯姆森→拉塞福</text></g><g class="hot" data-k="a-sym"><rect class="bx" x="390" y="280" width="360" height="100" rx="10"/><text x="570" y="331" text-anchor="middle" class="t1">符號與化學式</text><text x="570" y="359" text-anchor="middle" class="t3">H₂O、CO₂</text></g></svg><figcaption>左上：原子；右上：元素、化合物、週期表；下面：科學史、符號。</figcaption></figure><h3>口訣</h3><ul class="kz"><li data-k="k-a">質正電負，中不帶</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>氧氣 O₂</b>是元素（只有氧原子），<b>水 H₂O</b>是化合物。</li><li>原子核是<b>質子＋中子</b>，電子在外面。</li><li><b>橫列</b>叫週期，<b>直行</b>叫族。</li></ul>
+<div class="go"><button data-nav="5">上一章</button></div>
+</section>
+<section class="ch" id="c7"><p class="kick">練習</p><h2>理化 闖關</h2><iframe title="闖關" style="width:100%;height:1700px;border:0;border-radius:12px;background:transparent" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;zh-Hant&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;國二上理化 章節闖關&lt;/title&gt;
+&lt;meta name=&quot;claude:search&quot; content=&quot;國中二年級上學期理化（翰林版）按章練習：基本測量、物質的世界、波動與聲音、光影像與顏色、溫度與熱、物質的基本結構。&quot;&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@600;900&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+/* 設計：靛墨藍灰紙面，朝代時間軸當作視覺主線，答對用玉綠，答錯用磚橙 */
+:root{
+  --paper:#e9edf0;--card:#f8fafb;--ink:#1c2733;--mute:#58677a;--line:#c5ced8;
+  --indigo:#2c4a7a;--on:#ffffff;--ok:#1f7a5c;--okbg:#d8efe6;--bad:#a8431f;--badbg:#f6e0d6;
+  --serif:&quot;Noto Serif TC&quot;,&quot;Songti TC&quot;,&quot;PMingLiU&quot;,serif;--sans:&quot;Noto Sans TC&quot;,&quot;PingFang TC&quot;,&quot;Microsoft JhengHei&quot;,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=&quot;light&quot;]){
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}}
+:root[data-theme=&quot;dark&quot;]{
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 var(--sans)}
+button,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;style&gt;
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+h1{font:900 clamp(28px,7vw,42px)/1.2 var(--serif);margin:8px 0 4px;letter-spacing:.04em}
+.sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+.ribbon{display:flex;align-items:center;overflow-x:auto;padding:14px 4px 10px;margin:0 0 18px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.ribbon span{position:relative;flex:0 0 auto;padding:0 12px;font:600 15px var(--serif);white-space:nowrap}
+.ribbon span::after{content:&quot;&quot;;position:absolute;right:-1px;top:50%;width:2px;height:12px;margin-top:-6px;background:var(--line)}
+.ribbon span:last-child::after{display:none}
+.ribbon .on{color:var(--indigo)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px}
+.panel[hidden]{display:none}
+h2{font:900 24px/1.3 var(--serif);margin:0 0 4px}
+h3{font:600 15px var(--serif);color:var(--mute);letter-spacing:.1em;margin:18px 0 6px}
+.hint{color:var(--mute);margin:0 0 16px;font-size:15px}
+.btn{padding:10px 20px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--indigo)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn:focus-visible,.opt:focus-visible,.chc:focus-visible,.inp:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 4px}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:12px 0 4px}
+.chc{text-align:left;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--paper);cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.chc:hover{border-color:var(--indigo)}
+.chc .no{font:700 13px var(--serif);color:var(--mute);letter-spacing:.1em}
+.chc .nm{font:600 18px/1.4 var(--serif)}
+.chc .bs{font-size:14px;color:var(--mute)}
+.chc .bs b{color:var(--ink)}
+.chc.done{border-color:var(--ok)}
+.one{font:600 19px/1.6 var(--serif);margin:6px 0 4px;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper)}
+.pl{margin:0;padding-left:1.2em}
+.pl li{margin:4px 0}
+.mm{margin:0;padding-left:1.2em;color:var(--ok);font-weight:500}
+.mm li{margin:4px 0}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:0 0 12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--indigo);transition:width .3s}
+.qno{font:600 14px var(--serif);color:var(--mute);letter-spacing:.08em}
+.q{font:600 20px/1.6 var(--serif);margin:4px 0 14px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{text-align:left;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--indigo)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.fillrow{display:flex;gap:8px;flex-wrap:wrap}
+.inp{flex:1 1 180px;min-width:0;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);font-size:18px}
+.inp.ok{border-color:var(--ok);background:var(--okbg)}
+.inp.bad{border-color:var(--bad);background:var(--badbg)}
+.fb{margin:14px 0 0}
+.fb[hidden]{display:none}
+.verdict{font:900 20px var(--serif);margin:0 0 4px}
+.verdict.ok{color:var(--ok)}
+.verdict.bad{color:var(--bad)}
+.ans{margin:0 0 10px;font-weight:700}
+.blk{margin:8px 0 0;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper);font-size:16px}
+.blk b{display:block;font:600 13px var(--serif);letter-spacing:.12em;color:var(--mute);margin-bottom:2px}
+.blk.m{border-left-color:var(--ok)}
+.blk.t{border-left-color:var(--bad)}
+.score{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.score li{padding:2px 10px;border:1px solid var(--line);border-radius:99px}
+.end{text-align:center;padding:6px 0 0}
+.end .big{font:900 52px var(--serif);color:var(--indigo);margin:0}
+.miss{text-align:left;margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.miss li{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.miss .mq{font-weight:700;margin:0 0 4px}
+.miss .ma{color:var(--ok);font-weight:700;margin:0 0 4px}
+.note{margin:18px 0 0;font-size:13.5px;color:var(--mute)}
+@media (max-width:520px){.panel{padding:16px 14px}}
+
+.wl{margin:0;padding:0}
+.note2{margin:6px 0 0;font-size:13.5px;color:var(--mute)}
+.btn.sm{padding:8px 14px;font-size:15px}
+.actions .grow{flex:1}
+&lt;/style&gt;
+
+&lt;main class=&quot;wrap&quot;&gt;
+  &lt;h1&gt;國二上理化 章節闖關&lt;/h1&gt;
+  &lt;p class=&quot;sub&quot;&gt;翰林版 八年級上學期，六章各自練習。題目是依常考重點原創的，不是歷年原題。&lt;/p&gt;
+
+  &lt;section class=&quot;panel&quot; id=&quot;home&quot;&gt;
+    &lt;h2&gt;選一章開始&lt;/h2&gt;
+    &lt;p class=&quot;hint&quot;&gt;先點章名看重點，再開始練習。答對答錯都會告訴你怎麼想、怎麼記。&lt;/p&gt;
+    &lt;div class=&quot;chs&quot; id=&quot;chs&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;actions&quot;&gt;&lt;button class=&quot;btn&quot; id=&quot;wb&quot; disabled&gt;錯題本&lt;/button&gt;&lt;button class=&quot;btn ghost&quot; id=&quot;wl&quot; disabled&gt;看錯題清單&lt;/button&gt;&lt;button class=&quot;btn ghost&quot; id=&quot;mix&quot;&gt;全部混合挑戰（隨機 12 題）&lt;/button&gt;&lt;/div&gt;
+    &lt;p class=&quot;note&quot; id=&quot;mixBest&quot;&gt;&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;panel&quot; id=&quot;chap&quot; hidden&gt;
+    &lt;p class=&quot;qno&quot; id=&quot;cNo&quot;&gt;&lt;/p&gt;
+    &lt;h2 id=&quot;cName&quot;&gt;&lt;/h2&gt;
+    &lt;p class=&quot;one&quot; id=&quot;cOne&quot;&gt;&lt;/p&gt;
+    &lt;h3&gt;重點&lt;/h3&gt;
+    &lt;ul class=&quot;pl&quot; id=&quot;cPts&quot;&gt;&lt;/ul&gt;
+    &lt;h3&gt;口訣&lt;/h3&gt;
+    &lt;ul class=&quot;mm&quot; id=&quot;cMem&quot;&gt;&lt;/ul&gt;
+    &lt;div class=&quot;actions&quot;&gt;
+      &lt;button class=&quot;btn&quot; id=&quot;cGo&quot;&gt;開始練習&lt;/button&gt;
+      &lt;button class=&quot;btn ghost&quot; id=&quot;cBack&quot;&gt;回章列表&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;panel&quot; id=&quot;play&quot; hidden&gt;
+    &lt;ul class=&quot;score&quot; aria-label=&quot;戰績&quot;&gt;
+      &lt;li&gt;答對 &lt;b id=&quot;sOk&quot;&gt;0&lt;/b&gt;&lt;/li&gt;
+      &lt;li&gt;答錯 &lt;b id=&quot;sBad&quot;&gt;0&lt;/b&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;div class=&quot;bar&quot; aria-hidden=&quot;true&quot;&gt;&lt;i id=&quot;pBar&quot; style=&quot;width:0%&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+    &lt;p class=&quot;qno&quot; id=&quot;qNo&quot;&gt;&lt;/p&gt;
+    &lt;p class=&quot;q&quot; id=&quot;qText&quot;&gt;&lt;/p&gt;
+    &lt;div id=&quot;qBody&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;fb&quot; id=&quot;fb&quot; hidden aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;actions&quot;&gt;&lt;button class=&quot;btn ghost&quot; id=&quot;prevBtn&quot; hidden&gt;上一題&lt;/button&gt;&lt;button class=&quot;btn&quot; id=&quot;nextBtn&quot; hidden&gt;下一題&lt;/button&gt;&lt;button class=&quot;btn ghost sm&quot; id=&quot;quitBtn&quot;&gt;回首頁&lt;/button&gt;&lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;panel&quot; id=&quot;wlp&quot; hidden&gt;
+    &lt;h2&gt;錯題清單&lt;/h2&gt;
+    &lt;p class=&quot;hint&quot;&gt;這裡是你答錯、還沒答對過的題。再答對一次，就會從清單拿掉。紀錄存在這個瀏覽器裡。&lt;/p&gt;
+    &lt;div id=&quot;wlBody&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;actions&quot;&gt;&lt;button class=&quot;btn&quot; id=&quot;wlGo&quot;&gt;練習這些錯題&lt;/button&gt;&lt;button class=&quot;btn ghost&quot; id=&quot;wlBack&quot;&gt;回首頁&lt;/button&gt;&lt;button class=&quot;btn ghost sm&quot; id=&quot;wlClr&quot;&gt;清除全部紀錄&lt;/button&gt;&lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;panel&quot; id=&quot;end&quot; hidden&gt;
+    &lt;div class=&quot;end&quot;&gt;
+      &lt;h2 id=&quot;eTitle&quot;&gt;完成&lt;/h2&gt;
+      &lt;p class=&quot;big&quot; id=&quot;eScore&quot;&gt;0/0&lt;/p&gt;
+      &lt;p class=&quot;hint&quot; id=&quot;eMsg&quot;&gt;&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div id=&quot;eMiss&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;actions&quot; style=&quot;justify-content:center&quot;&gt;
+      &lt;button class=&quot;btn&quot; id=&quot;eWrong&quot; hidden&gt;只練錯的題&lt;/button&gt;
+      &lt;button class=&quot;btn ghost&quot; id=&quot;eAgain&quot;&gt;再玩一次&lt;/button&gt;
+      &lt;button class=&quot;btn ghost&quot; id=&quot;eHome&quot;&gt;回章列表&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+
+&lt;script&gt;
+/* 題庫：選擇題 o 的第一個選項是正確答案（顯示時會打亂）；填空題 t:&#x27;f&#x27;，a 是可接受的答案 */
+var CH=[
+{name:&#x27;基本測量&#x27;,
+ one:&#x27;測量要選對工具、讀對刻度，還要知道一定會有誤差。密度＝質量÷體積。&#x27;,
+ pts:[&#x27;長度、質量、時間是基本物理量，單位：公尺、公斤、秒。&#x27;,&#x27;1 毫升（mL）＝ 1 立方公分（cm³）；1 公升＝ 1000 毫升。&#x27;,&#x27;讀刻度：要估讀到「最小刻度的下一位」。&#x27;,&#x27;量筒讀數：視線和凹面最低處同高。&#x27;,&#x27;密度＝質量 ÷ 體積，單位常用 g/cm³。水的密度約 1 g/cm³。&#x27;,&#x27;密度比水大會沉，比水小會浮（不溶於水時）。&#x27;,&#x27;誤差一定有；多量幾次取平均，可以減少誤差。&#x27;],
+ mem:[&#x27;密度＝質量÷體積。&#x27;,&#x27;1 mL＝1 cm³。&#x27;,&#x27;估到最小刻度的下一位。&#x27;],
+ qs:[
+ {q:&#x27;一個物體質量 120 g，體積 40 cm³，密度是多少？&#x27;,o:[&#x27;3 g/cm³&#x27;,&#x27;0.33 g/cm³&#x27;,&#x27;80 g/cm³&#x27;,&#x27;4800 g/cm³&#x27;],tip:&#x27;密度＝質量÷體積＝120÷40＝3。不要把除法寫反。&#x27;,mem:&#x27;質量放上面，體積放下面。&#x27;},
+ {q:&#x27;1 公升等於多少毫升？&#x27;,o:[&#x27;1000 毫升&#x27;,&#x27;100 毫升&#x27;,&#x27;10 毫升&#x27;,&#x27;10000 毫升&#x27;],tip:&#x27;公升（L）和毫升（mL）差 1000 倍。&#x27;,mem:&#x27;L＝1000 mL。&#x27;},
+ {q:&#x27;用刻度尺量長度，最小刻度是 1 毫米，估讀要估到哪一位？&#x27;,o:[&#x27;0.1 毫米&#x27;,&#x27;1 毫米&#x27;,&#x27;0.01 毫米&#x27;,&#x27;1 公分&#x27;],tip:&#x27;要估到最小刻度的下一位，也就是 1 毫米的下一位 0.1 毫米。&#x27;,mem:&#x27;估到最小刻度的下一位。&#x27;},
+ {q:&#x27;用量筒量水的體積，視線應該怎麼放？&#x27;,o:[&#x27;和水面凹面最低處同高&#x27;,&#x27;從上面往下看&#x27;,&#x27;從下面往上看&#x27;,&#x27;隨便看&#x27;],tip:&#x27;視線不平，讀數會偏大或偏小。&#x27;,mem:&#x27;平視凹面最低處。&#x27;},
+ {q:&#x27;一塊不溶於水的物質密度是 0.8 g/cm³，放入水中會怎樣？&#x27;,o:[&#x27;浮在水面&#x27;,&#x27;沉到水底&#x27;,&#x27;溶掉&#x27;,&#x27;不一定&#x27;],tip:&#x27;水的密度約 1 g/cm³；比水小就浮，比水大就沉。&#x27;,mem:&#x27;比水小浮，比水大沉。&#x27;},
+ {q:&#x27;下列哪個方法可以減少測量的誤差？&#x27;,o:[&#x27;多量幾次，取平均值&#x27;,&#x27;只量一次&#x27;,&#x27;換成比較粗糙的尺&#x27;,&#x27;把數字湊成整數&#x27;],tip:&#x27;多次測量取平均，可以減少人為的偶然誤差。&#x27;,mem:&#x27;多量幾次取平均。&#x27;},
+ {q:&#x27;2.5 公尺等於多少公分？&#x27;,o:[&#x27;250 公分&#x27;,&#x27;25 公分&#x27;,&#x27;2500 公分&#x27;,&#x27;0.25 公分&#x27;],tip:&#x27;1 公尺＝100 公分，所以乘 100。&#x27;,mem:&#x27;1 m＝100 cm。&#x27;},
+ {q:&#x27;測量時「一定會有誤差」，這句話對嗎？&#x27;,o:[&#x27;對，任何測量都有誤差&#x27;,&#x27;不對，用好儀器就沒有&#x27;,&#x27;不對，量越多次越沒有&#x27;,&#x27;要看量的是什麼&#x27;],tip:&#x27;再精密的儀器也有誤差，我們只能盡量減少。&#x27;,mem:&#x27;誤差不能完全避免。&#x27;},
+ {t:&#x27;f&#x27;,q:&#x27;1 毫升等於幾立方公分？（填數字）&#x27;,a:[&#x27;1&#x27;,&#x27;１&#x27;],s:&#x27;1&#x27;,tip:&#x27;1 mL＝1 cm³。&#x27;,mem:&#x27;1 mL＝1 cm³。&#x27;}
+ ]},
+{name:&#x27;物質的世界&#x27;,
+ one:&#x27;物質有三態；溶液有溶質和溶劑；混合物可以用不同方法分開。&#x27;,
+ pts:[&#x27;物質三態：固體、液體、氣體。固體粒子排得緊、只在原位振動；氣體粒子距離遠、可自由移動。&#x27;,&#x27;物理變化：沒有產生新物質（例如融化、溶解）。化學變化：產生新物質（例如燃燒、生鏽）。&#x27;,&#x27;溶液＝溶質＋溶劑。例：食鹽水，食鹽是溶質，水是溶劑。&#x27;,&#x27;百分率濃度＝溶質質量 ÷ 溶液質量 × 100%。&#x27;,&#x27;混合物分離：過濾（不溶固體和液體）、蒸發（溶質從溶液）、蒸餾（沸點不同的液體）、層析（色素）。&#x27;],
+ mem:[&#x27;濃度＝溶質÷溶液×100%（溶液＝溶質＋溶劑）。&#x27;,&#x27;泥沙用過濾，食鹽用蒸發，酒精用蒸餾。&#x27;],
+ qs:[
+ {q:&#x27;20 g 糖溶在 80 g 水裡，糖水的百分率濃度是多少？&#x27;,o:[&#x27;20%&#x27;,&#x27;25%&#x27;,&#x27;80%&#x27;,&#x27;16%&#x27;],tip:&#x27;溶液＝20＋80＝100 g；濃度＝20÷100×100%＝20%。分母是「溶液」，不是水。&#x27;,mem:&#x27;分母是整杯溶液。&#x27;},
+ {q:&#x27;食鹽水中，溶質和溶劑分別是什麼？&#x27;,o:[&#x27;溶質是食鹽，溶劑是水&#x27;,&#x27;溶質是水，溶劑是食鹽&#x27;,&#x27;兩個都是溶質&#x27;,&#x27;兩個都是溶劑&#x27;],tip:&#x27;被溶解的叫溶質，用來溶解的叫溶劑。&#x27;,mem:&#x27;被溶掉的是溶質。&#x27;},
+ {q:&#x27;要把泥沙和水分開，最適合用哪種方法？&#x27;,o:[&#x27;過濾&#x27;,&#x27;蒸餾&#x27;,&#x27;層析&#x27;,&#x27;蒸發&#x27;],tip:&#x27;不溶於水的固體和液體，用過濾紙隔開。&#x27;,mem:&#x27;固體＋液體，不溶，過濾。&#x27;},
+ {q:&#x27;要從海水得到食鹽，最適合用哪種方法？&#x27;,o:[&#x27;蒸發&#x27;,&#x27;過濾&#x27;,&#x27;層析&#x27;,&#x27;磁鐵吸&#x27;],tip:&#x27;鹽溶在水裡，過濾濾不掉；把水蒸發掉，鹽就留下。&#x27;,mem:&#x27;溶在裡面的固體，蒸發。&#x27;},
+ {q:&#x27;要把酒精和水分開，最適合用哪種方法？&#x27;,o:[&#x27;蒸餾&#x27;,&#x27;過濾&#x27;,&#x27;蒸發&#x27;,&#x27;傾析&#x27;],tip:&#x27;酒精和水沸點不同，加熱後先蒸出來的是沸點低的，再冷凝收集。&#x27;,mem:&#x27;沸點不同的液體，蒸餾。&#x27;},
+ {q:&#x27;下列哪一個是化學變化？&#x27;,o:[&#x27;鐵生鏽&#x27;,&#x27;冰融化&#x27;,&#x27;糖溶在水裡&#x27;,&#x27;水蒸氣凝結&#x27;],tip:&#x27;鐵生鏽產生了新物質（鐵鏽）。其他三個只是狀態改變或溶解，沒有新物質。&#x27;,mem:&#x27;有新物質＝化學變化。&#x27;},
+ {q:&#x27;關於氣體的粒子，哪一個說法正確？&#x27;,o:[&#x27;粒子距離遠，可以自由移動&#x27;,&#x27;粒子排得很緊，不會動&#x27;,&#x27;粒子只能在固定位置上振動&#x27;,&#x27;粒子會變成別的物質&#x27;],tip:&#x27;固體粒子緊、只振動；氣體粒子距離遠、自由移動。&#x27;,mem:&#x27;固體緊，氣體鬆。&#x27;},
+ {q:&#x27;把糖水加熱，讓一部分水蒸發掉，糖水濃度會怎樣？&#x27;,o:[&#x27;變大&#x27;,&#x27;變小&#x27;,&#x27;不變&#x27;,&#x27;變成 0&#x27;],tip:&#x27;糖沒有少，水變少，溶液變少，所以濃度變大。&#x27;,mem:&#x27;水少了，濃度變大。&#x27;},
+ {t:&#x27;f&#x27;,q:&#x27;要分離墨水裡不同的色素，常用什麼方法？（填兩個字）&#x27;,a:[&#x27;層析&#x27;],s:&#x27;層析&#x27;,tip:&#x27;不同色素在濾紙上跑的速度不同，會分開。&#x27;,mem:&#x27;色素用層析。&#x27;}
+ ]},
+{name:&#x27;波動與聲音&#x27;,
+ one:&#x27;波傳遞的是能量，不是物質。聲音是波，要有介質才能傳。&#x27;,
+ pts:[&#x27;波傳遞能量，介質只在原位附近振動，不會跟著跑。&#x27;,&#x27;橫波：振動方向和前進方向垂直（例如水波、繩波）。縱波：振動方向和前進方向平行（例如聲波）。&#x27;,&#x27;波速＝頻率×波長（v＝fλ）。&#x27;,&#x27;聲音需要介質，真空不能傳聲；一般聲速：固體＞液體＞氣體；空氣中約 340 m/s。&#x27;,&#x27;聲音三要素：音量（振幅）、音調（頻率）、音色（波形）。&#x27;,&#x27;人耳可聽頻率約 20～20000 Hz；超過 20000 Hz 是超聲波。&#x27;,&#x27;噪音的單位是分貝（dB）。&#x27;],
+ mem:[&#x27;音量看振幅，音調看頻率，音色看波形。&#x27;,&#x27;v＝fλ。&#x27;,&#x27;回聲距離＝速率×時間÷2。&#x27;],
+ qs:[
+ {q:&#x27;聲音的「音調高低」主要和什麼有關？&#x27;,o:[&#x27;頻率&#x27;,&#x27;振幅&#x27;,&#x27;波形&#x27;,&#x27;速率&#x27;],tip:&#x27;頻率越高，音調越高。振幅管音量，波形管音色。&#x27;,mem:&#x27;音調＝頻率。&#x27;},
+ {q:&#x27;聲音的「音量大小」主要和什麼有關？&#x27;,o:[&#x27;振幅&#x27;,&#x27;頻率&#x27;,&#x27;波長&#x27;,&#x27;溫度&#x27;],tip:&#x27;振幅越大，聲音越大聲。&#x27;,mem:&#x27;音量＝振幅。&#x27;},
+ {q:&#x27;兩種不同的樂器彈同一個音，我們還是能分辨，是因為哪個不同？&#x27;,o:[&#x27;音色&#x27;,&#x27;音調&#x27;,&#x27;音量&#x27;,&#x27;波速&#x27;],tip:&#x27;音調、音量相同時，波形不同，聽起來的音色就不同。&#x27;,mem:&#x27;分辨誰在發聲看音色。&#x27;},
+ {q:&#x27;頻率 50 Hz、波長 2 m 的波，波速是多少？&#x27;,o:[&#x27;100 m/s&#x27;,&#x27;25 m/s&#x27;,&#x27;52 m/s&#x27;,&#x27;48 m/s&#x27;],tip:&#x27;v＝f×λ＝50×2＝100。&#x27;,mem:&#x27;波速＝頻率×波長。&#x27;},
+ {q:&#x27;為什麼在太空中（真空）聽不到聲音？&#x27;,o:[&#x27;聲音需要介質才能傳&#x27;,&#x27;太空太冷&#x27;,&#x27;太空太暗&#x27;,&#x27;太空聲音太小&#x27;],tip:&#x27;聲波要靠空氣、水或固體等介質傳；真空沒有介質。&#x27;,mem:&#x27;聲音不能在真空傳。&#x27;},
+ {q:&#x27;看到閃電後 3 秒才聽到雷聲，聲速以 340 m/s 計，閃電約在多遠？&#x27;,o:[&#x27;約 1020 公尺&#x27;,&#x27;約 113 公尺&#x27;,&#x27;約 340 公尺&#x27;,&#x27;約 3 公尺&#x27;],tip:&#x27;距離＝速率×時間＝340×3＝1020。光速太快，看到閃電的時間可以不算。&#x27;,mem:&#x27;距離＝速率×時間。&#x27;},
+ {q:&#x27;對著山谷喊話，2 秒後聽到回聲，聲速 340 m/s，山壁距離約多遠？&#x27;,o:[&#x27;340 公尺&#x27;,&#x27;680 公尺&#x27;,&#x27;170 公尺&#x27;,&#x27;1360 公尺&#x27;],tip:&#x27;聲音來回走了 340×2＝680 公尺，單程要除以 2＝340。&#x27;,mem:&#x27;回聲要除以 2。&#x27;},
+ {q:&#x27;下列哪一種是縱波？&#x27;,o:[&#x27;聲波&#x27;,&#x27;繩子上下抖動的波&#x27;,&#x27;水面的波紋&#x27;,&#x27;拋出去的球&#x27;],tip:&#x27;聲波的振動方向和前進方向平行，是縱波。&#x27;,mem:&#x27;聲波＝縱波。&#x27;},
+ {t:&#x27;f&#x27;,q:&#x27;人耳可聽的頻率上限約是幾赫茲？（填數字，下限是 20）&#x27;,a:[&#x27;20000&#x27;,&#x27;2萬&#x27;,&#x27;兩萬&#x27;,&#x27;20,000&#x27;],s:&#x27;20000&#x27;,tip:&#x27;約 20～20000 Hz，超過的叫超聲波。&#x27;,mem:&#x27;20～20000 Hz。&#x27;}
+ ]},
+{name:&#x27;光、影像與顏色&#x27;,
+ one:&#x27;光走直線，遇到鏡子會反射，進入水會折射；透鏡能讓光聚集或散開。&#x27;,
+ pts:[&#x27;光在同一種均勻介質中走直線，所以有影子。&#x27;,&#x27;反射定律：入射角＝反射角（角度從法線量起）。&#x27;,&#x27;平面鏡成像：正立、等大、左右相反的虛像，像距＝物距。&#x27;,&#x27;折射：光從空氣斜射入水，會偏向法線。&#x27;,&#x27;凸透鏡會聚光，凹透鏡會散光。&#x27;,&#x27;凸透鏡成像：物距大於 2 倍焦距＝倒立縮小實像（像相機）；小於焦距＝正立放大虛像（像放大鏡）。&#x27;,&#x27;白光經三稜鏡色散成紅橙黃綠藍靛紫，紫光偏折最大。光的三原色是紅、綠、藍。&#x27;],
+ mem:[&#x27;入射角＝反射角。&#x27;,&#x27;平面鏡：正立等大左右反。&#x27;,&#x27;色散：紅偏折最小，紫最大。&#x27;],
+ qs:[
+ {q:&#x27;光線以 30° 的入射角照到平面鏡，反射角是多少？&#x27;,o:[&#x27;30°&#x27;,&#x27;60°&#x27;,&#x27;90°&#x27;,&#x27;0°&#x27;],tip:&#x27;反射定律：入射角＝反射角，都是從法線量起。&#x27;,mem:&#x27;入射角＝反射角。&#x27;},
+ {q:&#x27;站在平面鏡前 3 公尺，你和鏡中的像相距多遠？&#x27;,o:[&#x27;6 公尺&#x27;,&#x27;3 公尺&#x27;,&#x27;1.5 公尺&#x27;,&#x27;9 公尺&#x27;],tip:&#x27;像距＝物距，你離鏡 3 m，像在鏡後 3 m，共 6 m。&#x27;,mem:&#x27;像距等於物距。&#x27;},
+ {q:&#x27;平面鏡成像的性質，哪一項是正確的？&#x27;,o:[&#x27;正立、等大的虛像&#x27;,&#x27;倒立、縮小的實像&#x27;,&#x27;正立、放大的實像&#x27;,&#x27;倒立、等大的實像&#x27;],tip:&#x27;平面鏡的像是虛像，大小和你一樣，且左右相反。&#x27;,mem:&#x27;平面鏡：正立等大虛像。&#x27;},
+ {q:&#x27;把筷子斜放進水裡，看起來像折斷，是什麼現象？&#x27;,o:[&#x27;折射&#x27;,&#x27;反射&#x27;,&#x27;色散&#x27;,&#x27;直進&#x27;],tip:&#x27;光從水中進入空氣，方向改變，叫折射。&#x27;,mem:&#x27;水中看起來變形＝折射。&#x27;},
+ {q:&#x27;光從空氣斜射入水中，折射光會怎樣？&#x27;,o:[&#x27;偏向法線&#x27;,&#x27;遠離法線&#x27;,&#x27;沿原方向不變&#x27;,&#x27;反射回去&#x27;],tip:&#x27;從空氣進入水（較密的介質），光速變慢，會偏向法線。&#x27;,mem:&#x27;空氣進水，偏向法線。&#x27;},
+ {q:&#x27;凸透鏡成像，物體在 2 倍焦距以外，會成什麼像？&#x27;,o:[&#x27;倒立縮小的實像&#x27;,&#x27;正立放大的虛像&#x27;,&#x27;倒立放大的實像&#x27;,&#x27;正立縮小的虛像&#x27;],tip:&#x27;相機就是這種。物體在焦距內才是放大鏡（正立放大虛像）。&#x27;,mem:&#x27;遠處＝倒立縮小實像。&#x27;},
+ {q:&#x27;用放大鏡看字，字要放在哪裡？&#x27;,o:[&#x27;焦距以內&#x27;,&#x27;焦距外&#x27;,&#x27;2 倍焦距以外&#x27;,&#x27;任何地方&#x27;],tip:&#x27;物距小於焦距，成正立放大的虛像，就是放大鏡的用法。&#x27;,mem:&#x27;放大鏡：物在焦距內。&#x27;},
+ {q:&#x27;白光經過三稜鏡後，偏折最大的是哪種顏色的光？&#x27;,o:[&#x27;紫光&#x27;,&#x27;紅光&#x27;,&#x27;綠光&#x27;,&#x27;黃光&#x27;],tip:&#x27;紅光偏折最小，紫光偏折最大，所以分成一條彩帶。&#x27;,mem:&#x27;紅最小、紫最大。&#x27;},
+ {t:&#x27;f&#x27;,q:&#x27;光的三原色是紅、綠和什麼色？（填一個字）&#x27;,a:[&#x27;藍&#x27;],s:&#x27;藍&#x27;,tip:&#x27;紅、綠、藍三色光混合可得白光。&#x27;,mem:&#x27;紅綠藍。&#x27;}
+ ]},
+{name:&#x27;溫度與熱&#x27;,
+ one:&#x27;溫度是冷熱的程度，熱量是能量。熱會由高溫傳到低溫，傳法有三種。&#x27;,
+ pts:[&#x27;溫度計利用熱脹冷縮。攝氏：水結冰 0°C，水沸騰 100°C（一大氣壓）。&#x27;,&#x27;熱量單位：卡（cal）。1 卡＝讓 1 克的水升高 1°C 所需的熱。&#x27;,&#x27;熱量＝質量×比熱×溫度變化（H＝m×s×Δt）。水的比熱約 1 cal/g·°C，比很多物質大。&#x27;,&#x27;熱由高溫物體傳到低溫物體，直到溫度相同（熱平衡）。&#x27;,&#x27;熱的傳播：傳導（固體，例如金屬湯匙）、對流（液體、氣體流動）、輻射（不需介質，例如太陽）。&#x27;],
+ mem:[&#x27;H＝m×s×Δt。&#x27;,&#x27;傳導固體，對流流體，輻射不用介質。&#x27;,&#x27;水的比熱大，溫度不容易改變。&#x27;],
+ qs:[
+ {q:&#x27;100 g 的水，溫度升高 10°C，需要吸收多少熱量？（水的比熱 1 cal/g·°C）&#x27;,o:[&#x27;1000 cal&#x27;,&#x27;100 cal&#x27;,&#x27;10 cal&#x27;,&#x27;110 cal&#x27;],tip:&#x27;H＝m×s×Δt＝100×1×10＝1000。&#x27;,mem:&#x27;三個數字相乘。&#x27;},
+ {q:&#x27;太陽的熱可以傳到地球，主要是靠哪種方式？&#x27;,o:[&#x27;輻射&#x27;,&#x27;傳導&#x27;,&#x27;對流&#x27;,&#x27;蒸發&#x27;],tip:&#x27;太空是真空，沒有介質，只有輻射不需要介質。&#x27;,mem:&#x27;真空傳熱＝輻射。&#x27;},
+ {q:&#x27;金屬湯匙放進熱湯裡，握柄也變燙，是哪種傳熱？&#x27;,o:[&#x27;傳導&#x27;,&#x27;對流&#x27;,&#x27;輻射&#x27;,&#x27;蒸發&#x27;],tip:&#x27;熱沿著固體一路傳過去，叫傳導。&#x27;,mem:&#x27;固體傳熱＝傳導。&#x27;},
+ {q:&#x27;燒開水時，水會上下流動，是哪種傳熱？&#x27;,o:[&#x27;對流&#x27;,&#x27;傳導&#x27;,&#x27;輻射&#x27;,&#x27;蒸餾&#x27;],tip:&#x27;受熱的水變輕上升，冷水下沉，形成流動，叫對流。&#x27;,mem:&#x27;液體、氣體流動＝對流。&#x27;},
+ {q:&#x27;100 g、20°C 的水，和 100 g、80°C 的水混合，不計熱散失，最後約幾度？&#x27;,o:[&#x27;50°C&#x27;,&#x27;100°C&#x27;,&#x27;60°C&#x27;,&#x27;40°C&#x27;],tip:&#x27;水量一樣，熱平衡後在中間：(20＋80)÷2＝50。&#x27;,mem:&#x27;一樣多的水，取中間。&#x27;},
+ {q:&#x27;為什麼海邊白天比內陸涼、晚上比內陸暖？&#x27;,o:[&#x27;水的比熱大，溫度不容易改變&#x27;,&#x27;水比較輕&#x27;,&#x27;海水會流動&#x27;,&#x27;太陽照不到海&#x27;],tip:&#x27;水比熱大，吸收很多熱也升溫慢，放熱也降溫慢。&#x27;,mem:&#x27;比熱大，溫度不容易變。&#x27;},
+ {q:&#x27;熱量的傳遞方向是？&#x27;,o:[&#x27;從高溫物體到低溫物體&#x27;,&#x27;從低溫物體到高溫物體&#x27;,&#x27;兩邊同時&#x27;,&#x27;沒有方向&#x27;],tip:&#x27;熱會自然地由高溫傳向低溫，直到溫度相同。&#x27;,mem:&#x27;高溫傳到低溫。&#x27;},
+ {q:&#x27;溫度計能量出溫度，利用的是什麼原理？&#x27;,o:[&#x27;熱脹冷縮&#x27;,&#x27;熱縮冷脹&#x27;,&#x27;輻射&#x27;,&#x27;反射&#x27;],tip:&#x27;液體受熱膨脹、受冷收縮，刻度就會變。&#x27;,mem:&#x27;熱脹冷縮。&#x27;},
+ {t:&#x27;f&#x27;,q:&#x27;熱的三種傳播方式：傳導、對流，還有哪一種？（填兩個字）&#x27;,a:[&#x27;輻射&#x27;],s:&#x27;輻射&#x27;,tip:&#x27;輻射不需要介質。&#x27;,mem:&#x27;導、對、輻。&#x27;}
+ ]},
+{name:&#x27;物質的基本結構&#x27;,
+ one:&#x27;物質由原子組成；原子有原子核和電子；元素依性質排在週期表。&#x27;,
+ pts:[&#x27;元素：只由一種原子組成，不能再分解（例如氧、鐵）。化合物：兩種以上元素結合，可以分解（例如水、二氧化碳）。&#x27;,&#x27;原子＝原子核（質子＋中子）＋電子。質子帶正電、電子帶負電、中子不帶電。原子整體不帶電。&#x27;,&#x27;原子序＝質子數。&#x27;,&#x27;週期表：橫列叫週期，直行叫族。同族元素性質相似。&#x27;,&#x27;科學史：道耳吞提出原子說，湯姆森發現電子，拉塞福發現原子核。&#x27;,&#x27;常見元素符號：氫 H、碳 C、氧 O、鈉 Na、氯 Cl、鐵 Fe、銅 Cu。&#x27;,&#x27;化學式：水 H₂O、二氧化碳 CO₂、氧氣 O₂。&#x27;],
+ mem:[&#x27;質子正、電子負、中子不帶電。&#x27;,&#x27;原子序＝質子數。&#x27;,&#x27;同族（直行）性質像。&#x27;],
+ qs:[
+ {q:&#x27;下列哪一個是化合物？&#x27;,o:[&#x27;水&#x27;,&#x27;氧氣&#x27;,&#x27;鐵&#x27;,&#x27;氫氣&#x27;],tip:&#x27;水由氫和氧兩種元素結合而成，是化合物。氧氣、鐵、氫氣只含一種元素。&#x27;,mem:&#x27;兩種以上元素＝化合物。&#x27;},
+ {q:&#x27;氧氣（O₂）屬於什麼？&#x27;,o:[&#x27;元素&#x27;,&#x27;化合物&#x27;,&#x27;混合物&#x27;,&#x27;溶液&#x27;],tip:&#x27;氧氣只由氧原子組成，是元素（雖然是兩個原子連成分子）。&#x27;,mem:&#x27;一種原子＝元素。&#x27;},
+ {q:&#x27;質子帶什麼電？&#x27;,o:[&#x27;正電&#x27;,&#x27;負電&#x27;,&#x27;不帶電&#x27;,&#x27;有時正有時負&#x27;],tip:&#x27;質子正、電子負、中子不帶電。&#x27;,mem:&#x27;質正，電負，中不帶。&#x27;},
+ {q:&#x27;原子序等於什麼？&#x27;,o:[&#x27;質子數&#x27;,&#x27;中子數&#x27;,&#x27;質子加中子&#x27;,&#x27;電子加中子&#x27;],tip:&#x27;原子序代表原子核裡有幾個質子。&#x27;,mem:&#x27;原子序＝質子數。&#x27;},
+ {q:&#x27;週期表中，同一直行（同一族）的元素有什麼特色？&#x27;,o:[&#x27;性質相似&#x27;,&#x27;原子序相同&#x27;,&#x27;質量相同&#x27;,&#x27;顏色相同&#x27;],tip:&#x27;同族元素最外層電子數相似，所以性質相近。&#x27;,mem:&#x27;直行是族，性質像。&#x27;},
+ {q:&#x27;原子核由什麼組成？&#x27;,o:[&#x27;質子和中子&#x27;,&#x27;質子和電子&#x27;,&#x27;中子和電子&#x27;,&#x27;只有質子&#x27;],tip:&#x27;電子在原子核外面繞著。&#x27;,mem:&#x27;核＝質子＋中子。&#x27;},
+ {q:&#x27;哪位科學家發現原子裡有帶負電的電子？&#x27;,o:[&#x27;湯姆森&#x27;,&#x27;道耳吞&#x27;,&#x27;拉塞福&#x27;,&#x27;牛頓&#x27;],tip:&#x27;道耳吞提原子說，湯姆森發現電子，拉塞福發現原子核。&#x27;,mem:&#x27;湯姆森→電子。&#x27;},
+ {q:&#x27;二氧化碳的化學式是 CO₂，表示一個分子裡有幾個原子？&#x27;,o:[&#x27;3 個（1 個碳、2 個氧）&#x27;,&#x27;2 個&#x27;,&#x27;1 個&#x27;,&#x27;4 個&#x27;],tip:&#x27;C 後面沒有數字就是 1 個，O₂ 是 2 個，共 3 個。&#x27;,mem:&#x27;下標數字是個數。&#x27;},
+ {t:&#x27;f&#x27;,q:&#x27;原子裡帶負電的粒子叫什麼？（填兩個字）&#x27;,a:[&#x27;電子&#x27;],s:&#x27;電子&#x27;,tip:&#x27;電子在原子核外。&#x27;,mem:&#x27;電子帶負電。&#x27;}
+ ]}
+];
+&lt;/script&gt;
+
+&lt;script&gt;
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S=null;
+var best={};
+function loadBest(){try{best=JSON.parse(localStorage.getItem(&#x27;s3best&#x27;)||&#x27;{}&#x27;)||{}}catch(e){best={}}}
+function saveBest(){try{localStorage.setItem(&#x27;s3best&#x27;,JSON.stringify(best))}catch(e){}}
+var log={};
+function loadLog(){try{log=JSON.parse(localStorage.getItem(&#x27;s3log&#x27;)||&#x27;{}&#x27;)||{}}catch(e){log={}}}
+function saveLog(){try{localStorage.setItem(&#x27;s3log&#x27;,JSON.stringify(log))}catch(e){}}
+function qid(it){return it.ch+&#x27;|&#x27;+it.q.q}
+function rec(it,ok){var id=qid(it),r=log[id]||{n:0,w:0};r.n++;if(!ok)r.w++;r.last=ok?&#x27;ok&#x27;:&#x27;bad&#x27;;r.d=Date.now();log[id]=r;saveLog()}
+function fixLog(it){var r=log[qid(it)];if(r){r.last=&#x27;ok&#x27;;if(r.w&gt;0)r.w--;saveLog()}}
+function wrongItems(){var r=[];allQs().forEach(function(it){var l=log[qid(it)];if(l&amp;&amp;l.last===&#x27;bad&#x27;)r.push(it)});return r}
+function wcount(i){var n=0;wrongItems().forEach(function(it){if(it.ch===i)n++});return n?&#x27;待複習 &#x27;+n+&#x27; 題 · &#x27;:&#x27;&#x27;}
+function updWb(){var n=wrongItems().length;$(&#x27;wb&#x27;).textContent=&#x27;錯題本（&#x27;+n+&#x27; 題）&#x27;;$(&#x27;wb&#x27;).disabled=!n;$(&#x27;wl&#x27;).disabled=!n}
+function renderWl(){var l=wrongItems(),h=&#x27;&#x27;;
+  if(!l.length){h=&#x27;&lt;p class=&quot;hint&quot;&gt;目前沒有待複習的錯題。&lt;/p&gt;&#x27;}
+  else{h=&#x27;&lt;ul class=&quot;miss&quot;&gt;&#x27;;l.forEach(function(it){var q=it.q,a=q.t===&#x27;f&#x27;?q.s:q.o[0],lg=log[qid(it)];
+    h+=&#x27;&lt;li&gt;&lt;p class=&quot;qno&quot;&gt;&#x27;+NL(it.ch)+&#x27;&lt;/p&gt;&lt;p class=&quot;mq&quot;&gt;&#x27;+esc(q.q)+&#x27;&lt;/p&gt;&lt;p class=&quot;ma&quot;&gt;正確答案：&#x27;+esc(a)+&#x27;&lt;/p&gt;&lt;div class=&quot;blk&quot;&gt;&lt;b&gt;怎麼想&lt;/b&gt;&#x27;+esc(q.tip)+&#x27;&lt;/div&gt;&lt;div class=&quot;blk m&quot;&gt;&lt;b&gt;記憶方法&lt;/b&gt;&#x27;+esc(q.mem)+&#x27;&lt;/div&gt;&lt;p class=&quot;note2&quot;&gt;累積答錯 &#x27;+lg.w+&#x27; 次&lt;/p&gt;&lt;/li&gt;&#x27;});h+=&#x27;&lt;/ul&gt;&#x27;}
+  $(&#x27;wlBody&#x27;).innerHTML=h;$(&#x27;wlGo&#x27;).hidden=!l.length}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i&gt;0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function norm(s){return String(s).normalize(&#x27;NFKC&#x27;).replace(/[\s\u3000。，、．.]/g,&#x27;&#x27;)}
+function esc(s){return String(s).replace(/&amp;/g,&#x27;&amp;amp;&#x27;).replace(/&lt;/g,&#x27;&amp;lt;&#x27;).replace(/&gt;/g,&#x27;&amp;gt;&#x27;)}
+var views=[&#x27;home&#x27;,&#x27;chap&#x27;,&#x27;play&#x27;,&#x27;end&#x27;,&#x27;wlp&#x27;];
+function show(v){views.forEach(function(x){$(x).hidden=(x!==v)});window.scrollTo(0,0)}
+
+function renderHome(){
+  var box=$(&#x27;chs&#x27;);box.innerHTML=&#x27;&#x27;;
+  CH.forEach(function(c,i){
+    var b=document.createElement(&#x27;button&#x27;);b.className=&#x27;chc&#x27;;b.type=&#x27;button&#x27;;
+    var bs=best[i];
+    if(bs!=null){b.classList.add(&#x27;done&#x27;)}
+    b.innerHTML=&#x27;&lt;span class=&quot;no&quot;&gt;&#x27;+NL(i)+&#x27;&lt;/span&gt;&lt;span class=&quot;nm&quot;&gt;&#x27;+esc(c.name)+&#x27;&lt;/span&gt;&lt;span class=&quot;bs&quot;&gt;&#x27;+c.qs.length+&#x27; 題 · &#x27;+wcount(i)+(bs!=null?&#x27;最佳 &lt;b&gt;&#x27;+bs+&#x27;/&#x27;+c.qs.length+&#x27;&lt;/b&gt;&#x27;:&#x27;還沒玩過&#x27;)+&#x27;&lt;/span&gt;&#x27;;
+    b.addEventListener(&#x27;click&#x27;,function(){openChap(i)});
+    box.appendChild(b);
+  });
+  $(&#x27;mixBest&#x27;).textContent=best.mix!=null?&#x27;混合挑戰最佳：&#x27;+best.mix+&#x27;/12&#x27;:&#x27;&#x27;;
+  updWb();
+}
+function openChap(i){
+  var c=CH[i];S={chap:i};
+  $(&#x27;cNo&#x27;).textContent=NL(i);
+  $(&#x27;cName&#x27;).textContent=c.name;
+  $(&#x27;cOne&#x27;).textContent=c.one;
+  $(&#x27;cPts&#x27;).innerHTML=c.pts.map(function(p){return &#x27;&lt;li&gt;&#x27;+esc(p)+&#x27;&lt;/li&gt;&#x27;}).join(&#x27;&#x27;);
+  $(&#x27;cMem&#x27;).innerHTML=c.mem.map(function(p){return &#x27;&lt;li&gt;&#x27;+esc(p)+&#x27;&lt;/li&gt;&#x27;}).join(&#x27;&#x27;);
+  $(&#x27;cGo&#x27;).textContent=&#x27;開始練習（&#x27;+c.qs.length+&#x27; 題）&#x27;;
+  show(&#x27;chap&#x27;);
+}
+function allQs(){var r=[];CH.forEach(function(c,i){c.qs.forEach(function(q){r.push({q:q,ch:i})})});return r}
+function startQuiz(items,mode,chap){
+  items.forEach(function(it){it.res=null;it.ord=null;it.hs=0});
+  S={items:items,i:0,ok:0,bad:0,missed:[],mode:mode,chap:chap,answered:false};
+  $(&#x27;sOk&#x27;).textContent=&#x27;0&#x27;;$(&#x27;sBad&#x27;).textContent=&#x27;0&#x27;;
+  show(&#x27;play&#x27;);renderQ();
+}
+function NL(i){return &#x27;第 &#x27;+[&#x27;一&#x27;,&#x27;二&#x27;,&#x27;三&#x27;,&#x27;四&#x27;,&#x27;五&#x27;,&#x27;六&#x27;,&#x27;七&#x27;,&#x27;八&#x27;,&#x27;九&#x27;,&#x27;十&#x27;][i]+&#x27; 章&#x27;}
+function label(it){return NL(it.ch)}
+function renderQ(){
+  var it=S.items[S.i],q=it.q;S.answered=false;
+  $(&#x27;pBar&#x27;).style.width=(S.i/S.items.length*100)+&#x27;%&#x27;;
+  $(&#x27;qNo&#x27;).textContent=&#x27;第 &#x27;+(S.i+1)+&#x27; / &#x27;+S.items.length+&#x27; 題 · &#x27;+label(it)+(q.t===&#x27;f&#x27;?&#x27; · 填空&#x27;:&#x27;&#x27;);
+  $(&#x27;qText&#x27;).textContent=q.q;
+  $(&#x27;fb&#x27;).hidden=true;$(&#x27;fb&#x27;).innerHTML=&#x27;&#x27;;
+  $(&#x27;nextBtn&#x27;).hidden=true;$(&#x27;prevBtn&#x27;).hidden=(S.i===0);
+  var body=$(&#x27;qBody&#x27;);body.innerHTML=&#x27;&#x27;;
+  if(q.t===&#x27;f&#x27;){
+    var row=document.createElement(&#x27;div&#x27;);row.className=&#x27;fillrow&#x27;;
+    var inp=document.createElement(&#x27;input&#x27;);inp.type=&#x27;text&#x27;;inp.className=&#x27;inp&#x27;;inp.id=&#x27;fin&#x27;;inp.setAttribute(&#x27;autocomplete&#x27;,&#x27;off&#x27;);inp.setAttribute(&#x27;aria-label&#x27;,&#x27;你的答案&#x27;);inp.placeholder=&#x27;輸入答案&#x27;;
+    var go=document.createElement(&#x27;button&#x27;);go.type=&#x27;button&#x27;;go.className=&#x27;btn&#x27;;go.textContent=&#x27;送出&#x27;;
+    row.appendChild(inp);row.appendChild(go);body.appendChild(row);
+    var send=function(){if(S.answered)return;if(!inp.value.trim()){inp.focus();return}answerFill(it,inp,go)};
+    go.addEventListener(&#x27;click&#x27;,send);
+    inp.addEventListener(&#x27;keydown&#x27;,function(e){if(e.key===&#x27;Enter&#x27;){e.preventDefault();send()}});
+    inp.focus();
+  }else{
+    if(!it.ord)it.ord=shuffle(q.o.map(function(t,k){return k}));var opts=it.ord.map(function(k){return{t:q.o[k],ok:k===0}});
+    var wrap=document.createElement(&#x27;div&#x27;);wrap.className=&#x27;opts&#x27;;
+    opts.forEach(function(o){
+      var b=document.createElement(&#x27;button&#x27;);b.type=&#x27;button&#x27;;b.className=&#x27;opt&#x27;;b.textContent=o.t;b._ok=o.ok;
+      b.addEventListener(&#x27;click&#x27;,function(){answerMc(it,b,wrap)});
+      wrap.appendChild(b);
+    });
+    body.appendChild(wrap);
+  }
+  if(it.res)restore(it);
+}
+function restore(it){var q=it.q,r=it.res;S.answered=true;
+  if(q.t===&#x27;f&#x27;){var inp=$(&#x27;fin&#x27;);inp.value=r.pick;inp.disabled=true;inp.classList.add(r.ok?&#x27;ok&#x27;:&#x27;bad&#x27;);var g=inp.nextSibling;if(g)g.disabled=true;feedback(r.ok,q.s,q)}
+  else{Array.prototype.forEach.call($(&#x27;qBody&#x27;).firstChild.children,function(b){b.disabled=true;if(b._ok)b.classList.add(&#x27;ok&#x27;);else if(b.textContent===r.pick)b.classList.add(&#x27;bad&#x27;)});feedback(r.ok,q.o[0],q)}
+  afterAnswer()}
+function feedback(ok,ansText,q){
+  var h=&#x27;&lt;p class=&quot;verdict &#x27;+(ok?&#x27;ok&#x27;:&#x27;bad&#x27;)+&#x27;&quot;&gt;&#x27;+(ok?&#x27;答對了&#x27;:&#x27;答錯了，沒關係，看看怎麼想&#x27;)+&#x27;&lt;/p&gt;&#x27;;
+  h+=&#x27;&lt;p class=&quot;ans&quot;&gt;正確答案：&#x27;+esc(ansText)+&#x27;&lt;/p&gt;&#x27;;
+  h+=&#x27;&lt;div class=&quot;blk&quot;&gt;&lt;b&gt;解題技巧&lt;/b&gt;&#x27;+esc(q.tip)+&#x27;&lt;/div&gt;&#x27;;
+  h+=&#x27;&lt;div class=&quot;blk m&quot;&gt;&lt;b&gt;記憶方法&lt;/b&gt;&#x27;+esc(q.mem)+&#x27;&lt;/div&gt;&#x27;;
+  if(q.trap){h+=&#x27;&lt;div class=&quot;blk t&quot;&gt;&lt;b&gt;容易錯&lt;/b&gt;&#x27;+esc(q.trap)+&#x27;&lt;/div&gt;&#x27;}
+  var fb=$(&#x27;fb&#x27;);fb.innerHTML=h;fb.hidden=false;
+}
+function afterAnswer(){
+  var last=S.i===S.items.length-1;
+  var nb=$(&#x27;nextBtn&#x27;);nb.textContent=last?&#x27;看結果&#x27;:&#x27;下一題&#x27;;nb.hidden=false;nb.focus();
+}
+function mark(ok,it){
+  S.answered=true;
+  if(ok){S.ok++}else{S.bad++;S.missed.push(it)}
+  rec(it,ok);
+  $(&#x27;sOk&#x27;).textContent=S.ok;$(&#x27;sBad&#x27;).textContent=S.bad;
+}
+function answerMc(it,btn,wrap){
+  if(S.answered)return;
+  var ok=!!btn._ok;
+  Array.prototype.forEach.call(wrap.children,function(b){
+    b.disabled=true;
+    if(b._ok)b.classList.add(&#x27;ok&#x27;);
+    else if(b===btn)b.classList.add(&#x27;bad&#x27;);
+  });
+  it.res={ok:ok,pick:btn.textContent};
+  mark(ok,it);
+  feedback(ok,it.q.o[0],it.q);
+  afterAnswer();
+}
+function answerFill(it,inp,go){
+  var v=norm(inp.value);
+  var ok=it.q.a.some(function(a){return norm(a)===v});
+  inp.disabled=true;go.disabled=true;
+  inp.classList.add(ok?&#x27;ok&#x27;:&#x27;bad&#x27;);
+  it.res={ok:ok,pick:inp.value};
+  mark(ok,it);
+  feedback(ok,it.q.s,it.q);
+  if(!ok){
+    var fix=document.createElement(&#x27;button&#x27;);fix.type=&#x27;button&#x27;;fix.className=&#x27;btn ghost&#x27;;fix.textContent=&#x27;我的答案意思一樣，算我對&#x27;;
+    fix.addEventListener(&#x27;click&#x27;,function(){
+      if(S.bad&gt;0){S.bad--;S.ok++;if(it.res)it.res.ok=true;fixLog(it);var k=S.missed.indexOf(it);if(k&gt;=0)S.missed.splice(k,1)}
+      $(&#x27;sOk&#x27;).textContent=S.ok;$(&#x27;sBad&#x27;).textContent=S.bad;
+      fix.disabled=true;fix.textContent=&#x27;已改成答對&#x27;;
+      var vd=document.querySelector(&#x27;#fb .verdict&#x27;);if(vd){vd.className=&#x27;verdict ok&#x27;;vd.textContent=&#x27;答對了（你自己判斷）&#x27;}
+      inp.classList.remove(&#x27;bad&#x27;);inp.classList.add(&#x27;ok&#x27;);
+    });
+    $(&#x27;fb&#x27;).appendChild(fix);
+  }
+  afterAnswer();
+}
+function next(){
+  if(!S.answered)return;
+  if(S.i===S.items.length-1){finish();return}
+  S.i++;renderQ();
+}
+function finish(){
+  var n=S.items.length;
+  $(&#x27;pBar&#x27;).style.width=&#x27;100%&#x27;;
+  var retry=S.mode===&#x27;wrong&#x27;;
+  $(&#x27;eTitle&#x27;).textContent=retry?&#x27;錯題練習完成&#x27;:(S.mode===&#x27;mix&#x27;?&#x27;混合挑戰完成&#x27;:NL(S.chap)+&#x27;完成&#x27;);
+  $(&#x27;eScore&#x27;).textContent=S.ok+&#x27;/&#x27;+n;
+  var r=S.ok/n,msg;
+  if(r&gt;=0.9)msg=&#x27;很熟了。可以換下一章，或做混合挑戰。&#x27;;
+  else if(r&gt;=0.6)msg=&#x27;不錯。把下面錯的題看一遍，再玩一次會更穩。&#x27;;
+  else msg=&#x27;先回去看這章的重點和口訣，再玩一次。&#x27;;
+  $(&#x27;eMsg&#x27;).textContent=msg;
+  if(!retry){
+    var key=S.mode===&#x27;mix&#x27;?&#x27;mix&#x27;:S.chap;
+    if(best[key]==null||S.ok&gt;best[key]){best[key]=S.ok;saveBest()}
+  }
+  var m=$(&#x27;eMiss&#x27;);
+  if(S.missed.length){
+    var h=&#x27;&lt;h3&gt;這次錯的題&lt;/h3&gt;&lt;ul class=&quot;miss&quot;&gt;&#x27;;
+    S.missed.forEach(function(it){
+      var q=it.q,a=q.t===&#x27;f&#x27;?q.s:q.o[0];
+      h+=&#x27;&lt;li&gt;&lt;p class=&quot;mq&quot;&gt;&#x27;+esc(q.q)+&#x27;&lt;/p&gt;&lt;p class=&quot;ma&quot;&gt;正確答案：&#x27;+esc(a)+&#x27;&lt;/p&gt;&lt;div class=&quot;blk&quot;&gt;&lt;b&gt;解題技巧&lt;/b&gt;&#x27;+esc(q.tip)+&#x27;&lt;/div&gt;&lt;div class=&quot;blk m&quot;&gt;&lt;b&gt;記憶方法&lt;/b&gt;&#x27;+esc(q.mem)+&#x27;&lt;/div&gt;&lt;/li&gt;&#x27;;
+    });
+    h+=&#x27;&lt;/ul&gt;&#x27;;m.innerHTML=h;
+  }else{m.innerHTML=&#x27;&#x27;}
+  $(&#x27;eWrong&#x27;).hidden=!S.missed.length;
+  S.final={items:S.items,mode:S.mode,chap:S.chap,missed:S.missed.slice()};
+  show(&#x27;end&#x27;);
+}
+function chapItems(i){return shuffle(CH[i].qs.map(function(q){return{q:q,ch:i}}))}
+$(&#x27;cGo&#x27;).addEventListener(&#x27;click&#x27;,function(){startQuiz(chapItems(S.chap),&#x27;chap&#x27;,S.chap)});
+$(&#x27;cBack&#x27;).addEventListener(&#x27;click&#x27;,function(){renderHome();show(&#x27;home&#x27;)});
+$(&#x27;mix&#x27;).addEventListener(&#x27;click&#x27;,function(){startQuiz(shuffle(allQs()).slice(0,12),&#x27;mix&#x27;,null)});
+$(&#x27;nextBtn&#x27;).addEventListener(&#x27;click&#x27;,next);
+$(&#x27;eHome&#x27;).addEventListener(&#x27;click&#x27;,function(){renderHome();show(&#x27;home&#x27;)});
+$(&#x27;eAgain&#x27;).addEventListener(&#x27;click&#x27;,function(){
+  var f=S.final;
+  if(f.mode===&#x27;mix&#x27;)startQuiz(shuffle(allQs()).slice(0,12),&#x27;mix&#x27;,null);
+  else if(f.mode===&#x27;wrong&#x27;&amp;&amp;f.items.length){startQuiz(shuffle(f.items),&#x27;wrong&#x27;,f.chap)}
+  else startQuiz(chapItems(f.chap),&#x27;chap&#x27;,f.chap);
+});
+$(&#x27;eWrong&#x27;).addEventListener(&#x27;click&#x27;,function(){
+  var f=S.final;
+  startQuiz(shuffle(f.missed),&#x27;wrong&#x27;,f.chap);
+});
+$(&#x27;prevBtn&#x27;).addEventListener(&#x27;click&#x27;,function(){if(S.i&gt;0){S.i--;renderQ()}});
+$(&#x27;quitBtn&#x27;).addEventListener(&#x27;click&#x27;,function(){renderHome();show(&#x27;home&#x27;)});
+$(&#x27;wb&#x27;).addEventListener(&#x27;click&#x27;,function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),&#x27;wrong&#x27;,null)});
+$(&#x27;wl&#x27;).addEventListener(&#x27;click&#x27;,function(){renderWl();show(&#x27;wlp&#x27;)});
+$(&#x27;wlGo&#x27;).addEventListener(&#x27;click&#x27;,function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),&#x27;wrong&#x27;,null)});
+$(&#x27;wlBack&#x27;).addEventListener(&#x27;click&#x27;,function(){renderHome();show(&#x27;home&#x27;)});
+$(&#x27;wlClr&#x27;).addEventListener(&#x27;click&#x27;,function(){if(confirm(&#x27;確定要清除全部答題紀錄嗎？清掉就找不回來。&#x27;)){log={};saveLog();best={};saveBest();renderWl();renderHome()}});
+loadBest();loadLog();renderHome();show(&#x27;home&#x27;);
+})();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+</main>
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg';
+var IC={
+mountain:'<path class="i1" d="M4 50L22 14L32 32L40 22L56 50Z"/><path class="is" d="M16 26l6-5 6 7"/>',
+river:'<path class="i3" d="M6 8h48v44H6z" opacity=".4"/><path class="is" d="M16 6c18 8-12 14 4 24s-8 14 6 24"/><path class="is" d="M34 6c10 10-10 14 2 24s-4 14 10 24"/>',
+rain:'<path class="i1" d="M16 34a10 10 0 0 1 2-20a14 14 0 0 1 26 4a9 9 0 0 1-2 16z"/><path class="is" d="M18 42l-3 8M30 42l-3 8M42 42l-3 8"/>',
+sun:'<circle class="i2" cx="30" cy="30" r="11"/><path class="is" d="M30 6v8M30 46v8M6 30h8M46 30h8M13 13l6 6M41 41l6 6M47 13l-6 6M19 41l-6 6"/>',
+snow:'<path class="is" d="M30 6v48M8 18l44 24M8 42l44-24"/><circle class="id" cx="30" cy="30" r="3"/>',
+people:'<circle class="i2" cx="20" cy="16" r="8"/><path class="i1" d="M6 52c0-16 28-16 28 0z"/><circle class="i2" cx="42" cy="22" r="7"/><path class="i1" d="M32 52c0-13 24-13 24 0z"/>',
+city:'<rect class="i1" x="6" y="22" width="16" height="32"/><rect class="i2" x="24" y="8" width="18" height="46"/><rect class="i1" x="44" y="28" width="12" height="26"/><path class="is" d="M30 16h6M30 26h6M30 36h6M10 30h8M10 40h8"/>',
+wheat:'<path class="is" d="M30 54V14"/><path class="i2" d="M30 18c-8-2-10-8-10-12c8 0 10 6 10 12zM30 18c8-2 10-8 10-12c-8 0-10 6-10 12zM30 30c-8-2-10-8-10-12c8 0 10 6 10 12zM30 30c8-2 10-8 10-12c-8 0-10 6-10 12zM30 42c-8-2-10-8-10-12c8 0 10 6 10 12zM30 42c8-2 10-8 10-12c-8 0-10 6-10 12z"/>',
+rice:'<path class="i3" d="M4 38h52c0 12-10 18-26 18S4 50 4 38z"/><path class="is" d="M14 34c2-14 8-22 16-26M30 34c0-12 4-20 12-24M44 34c-2-8-6-14-12-18"/>',
+factory:'<path class="i1" d="M6 54V28l14 8V28l14 8V28l14 8V12h8v42z"/><path class="is" d="M16 46h6M30 46h6M44 46h6"/>',
+ship:'<path class="i1" d="M6 38h48l-8 14H14z"/><path class="is" d="M30 36V8l16 22H30M22 36V16L10 36"/><path class="is" d="M2 56c6-4 10 4 16 0s10 4 16 0 10 4 16 0 6 2 8 0"/>',
+train:'<rect class="i1" x="10" y="8" width="40" height="36" rx="10"/><rect class="i2" x="16" y="14" width="28" height="14" rx="3"/><circle class="id" cx="20" cy="36" r="3"/><circle class="id" cx="40" cy="36" r="3"/><path class="is" d="M14 54l6-10M46 54l-6-10M8 54h44"/>',
+quake:'<path class="is" d="M4 30l8-10 6 18 8-24 6 26 8-20 6 12 8-4"/><path class="i1" d="M4 44h52v10H4z"/><path class="is" d="M20 44l4 10M38 44l-4 10"/>',
+wave:'<path class="is" d="M2 22c6-8 10 8 16 0s10 8 16 0 10 8 16 0 6 4 8 0M2 36c6-8 10 8 16 0s10 8 16 0 10 8 16 0 6 4 8 0M2 50c6-8 10 8 16 0s10 8 16 0 10 8 16 0 6 4 8 0"/>',
+cow:'<path class="i2" d="M10 22h34l8 6v14H44v10h-6V42H22v10h-6V42H8V28z"/><path class="is" d="M44 22l4-8M14 22l-4-8M50 30h.1"/><path class="i1" d="M20 28h8v6h-8z"/>',
+tree:'<path class="i3" d="M30 6L12 32h10L8 50h44L38 32h10z"/><path class="i2" d="M26 50h8v6h-8z"/>',
+desert:'<circle class="i2" cx="44" cy="14" r="8"/><path class="i2" d="M2 52c8-14 16-22 26-14c8 6 14 4 30 14z"/><path class="is" d="M2 56h56"/>',
+yak:'<path class="i1" d="M8 20c-2 8 0 14 4 14l2 16h6l-1-12h18l-1 12h6l3-16c8 0 10-10 6-18-2 6-6 8-12 8H20c-4 0-8-2-12-4z"/><path class="is" d="M8 20c-4-4-6-8-4-12M44 20c4-4 6-8 4-12"/>',
+camel:'<path class="i2" d="M6 30c4-2 6 2 10 0 2-6 6-8 10-4 2-6 8-6 10 0 4-4 8 0 8 6l8-12 2 4-6 12-2 18h-6l-2-14H22l-2 14h-6l-2-18z"/>',
+coin:'<circle class="i2" cx="30" cy="30" r="22"/><circle class="is" cx="30" cy="30" r="15"/><path class="is" d="M30 20v20M24 26h12M24 34h12"/>',
+book:'<path class="i1" d="M6 10h20c4 0 4 4 4 4v40s0-4-4-4H6zM54 10H34c-4 0-4 4-4 4v40s0-4 4-4h20z"/>',
+flag:'<path class="is" d="M14 6v50"/><path class="i2" d="M14 8h34l-8 12 8 12H14z"/>',
+house:'<path class="i1" d="M8 30L30 8l22 22v24H8z"/><path class="i2" d="M24 54V38h12v16z"/>',
+plane:'<path class="i1" d="M54 8L6 28l16 6 6 18 8-12 14 8z"/><path class="is" d="M22 34L54 8"/>',
+compass:'<circle class="i1" cx="30" cy="30" r="24"/><path class="i2" d="M30 10l7 20-7 20-7-20z"/><circle class="id" cx="30" cy="30" r="3"/>',
+baby:'<circle class="i2" cx="30" cy="22" r="14"/><path class="i1" d="M10 56c0-18 40-18 40 0z"/><path class="is" d="M24 22h.1M36 22h.1M25 28c3 3 7 3 10 0"/>',
+elder:'<circle class="i2" cx="30" cy="16" r="10"/><path class="i1" d="M16 54c0-18 28-18 28 0z"/><path class="is" d="M46 26v30M44 26h6M22 16h.1M34 16h.1"/>',
+truck:'<path class="i1" d="M4 16h30v26H4zM34 24h14l8 10v8H34z"/><circle class="i2" cx="16" cy="46" r="6"/><circle class="i2" cx="44" cy="46" r="6"/>',
+chip:'<rect class="i1" x="14" y="14" width="32" height="32" rx="4"/><rect class="i2" x="22" y="22" width="16" height="16"/><path class="is" d="M20 6v8M30 6v8M40 6v8M20 46v8M30 46v8M40 46v8M6 20h8M6 30h8M6 40h8M46 20h8M46 30h8M46 40h8"/>',
+car:'<path class="i1" d="M6 38l6-14h36l6 14v8H6z"/><circle class="i2" cx="18" cy="46" r="6"/><circle class="i2" cx="44" cy="46" r="6"/><path class="is" d="M16 28h28"/>',
+temple:'<path class="i1" d="M4 24L30 8l26 16z"/><path class="i2" d="M10 28h40v6H10z"/><path class="is" d="M16 34v20M30 34v20M44 34v20M6 54h48"/>',
+fish:'<path class="i1" d="M6 30c10-14 26-14 36 0c-10 14-26 14-36 0zM42 30l12-10v20z"/><circle class="id" cx="18" cy="27" r="2.5"/>',
+fuji:'<path class="i1" d="M2 52L24 12h12l22 40z"/><path class="i2" d="M16 28l8-16h12l8 16-8-4-6 4-6-4z"/>',
+map:'<path class="i1" d="M6 12l16-4 16 6 16-4v38l-16 4-16-6-16 4z"/><path class="is" d="M22 8v38M38 14v38"/>',
+leaf:'<path class="i3" d="M10 50C8 24 24 8 52 8c0 28-16 44-42 42z"/><path class="is" d="M10 50L40 20"/>',
+smoke:'<path class="i1" d="M14 54V30h14v24zM34 54V22h14v32z"/><path class="is" d="M20 24c-6-6 6-8 0-14M40 16c-6-6 6-8 0-14"/>'
+};
+IC['eye']='<path class="i1" d="M4 30Q30 8 56 30Q30 52 4 30Z"/><circle class="i2" cx="30" cy="30" r="9"/><circle class="id" cx="30" cy="30" r="3.5"/>';
+IC['ear']='<path class="i1" d="M18 24a12 12 0 0 1 24 0c0 10-8 12-8 20a7 7 0 0 1-14 0"/><path class="is" d="M30 26a4 4 0 0 1 8 0c0 4-4 5-4 8"/>';
+IC['nose']='<path class="i1" d="M30 6L20 40c-2 6 4 10 10 10s12-4 10-10z"/><circle class="id" cx="25" cy="43" r="2"/><circle class="id" cx="35" cy="43" r="2"/>';
+IC['mouth']='<path class="i1" d="M6 24c8-8 40-8 48 0c-4 22-44 22-48 0z"/><path class="i2" d="M20 36c4 10 16 10 20 0z"/>';
+IC['hand']='<path class="i1" d="M14 30V16a4 4 0 0 1 8 0v10V10a4 4 0 0 1 8 0v16V12a4 4 0 0 1 8 0v16V20a4 4 0 0 1 8 0v18c0 12-8 18-18 18s-14-6-18-14z"/>';
+IC['lotus']='<path class="i2" d="M30 48C16 46 8 36 8 26c10 0 18 6 22 14c4-8 12-14 22-14c0 10-8 20-22 22z"/><path class="i1" d="M30 46C22 38 22 22 30 8c8 14 8 30 0 38z"/><path class="is" d="M8 54h44"/>';
+IC['chrys']='<circle class="i2" cx="30" cy="26" r="7"/><path class="is" d="M30 4v12M30 36v8M8 26h12M40 26h12M14 10l8 8M38 34l8 6M46 10l-8 8M22 34l-8 6"/><path class="is" d="M30 44v14"/>';
+IC['peony']='<circle class="i2" cx="30" cy="30" r="22"/><circle class="i1" cx="30" cy="30" r="14"/><circle class="i2" cx="30" cy="30" r="6"/>';
+IC['bird']='<path class="i1" d="M6 34c10-14 28-16 40-6l8-4-4 12c-4 14-20 22-34 16z"/><circle class="id" cx="40" cy="27" r="2.2"/><path class="is" d="M28 52l-4 6M36 50l-2 8"/>';
+IC['scroll']='<rect class="i2" x="12" y="6" width="36" height="48" rx="4"/><path class="is" d="M20 20h20M20 30h20M20 40h12"/>';
+IC['pen']='<path class="i1" d="M8 52l4-14L40 10l10 10L22 48z"/><path class="is" d="M34 16l10 10"/>';
+IC['heart']='<path class="i2" d="M30 52C8 36 6 18 18 12c6-3 10 0 12 6c2-6 6-9 12-6c12 6 10 24-12 40z"/>';
+IC['clock']='<circle class="i1" cx="30" cy="30" r="22"/><path class="is" d="M30 16v15l10 6"/>';
+IC['question']='<circle class="i1" cx="30" cy="30" r="22"/><path class="is" d="M23 24c0-6 14-6 14 1c0 6-7 6-7 12"/><circle class="id" cx="30" cy="45" r="2.5"/>';
+IC['scale']='<path class="is" d="M30 8v42M14 52h32M12 16h36"/><path class="i2" d="M4 32l8-16 8 16z"/><path class="i2" d="M40 32l8-16 8 16z"/>';
+IC['drop']='<path class="i1" d="M30 6C20 22 14 30 14 38a16 16 0 0 0 32 0C46 30 40 22 30 6z"/>';
+IC['speech']='<path class="i1" d="M8 10h44v30H28l-10 10V40H8z"/><path class="is" d="M16 20h28M16 30h18"/>';
+IC['flame']='<path class="i2" d="M30 6c4 12 16 16 16 32a16 16 0 0 1-32 0c0-8 6-12 8-18c4 4 6 6 8-14z"/><path class="is" d="M30 50c-5 0-8-3-8-8 0-4 4-6 8-14 4 8 8 10 8 14 0 5-3 8-8 8z"/>';
+IC['bulb']='<path class="i2" d="M30 6a16 16 0 0 0-8 30v6h16v-6a16 16 0 0 0-8-30z"/><path class="is" d="M24 50h12M26 56h8"/>';
+IC['atom']='<circle class="id" cx="30" cy="30" r="5"/><ellipse class="is" cx="30" cy="30" rx="24" ry="9"/><ellipse class="is" cx="30" cy="30" rx="24" ry="9" transform="rotate(60 30 30)"/><ellipse class="is" cx="30" cy="30" rx="24" ry="9" transform="rotate(120 30 30)"/>';
+IC['flask']='<path class="i3" d="M22 6h16M24 6v18L8 50c-2 4 0 6 4 6h36c4 0 6-2 4-6L36 24V6"/><path class="is" d="M14 42h32"/>';
+IC['ruler']='<rect class="i2" x="4" y="22" width="52" height="16" rx="2"/><path class="is" d="M12 22v8M20 22v6M28 22v8M36 22v6M44 22v8"/>';
+IC['prism']='<path class="i1" d="M30 8L52 50H8z"/><path class="is" d="M2 30l20 6M38 36l20-8M38 40l20 2"/>';
+IC['magnet']='<path class="i1" d="M12 10v24a18 18 0 0 0 36 0V10H36v24a6 6 0 0 1-12 0V10z"/><path class="is" d="M12 18h12M36 18h12"/>';
+IC['sound']='<path class="i2" d="M8 22h10l14-12v40L18 38H8z"/><path class="is" d="M40 22c4 4 4 12 0 16M46 16c8 8 8 20 0 28"/>';
+var DB={"m-len": ["長度：公尺", [["ruler", "尺"]], ["單位：公尺（m），常用公分（cm）、毫米（mm）、公里（km）。", "1 m＝100 cm＝1000 mm。", "讀刻度：要估到「最小刻度的下一位」。例：最小刻度 1 mm，要估到 0.1 mm。"], "估讀題：最小刻度下一位。"], "m-mass": ["質量：公斤", [["coin", "質量"]], ["單位：公斤（kg），常用公克（g）。1 kg＝1000 g。", "質量用天平測；質量不因地點改變（月球上也一樣）。"], ""], "m-time": ["時間：秒", [["clock", "時間"]], ["單位：秒（s）。1 小時＝3600 秒。"], ""], "m-vol": ["體積：毫升與立方公分", [["flask", "量筒"]], ["1 mL＝1 cm³；1 L＝1000 mL。", "用量筒量液體：視線和凹面最低處同高（平視）。", "不規則固體體積：排水法（放進水裡，看水面升高多少）。"], "1 mL＝1 cm³ 一定會考。"], "m-den": ["密度", [["coin", "質量"], ["flask", "體積"]], ["密度＝質量 ÷ 體積。", "單位常用 g/cm³。水的密度約 1 g/cm³。", "密度是物質的特性：同一種物質，大塊小塊密度一樣。", "例：質量 120 g、體積 40 cm³，密度＝120÷40＝3 g/cm³。"], "公式別寫反：質量在上，體積在下。"], "m-float": ["沉浮", [["ship", "浮"], ["coin", "沉"]], ["不溶於水的物體：密度比水小會浮，比水大會沉。", "例：木頭（約 0.5～0.8）浮，鐵（約 7.9）沉。", "船是鐵做的卻能浮，因為整艘船「平均密度」小於水。"], ""], "m-err": ["誤差", [["ruler", "量"]], ["誤差不能完全避免。", "減少誤差：多量幾次取平均、用較精密的儀器、正確操作。", "估讀值本身就是有誤差的位數。"], "多量幾次取平均。"], "k-m1": ["口訣：密度＝質量÷體積", [["coin", "m"], ["flask", "V"]], ["密度（d）＝質量（m）÷體積（V）。", "三個量互換：m＝d×V，V＝m÷d。"], ""], "s-solid": ["固體", [["mountain", "固體"]], ["粒子排列緊密，只在原位振動。", "有一定形狀和體積。"], ""], "s-liq": ["液體", [["drop", "液體"]], ["粒子靠得近，但可以滑動。", "有一定體積，沒有固定形狀。"], ""], "s-gas": ["氣體", [["smoke", "氣體"]], ["粒子距離遠，可以自由移動。", "沒有固定形狀和體積，能充滿容器。"], ""], "s-chg": ["三態變化", [["flame", "加熱"], ["snow", "冷卻"]], ["固→液：熔化（吸熱）。液→固：凝固（放熱）。", "液→氣：汽化（吸熱）。氣→液：凝結（放熱）。", "固→氣：昇華（吸熱）。氣→固：凝華（放熱）。", "純物質狀態改變時，溫度會停在熔點或沸點。"], "吸熱：熔化、汽化、昇華。"], "s-phy": ["物理變化 vs 化學變化", [["drop", "物理"], ["flame", "化學"]], ["物理變化：沒有產生新物質（狀態改變、溶解、切碎）。", "化學變化：產生新物質（燃燒、生鏽、食物腐壞）。", "物理性質：顏色、熔點、密度。化學性質：可燃性、會不會生鏽。"], "有新物質＝化學變化。"], "s-sol": ["溶液與濃度", [["flask", "溶液"]], ["溶液＝溶質＋溶劑。例：糖水，糖是溶質，水是溶劑。", "百分率濃度＝溶質質量÷溶液質量×100%。", "例：20 g 糖＋80 g 水，濃度＝20÷100×100%＝20%。", "溫度升高，大多數固體溶解度變大；氣體溶解度會變小。"], "分母是整杯溶液。"], "s-fil": ["過濾", [["flask", "濾紙"]], ["分離「不溶的固體」和液體。例：泥沙水。"], ""], "s-eva": ["蒸發", [["sun", "蒸發"]], ["把溶劑蒸發掉，留下溶質。例：海水曬鹽。"], ""], "s-dis": ["蒸餾", [["flame", "加熱"], ["drop", "冷凝"]], ["分離沸點不同的液體。例：酒精和水。", "沸點低的先變成蒸氣，冷凝後收集。"], ""], "s-chr": ["層析", [["leaf", "色素"]], ["分離混合的色素。例：黑墨水會分成不同顏色。"], ""], "k-s": ["口訣：泥過、鹽蒸、酒蒸餾", [["flask", "分離"]], ["不溶固體→過濾；溶在水的固體→蒸發；沸點不同的液體→蒸餾；色素→層析。"], ""], "w-wave": ["波的樣子", [["wave", "波"]], ["波傳遞能量，不傳遞物質（介質只在原位振動）。", "波長：一個完整波的長度。振幅：偏離中間的最大距離。", "頻率：1 秒內振動幾次，單位赫茲（Hz）。", "波速＝頻率×波長（v＝fλ）。"], "v＝fλ 常考計算。"], "w-trans": ["橫波與縱波", [["wave", "橫"], ["sound", "縱"]], ["橫波：振動方向和前進方向垂直（繩波、水波）。", "縱波：振動方向和前進方向平行（聲波、彈簧壓縮）。"], "聲波是縱波。"], "w-med": ["聲音要有介質", [["sound", "聲音"], ["mountain", "介質"]], ["聲音靠介質（固、液、氣）傳。真空不能傳聲。", "一般聲速：固體＞液體＞氣體。空氣中約 340 m/s。", "回聲：距離＝速率×時間÷2。"], "月球上聽不到聲音。"], "w-vol": ["音量＝振幅", [["sound", "大聲"]], ["振幅越大，聲音越大。單位分貝（dB）。"], ""], "w-pitch": ["音調＝頻率", [["wave", "高低"]], ["頻率越高，音調越高。", "人耳可聽約 20～20000 Hz；超過是超聲波。"], ""], "w-timbre": ["音色＝波形", [["wave", "形狀"]], ["不同樂器、不同人聲，波形不同，音色就不同。", "用音色可以分辨誰在發聲。"], ""], "k-w": ["口訣：量幅、調頻、色形", [["sound", "三要素"]], ["音量看振幅，音調看頻率，音色看波形。"], ""], "o-refl": ["反射定律", [["bulb", "入射"], ["compass", "法線"]], ["入射線、反射線、法線在同一平面。", "入射角＝反射角（角度都從法線量起，不是從鏡面量）。", "平面鏡成像：正立、等大、左右相反的虛像；像距＝物距。"], "角度要從法線量。"], "o-refr": ["折射", [["drop", "水"], ["bulb", "光"]], ["光從一種介質進入另一種介質，方向會改變。", "空氣斜射入水（或玻璃）：偏向法線。水斜射入空氣：遠離法線。", "例：水中筷子看起來折彎、游泳池看起來比較淺。"], "空氣→水：靠近法線。"], "o-conv": ["凸透鏡", [["bulb", "會聚"]], ["凸透鏡讓光會聚。", "物距＞2f：倒立縮小實像（相機）。", "2f＞物距＞f：倒立放大實像（投影機）。", "物距＜f：正立放大虛像（放大鏡）。"], "f 是焦距。"], "o-conc": ["凹透鏡", [["bulb", "發散"]], ["凹透鏡讓光發散。", "成像：正立縮小的虛像（近視眼鏡用）。"], ""], "o-disp": ["色散與顏色", [["prism", "三稜鏡"]], ["白光經過三稜鏡，分成紅橙黃綠藍靛紫。紅光偏折最小，紫光偏折最大。", "光的三原色：紅、綠、藍。三色混合成白光。", "物體顏色：紅色物體反射紅光，吸收其他色光；黑色幾乎都吸收，白色幾乎都反射。"], "紅最小、紫最大。"], "o-line": ["光走直線", [["bulb", "光"]], ["光在同一種均勻介質中沿直線前進，所以有影子、有日食月食。", "光在真空中速率約 30 萬公里/秒（3×10⁸ m/s），比聲音快很多。"], ""], "k-o": ["口訣：反射角等於入射角", [["bulb", "光"]], ["入射角＝反射角；空氣入水靠近法線；紅偏折小、紫偏折大。"], ""], "h-temp": ["溫度與熱量", [["flame", "熱"]], ["溫度：冷熱的程度，用溫度計量，單位°C。", "熱量：熱的多少（能量），單位卡（cal）。1 卡＝使 1 g 水升高 1°C 所需的熱。", "溫度計利用熱脹冷縮。"], ""], "h-spec": ["比熱", [["drop", "水"]], ["熱量 H＝質量 m×比熱 s×溫度變化 Δt。", "水的比熱約 1 cal/g·°C，比很多物質大。", "比熱大：升溫慢、降溫也慢。海邊白天較涼、晚上較暖。"], "H＝m×s×Δt。"], "h-cond": ["傳導", [["flame", "熱"], ["ship", "固體"]], ["熱沿著固體一個一個粒子傳下去。", "例：金屬湯匙放進熱湯，握柄變熱。金屬導熱快，塑膠、木頭慢。"], ""], "h-conv": ["對流", [["drop", "水"], ["smoke", "空氣"]], ["液體或氣體受熱上升、冷的下沉，形成流動，把熱帶走。", "例：燒開水，水上下翻動；冷氣在高處吹。"], ""], "h-rad": ["輻射", [["sun", "太陽"]], ["熱以電磁波傳播，不需要介質，真空也能傳。", "例：太陽的熱傳到地球；營火旁覺得暖。"], ""], "h-bal": ["熱平衡", [["flame", "熱"], ["snow", "冷"]], ["熱由高溫物體傳向低溫物體，直到溫度相同。", "例：100 g 20°C 的水＋100 g 80°C 的水＝約 50°C（不計散失）。"], ""], "k-h": ["口訣：導固、對流體、輻不用介質", [["flame", "三種傳熱"]], ["傳導在固體，對流在流體（液、氣），輻射不用介質。"], ""], "a-atom": ["原子的構造", [["atom", "原子"]], ["原子＝原子核＋電子。", "原子核在中間，由質子（正電）和中子（不帶電）組成。", "電子（負電）在原子核外面。原子整體不帶電。", "原子序＝質子數。"], "質正、電負、中不帶。"], "a-ele": ["元素", [["flask", "元素"]], ["只由一種原子組成，不能再分解。例：氧、氫、鐵、鈉。"], ""], "a-comp": ["化合物", [["drop", "水"]], ["兩種以上元素結合，可以分解。例：水 H₂O、二氧化碳 CO₂、食鹽 NaCl。"], ""], "a-table": ["週期表", [["map", "表"]], ["依原子序排列。橫列叫週期，直行叫族。", "同一族的元素性質相似。"], ""], "a-hist": ["原子模型的科學史", [["book", "歷史"]], ["道耳吞：提出原子說。", "湯姆森：發現電子。", "拉塞福：發現原子核。", "（再往後還有波耳等人，說明電子的排布。）"], "誰發現什麼，要對得起來。"], "a-sym": ["符號與化學式", [["book", "符號"]], ["氫 H、碳 C、氧 O、鈉 Na、氯 Cl、鐵 Fe、銅 Cu。", "化學式：水 H₂O（2 個氫、1 個氧）、二氧化碳 CO₂、氧氣 O₂。", "下標數字是個數；沒寫就是 1。"], ""], "k-a": ["口訣：質正電負，中不帶", [["atom", "原子"]], ["質子正、電子負、中子不帶電。"], ""]};
+IC.cannon='<rect class="i1" x="6" y="24" width="38" height="14" rx="5"/><circle class="i2" cx="18" cy="44" r="8"/><path class="is" d="M46 28l8-6M46 34l10 0"/>';
+IC.school='<path class="i1" d="M6 26L30 12l24 14v28H6z"/><path class="i2" d="M24 54V38h12v16z"/><path class="is" d="M30 12V4h8"/>';
+var STICK={};
+function iconSvg(name,sz){return '<svg viewBox="0 0 60 60" width="'+sz+'" height="'+sz+'" aria-hidden="true">'+(IC[name]||'')+'</svg>'}
+/* 彈窗 */
+var lastFocus=null;
+function openMd(k){
+  var d=DB[k];if(!d){return}
+  lastFocus=document.activeElement;
+  document.getElementById('mdt').textContent=d[0];
+  var sc='<svg viewBox="0 0 '+(d[1].length*100)+' 92" role="img" aria-label="示意圖">';
+  d[1].forEach(function(p,i){sc+='<g transform="translate('+(i*100+20)+',2)">'+(IC[p[0]]||'')+'</g><text x="'+(i*100+50)+'" y="86" text-anchor="middle" style="font-size:14px;font-weight:700">'+p[1]+'</text>'});
+  sc+='</svg>';
+  var s=document.getElementById('mds');s.innerHTML=sc;s.style.display=d[1].length?'':'none';
+  var b='';d[2].forEach(function(t){var p=document.createElement('p');p.textContent=t;b+=p.outerHTML});
+  if(d[3]){var kk=document.createElement('div');kk.className='kk';kk.textContent='考試重點：'+d[3];b+=kk.outerHTML}
+  document.getElementById('mdb').innerHTML=b;
+  document.getElementById('md').classList.add('on');
+  document.getElementById('mdx').focus();
+}
+function closeMd(){document.getElementById('md').classList.remove('on');if(lastFocus&&lastFocus.focus){try{lastFocus.focus()}catch(e){}}}
+document.getElementById('mdx').addEventListener('click',closeMd);
+document.getElementById('md').addEventListener('click',function(e){if(e.target===this)closeMd()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMd()});
+function act(el,k,label){
+  el.setAttribute('tabindex','0');el.setAttribute('role','button');
+  if(!el.getAttribute('aria-label'))el.setAttribute('aria-label',label+'，點開看說明');
+  el.addEventListener('click',function(ev){ev.stopPropagation();openMd(k)});
+  el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();ev.stopPropagation();openMd(k)}});
+}
+
+Array.prototype.forEach.call(document.querySelectorAll('svg g.hot[data-ic]'),function(g){
+  var r=g.querySelector('rect');if(!r)return;
+  var x=+r.getAttribute('x'),w=+r.getAttribute('width'),y=+r.getAttribute('y');
+  var s=document.createElementNS(NS,'g');s.setAttribute('transform','translate('+(x+w/2-20)+','+(y+6)+') scale(.67)');s.setAttribute('pointer-events','none');s.innerHTML=IC[g.getAttribute('data-ic')]||'';g.appendChild(s);
+});
+/* 圖裡的熱點 */
+Array.prototype.forEach.call(document.querySelectorAll('svg g.hot[data-k]'),function(g){
+  var k=g.getAttribute('data-k');
+  var first=g.firstElementChild;
+  if(first&&first.tagName==='rect'){
+    var cx=+first.getAttribute('x')+(+first.getAttribute('width'))-2,cy=+first.getAttribute('y')+2;
+    var b=document.createElementNS(NS,'circle');b.setAttribute('class','badge');b.setAttribute('cx',cx);b.setAttribute('cy',cy);b.setAttribute('r',9);g.appendChild(b);
+    var pp=document.createElementNS(NS,'path');pp.setAttribute('class','badge-p');pp.setAttribute('d','M'+(cx-4)+' '+cy+'h8M'+cx+' '+(cy-4)+'v8');g.appendChild(pp);
+  }
+  /* 地圖上的小圖貼紙 */
+  if(STICK[k]){
+    var pin=g.querySelector('circle.pin');
+    if(pin){var x=+pin.getAttribute('cx'),y=+pin.getAttribute('cy');
+      var s=document.createElementNS(NS,'g');s.setAttribute('transform','translate('+(x-17)+','+(y+10)+') scale(.6)');s.setAttribute('pointer-events','none');s.innerHTML=IC[STICK[k]];g.appendChild(s)}
+  }
+  act(g,k,g.getAttribute('aria-label')||k);
+  if(!DB[k])console.error('缺說明：'+k);
+});
+/* 卡片和口訣 */
+Array.prototype.forEach.call(document.querySelectorAll('.cd[data-k],.kz li[data-k]'),function(el){
+  var k=el.getAttribute('data-k');el.classList.add('hot2');
+  var t=(el.querySelector('b')||el).textContent.trim();
+  var ic=el.getAttribute('data-ic');
+  if(ic&&el.classList.contains('cd')){
+    var w=document.createElement('div');w.style.cssText='float:right;margin:0 0 4px 8px';w.innerHTML=iconSvg(ic,46);el.insertBefore(w,el.firstChild);
+  }
+  var pl=document.createElement('span');pl.className='plus';pl.textContent='＋';pl.setAttribute('aria-hidden','true');(el.querySelector('b')||el).appendChild(pl);
+  act(el,k,t);
+  if(!DB[k])console.error('缺說明：'+k);
+});
+/* 總覽卡片：跳章 */
+Array.prototype.forEach.call(document.querySelectorAll('#c0 .cd[data-go]'),function(c){
+  var i=c.getAttribute('data-go');c.classList.add('hot2');c.setAttribute('tabindex','0');c.setAttribute('role','button');
+  var w=document.createElement('div');w.style.cssText='float:right;margin:0 0 4px 8px';w.innerHTML=iconSvg(c.getAttribute('data-ic'),46);c.insertBefore(w,c.firstChild);
+  c.addEventListener('click',function(){show(i)});
+  c.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();show(i)}});
+});
+Array.prototype.forEach.call(document.querySelectorAll('figure'),function(f){f.addEventListener('click',function(){f.classList.toggle('zoom')})});
+var btns=document.querySelectorAll('#nav button'),secs=document.querySelectorAll('section.ch');
+function show(k){
+  Array.prototype.forEach.call(secs,function(s,i){s.classList.toggle('on',i==k)});
+  Array.prototype.forEach.call(btns,function(b){b.setAttribute('aria-selected',b.getAttribute('data-k')==k?'true':'false')});
+  window.scrollTo(0,0);
+  try{localStorage.setItem('sg-last',String(k))}catch(e){}
+}
+Array.prototype.forEach.call(btns,function(b){b.addEventListener('click',function(){show(b.getAttribute('data-k'))})});
+Array.prototype.forEach.call(document.querySelectorAll('[data-nav]'),function(b){b.addEventListener('click',function(){show(b.getAttribute('data-nav'))})});
+try{var l=localStorage.getItem('sg-last');if(l&&/^[0-9]$/.test(l))show(l)}catch(e){}
+window.__DB=DB;
+})();
+</script>
+</body>
+</html>

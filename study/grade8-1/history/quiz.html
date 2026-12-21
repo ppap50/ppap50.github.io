@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國二上歷史 章節闖關</title>
+<meta name="claude:search" content="國中二年級上學期歷史（翰林版）按章節練習。共六章：商周至隋唐的國家與社會、民族與文化、宋元、明清、西力衝擊、晚清社會文化。每章約 8 題，有選擇題和填空題，答對答錯都會顯示解題技巧和記憶方法，也可以只練錯題或做全章混合挑戰。也可稱為歷史小測驗或歷史複習。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+/* 設計：靛墨藍灰紙面，朝代時間軸當作視覺主線，答對用玉綠，答錯用磚橙 */
+:root{
+  --paper:#e9edf0;--card:#f8fafb;--ink:#1c2733;--mute:#58677a;--line:#c5ced8;
+  --indigo:#2c4a7a;--on:#ffffff;--ok:#1f7a5c;--okbg:#d8efe6;--bad:#a8431f;--badbg:#f6e0d6;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 var(--sans)}
+button,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+h1{font:900 clamp(28px,7vw,42px)/1.2 var(--serif);margin:8px 0 4px;letter-spacing:.04em}
+.sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+.ribbon{display:flex;align-items:center;overflow-x:auto;padding:14px 4px 10px;margin:0 0 18px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.ribbon span{position:relative;flex:0 0 auto;padding:0 12px;font:600 15px var(--serif);white-space:nowrap}
+.ribbon span::after{content:"";position:absolute;right:-1px;top:50%;width:2px;height:12px;margin-top:-6px;background:var(--line)}
+.ribbon span:last-child::after{display:none}
+.ribbon .on{color:var(--indigo)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px}
+.panel[hidden]{display:none}
+h2{font:900 24px/1.3 var(--serif);margin:0 0 4px}
+h3{font:600 15px var(--serif);color:var(--mute);letter-spacing:.1em;margin:18px 0 6px}
+.hint{color:var(--mute);margin:0 0 16px;font-size:15px}
+.btn{padding:10px 20px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--indigo)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn:focus-visible,.opt:focus-visible,.chc:focus-visible,.inp:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 4px}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:12px 0 4px}
+.chc{text-align:left;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--paper);cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.chc:hover{border-color:var(--indigo)}
+.chc .no{font:700 13px var(--serif);color:var(--mute);letter-spacing:.1em}
+.chc .nm{font:600 18px/1.4 var(--serif)}
+.chc .bs{font-size:14px;color:var(--mute)}
+.chc .bs b{color:var(--ink)}
+.chc.done{border-color:var(--ok)}
+.one{font:600 19px/1.6 var(--serif);margin:6px 0 4px;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper)}
+.pl{margin:0;padding-left:1.2em}
+.pl li{margin:4px 0}
+.mm{margin:0;padding-left:1.2em;color:var(--ok);font-weight:500}
+.mm li{margin:4px 0}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:0 0 12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--indigo);transition:width .3s}
+.qno{font:600 14px var(--serif);color:var(--mute);letter-spacing:.08em}
+.q{font:600 20px/1.6 var(--serif);margin:4px 0 14px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{text-align:left;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--indigo)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.fillrow{display:flex;gap:8px;flex-wrap:wrap}
+.inp{flex:1 1 180px;min-width:0;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);font-size:18px}
+.inp.ok{border-color:var(--ok);background:var(--okbg)}
+.inp.bad{border-color:var(--bad);background:var(--badbg)}
+.fb{margin:14px 0 0}
+.fb[hidden]{display:none}
+.verdict{font:900 20px var(--serif);margin:0 0 4px}
+.verdict.ok{color:var(--ok)}
+.verdict.bad{color:var(--bad)}
+.ans{margin:0 0 10px;font-weight:700}
+.blk{margin:8px 0 0;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper);font-size:16px}
+.blk b{display:block;font:600 13px var(--serif);letter-spacing:.12em;color:var(--mute);margin-bottom:2px}
+.blk.m{border-left-color:var(--ok)}
+.blk.t{border-left-color:var(--bad)}
+.score{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.score li{padding:2px 10px;border:1px solid var(--line);border-radius:99px}
+.end{text-align:center;padding:6px 0 0}
+.end .big{font:900 52px var(--serif);color:var(--indigo);margin:0}
+.miss{text-align:left;margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.miss li{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.miss .mq{font-weight:700;margin:0 0 4px}
+.miss .ma{color:var(--ok);font-weight:700;margin:0 0 4px}
+.note{margin:18px 0 0;font-size:13.5px;color:var(--mute)}
+@media (max-width:520px){.panel{padding:16px 14px}}
+
+.wl{margin:0;padding:0}
+.note2{margin:6px 0 0;font-size:13.5px;color:var(--mute)}
+.btn.sm{padding:8px 14px;font-size:15px}
+.actions .grow{flex:1}
+</style>
+
+<main class="wrap">
+  <h1>國二上歷史 章節闖關</h1>
+  <p class="sub">翰林版 八年級上學期，六章各自練習。題目是依常考重點原創的，不是歷年原題。</p>
+
+  <div class="ribbon" aria-label="朝代先後">
+    <span>商</span><span>周</span><span>秦</span><span>漢</span><span>魏晉南北朝</span><span class="on">隋</span><span class="on">唐</span><span class="on">宋</span><span class="on">元</span><span class="on">明</span><span class="on">清</span>
+  </div>
+
+  <section class="panel" id="home">
+    <h2>選一章開始</h2>
+    <p class="hint">先點章節看重點，再開始練習。答對答錯都會告訴你怎麼想、怎麼記。</p>
+    <div class="chs" id="chs"></div>
+    <div class="actions"><button class="btn" id="wb" disabled>錯題本</button><button class="btn ghost" id="wl" disabled>看錯題清單</button><button class="btn ghost" id="mix">全章混合挑戰（隨機 12 題）</button></div>
+    <p class="note" id="mixBest"></p>
+  </section>
+
+  <section class="panel" id="chap" hidden>
+    <p class="qno" id="cNo"></p>
+    <h2 id="cName"></h2>
+    <p class="one" id="cOne"></p>
+    <h3>重點</h3>
+    <ul class="pl" id="cPts"></ul>
+    <h3>口訣</h3>
+    <ul class="mm" id="cMem"></ul>
+    <div class="actions">
+      <button class="btn" id="cGo">開始練習</button>
+      <button class="btn ghost" id="cBack">回章節列表</button>
+    </div>
+  </section>
+
+  <section class="panel" id="play" hidden>
+    <ul class="score" aria-label="戰績">
+      <li>答對 <b id="sOk">0</b></li>
+      <li>答錯 <b id="sBad">0</b></li>
+    </ul>
+    <div class="bar" aria-hidden="true"><i id="pBar" style="width:0%"></i></div>
+    <p class="qno" id="qNo"></p>
+    <p class="q" id="qText"></p>
+    <div id="qBody"></div>
+    <div class="fb" id="fb" hidden aria-live="polite"></div>
+    <div class="actions"><button class="btn ghost" id="prevBtn" hidden>上一題</button><button class="btn" id="nextBtn" hidden>下一題</button><button class="btn ghost sm" id="quitBtn">回首頁</button></div>
+  </section>
+
+  <section class="panel" id="wlp" hidden>
+    <h2>錯題清單</h2>
+    <p class="hint">這裡是你答錯、還沒答對過的題。再答對一次，就會從清單拿掉。紀錄存在這個瀏覽器裡。</p>
+    <div id="wlBody"></div>
+    <div class="actions"><button class="btn" id="wlGo">練習這些錯題</button><button class="btn ghost" id="wlBack">回首頁</button><button class="btn ghost sm" id="wlClr">清除全部紀錄</button></div>
+  </section>
+
+  <section class="panel" id="end" hidden>
+    <div class="end">
+      <h2 id="eTitle">完成</h2>
+      <p class="big" id="eScore">0/0</p>
+      <p class="hint" id="eMsg"></p>
+    </div>
+    <div id="eMiss"></div>
+    <div class="actions" style="justify-content:center">
+      <button class="btn" id="eWrong" hidden>只練錯的題</button>
+      <button class="btn ghost" id="eAgain">再玩一次</button>
+      <button class="btn ghost" id="eHome">回章節列表</button>
+    </div>
+  </section>
+</main>
+
+<script>
+/* 題庫：選擇題 o 的第一個選項是正確答案（顯示時會打亂）；填空題 t:'f'，a 是可接受的答案 */
+var CH=[
+{name:'商周至隋唐的國家與社會',
+ one:'國家從「分給親戚管」變成「皇帝派人管」；選官從「靠推薦、看家世」變成「靠考試」。',
+ pts:['商、西周：天子把土地分給親戚和功臣當諸侯，諸侯要守土、出兵、納貢，叫封建。','東周（春秋戰國）：天子變弱，諸侯變強，互相打仗；出現百家爭鳴，最有名是儒、道、法、墨。','秦統一（前 221）：用法家，統一文字、度量衡、貨幣、車軌，用郡縣制管全國。','選官三種方法：漢察舉（推薦）、魏晉南北朝九品中正制（看家世）、隋唐科舉（考試）。'],
+ mem:['選人三步：推薦 → 看家世 → 考試。','秦統一四件事：字、量、錢、車。','封建＝分地給親戚（會傳下去）；郡縣＝派官去管（不能傳）。'],
+ qs:[
+ {q:'西周把土地分給親戚和功臣，請他們替天子守土、出兵、納貢。這種制度叫什麼？',o:['封建','郡縣','察舉','科舉'],
+  tip:'抓關鍵字「分給親戚和功臣」。分地給人叫封建；皇帝派官員去管才是郡縣。',mem:'「封」＝把土地封給人。想到「封王、封侯」就對了。',trap:'封建和郡縣最容易搞混：封建的人可以傳給兒子，郡縣的官不能。'},
+ {q:'郡縣制和封建制最大的不同是什麼？',o:['官員由皇帝派，不能傳給兒子','官員由親戚擔任，可以世襲','官員靠考試選出來','官員由地方推薦孝順的人'],
+  tip:'用排除法：考試是隋唐，推薦是漢代，親戚世襲是封建。剩下的就是郡縣。',mem:'郡縣＝「皇帝派的官」，像總公司派經理，隨時可以換。'},
+ {q:'春秋戰國時，主張用嚴格的法令和賞罰來治國，後來幫助秦國變強的是哪一家？',o:['法家','儒家','道家','墨家'],
+  tip:'題目有「法令、賞罰」，直接想到「法」家。其他三家：儒講仁禮、道講順自然、墨講兼愛。',mem:'法家＝法律，代表人物商鞅、韓非。四派口訣：儒仁禮、道自然、法賞罰、墨兼愛。'},
+ {q:'下列哪一項「不是」秦始皇統一天下後做的事？',o:['開始用科舉考試選官','統一文字','統一度量衡','統一貨幣和車軌'],
+  tip:'「不是」題，先找出確定是的：文字、度量衡、貨幣、車軌都是秦。剩下的就是答案。科舉要到隋唐才有。',mem:'秦統一四件事：字、量、錢、車。'},
+ {q:'漢、魏晉南北朝、隋唐三個時期，選官方法依序是什麼？',o:['推薦 → 看家世 → 考試','考試 → 推薦 → 看家世','看家世 → 考試 → 推薦','推薦 → 考試 → 看家世'],
+  tip:'記時間：越晚越公平。最早靠推薦，中間只看家世（最不公平），最後才用考試。',mem:'漢察舉、魏晉九品中正、隋唐科舉。口訣：推、世、考。'},
+ {q:'九品中正制實行到後來，出現了什麼問題？',o:['高官幾乎都出自大家族，形成門第','考試內容太難，沒人通過','地方官都不願意推薦人才','皇帝不能任命任何官員'],
+  tip:'名字有「中正官」，由他評人分九等；評到後來只看家世，所以大家族一直當大官。',mem:'九品中正＝「看出身」。出身好的人當大官，就叫門第。'},
+ {t:'f',q:'隋唐開始用考試選人，這種制度叫做什麼？（請填入名稱）',a:['科舉','科舉制','科舉制度'],s:'科舉',
+  tip:'「考試選人」就是科舉。唐代考試科目很多，最受重視的是進士科。',mem:'「科」＝科目，「舉」＝推舉人才；用科目考試來舉人。'},
+ {q:'主張「兼愛、非攻」（愛所有人、反對戰爭）的是誰？',o:['墨子','孔子','老子','韓非'],
+  tip:'「兼愛、非攻」是墨家的招牌口號。孔子講仁禮，老子講順自然，韓非講法。',mem:'墨子＝「別打仗，愛大家」。'}
+ ]},
+{name:'商周至隋唐的民族與文化',
+ one:'草原民族和中原人又打又學，漢人往南搬，佛教傳進來，最後唐朝文化傳到整個東亞。',
+ pts:['農牧分界大約在長城一帶；游牧民族缺糧食，常南下；漢朝和匈奴長期對抗。','張騫通西域（約前 139），打通絲路。','魏晉南北朝北方戰亂，漢人南遷，經濟和文化重心慢慢往南移。','北魏孝文帝（494）遷都洛陽，改漢姓、說漢語、穿漢服、鼓勵通婚。','佛教東漢傳入、唐代最興盛；玄奘取經、鑑真東渡。唐代文化影響日本、朝鮮、越南。'],
+ mem:['孝文帝漢化五件事：遷都、改姓、說漢語、穿漢服、通婚。','玄奘向西取經，鑑真向東傳法。','絲路：絲綢往西、葡萄往東。'],
+ qs:[
+ {q:'漢武帝派張騫出使西域，後來打通了哪一條東西交通路線？',o:['絲路','海上航線','運河','長城'],
+  tip:'張騫加西域，就是往西的路。後來絲綢沿這條路運到西方，所以叫絲路。',mem:'張騫打通（鑿空）→ 絲路。絲綢往西，葡萄往東。'},
+ {q:'古代草原民族常常南下，主要原因是什麼？',o:['北方雨少，缺少糧食和日用品','想學習儒家思想','想把佛教傳到中原','想幫中原人蓋長城'],
+  tip:'想「為什麼要南下」：因為生活缺東西。北方雨少，種不出糧食，只好南下搶或交換。',mem:'農耕在南、游牧在北，分界在長城附近。缺糧 → 南下。'},
+ {q:'魏晉南北朝時，大批漢人往南方遷移，最主要的原因是什麼？',o:['北方戰亂不斷','南方開始實行科舉','北方氣候變得太熱','絲路被關閉'],
+  tip:'人會往安全的地方搬。題目問「為什麼往南」，就是北方亂、南方比較安定。',mem:'漢人南遷 → 南方被開發 → 經濟和文化重心慢慢往南移。'},
+ {q:'北魏孝文帝推行漢化。下列哪一項「不是」他的政策？',o:['要求大家穿胡服','把首都遷到洛陽','把鮮卑姓改成漢姓','鼓勵胡人和漢人通婚'],
+  tip:'漢化就是變得像漢人。穿「胡服」剛好相反，所以不是。',mem:'孝文帝五件事：遷都、改姓、說漢語、穿漢服、通婚。',trap:'孝文帝是鮮卑人學漢人，不是漢人學鮮卑。'},
+ {t:'f',q:'北魏孝文帝是哪一個民族的人？（請填民族名稱）',a:['鮮卑','鮮卑族','鮮卑人'],s:'鮮卑',
+  tip:'北魏是鮮卑人建的。後面的遼是契丹、金是女真、元是蒙古，不要搞混。',mem:'北魏配鮮卑。'},
+ {q:'唐代僧人前往印度取經，把大量佛經帶回中國的是誰？',o:['玄奘','鑑真','張騫','孝文帝'],
+  tip:'「唐代」加「去印度取經」就是玄奘。鑑真是往東去日本，張騫是漢代去西域。',mem:'玄奘向西取經，鑑真向東傳法。'},
+ {q:'唐代時，日本為了學習中國的制度和文化，派出了什麼人？',o:['遣唐使','朝貢使','傳教士','商隊'],
+  tip:'「遣」是派，「遣唐使」就是派到唐朝的使者。',mem:'日本還有「遣隋使」。先隋後唐，一路派人來學。'},
+ {q:'下列哪一項是胡人文化傳入中原的例子？',o:['穿褲裝（胡服）','用毛筆寫字','蓋木造的宮殿','學習儒家經典'],
+  tip:'找名字有「胡」字的生活用品。毛筆、木造宮殿、儒家都是本來就有的中原文化。',mem:'胡服、胡床（類似椅子）、胡椒、胡桃……名字有「胡」，多半是從草原或西域來的。'}
+ ]},
+{name:'宋元多民族並立的時期',
+ one:'宋朝不再是唯一的大國，北方有遼、金，最後蒙古建立元；但這段時間經濟、科技、文化都很發達。',
+ pts:['遼（契丹）：澶淵之盟（1005），宋每年給遼銀十萬兩、絹二十萬匹。','金（女真）：1127 靖康之禍滅北宋，南宋開始；岳飛抗金。','蒙古：1206 鐵木真成為成吉思汗，三次西征；1271 忽必烈定國號為元，1279 滅南宋；1368 被明取代。','元的四等人：蒙古人、色目人、漢人、南人。','經濟：占城稻、棉花；交子；宋以海路為主、元的陸路貿易興盛。','文化：朱熹理學；火藥、指南針、印刷術。'],
+ mem:['遼契丹、金女真、元蒙古。','元四等人：蒙、色、漢、南。','三大發明：藥、針、印。'],
+ qs:[
+ {q:'1127 年，金軍滅了北宋，皇帝徽宗和欽宗被抓走。這個事件叫什麼？',o:['靖康之禍','澶淵之盟','土木堡之變','靖難之變'],
+  tip:'北宋滅亡就是靖康。土木堡之變和靖難之變是明朝的事，澶淵之盟是講和，不是滅亡。',mem:'「靖康」是北宋最後的年號，記「靖康＝北宋亡」。'},
+ {q:'1005 年的澶淵之盟，是宋朝和哪個國家簽的？',o:['遼','金','元','西夏'],
+  tip:'用時間判斷：1005 年的時候，金還沒有滅北宋（那是 1127 年）。所以是更早的遼。',mem:'澶淵之盟是宋遼講和，宋每年給銀十萬兩、絹二十萬匹。'},
+ {q:'宋代理學集大成，思想影響朝鮮和日本的人物是誰？',o:['朱熹','孔子','王安石','岳飛'],
+  tip:'「理學」加「宋代」就是朱熹。孔子是春秋時代的人，岳飛是將軍，不是學者。',mem:'元代恢復科舉後，考試以朱熹的注解為標準，可見他影響很大。'},
+ {q:'下列哪一組「民族和朝代」配對正確？',o:['遼—契丹，金—女真，元—蒙古','遼—女真，金—契丹，元—蒙古','遼—蒙古，金—女真，元—契丹','遼—契丹，金—蒙古，元—女真'],
+  tip:'先抓最確定的：元就是蒙古。再想：遼比金早，契丹也比女真早建國。',mem:'遼契丹、金女真、元蒙古。三個朝代、三個民族，照順序背。'},
+ {q:'下列事件依時間先後排列，哪一個正確？',o:['澶淵之盟 → 靖康之禍 → 鐵木真稱成吉思汗 → 元朝建立','靖康之禍 → 澶淵之盟 → 元朝建立 → 鐵木真稱成吉思汗','澶淵之盟 → 鐵木真稱成吉思汗 → 靖康之禍 → 元朝建立','鐵木真稱成吉思汗 → 澶淵之盟 → 靖康之禍 → 元朝建立'],
+  tip:'記年份：1005、1127、1206、1271，數字越來越大。看到「鐵木真」想到 1206，元朝建立要更後面。',mem:'1005 澶淵 → 1127 靖康 → 1206 成吉思汗 → 1271 元。'},
+ {t:'f',q:'元朝把人分成四等：蒙古人、色目人、漢人，最後一等是什麼人？',a:['南人'],s:'南人',
+  tip:'原來南宋的人最晚被征服，所以排最後。',mem:'蒙、色、漢、南。',trap:'這是課本的說法。有學者指出元朝官方文件沒有明文規定，但考試還是照課本。'},
+ {q:'宋元時期，哪一項發明被用在航海上，幫助船隻辨別方向？',o:['指南針','火藥','活字印刷','造紙術'],
+  tip:'題目問「航海辨方向」，就是指南針。火藥用在武器，印刷術用在書。',mem:'三大發明：藥、針、印。「針」就是指南針，管航海。'},
+ {q:'宋真宗時，從越南中部引進、耐旱又成熟快的稻種是什麼？',o:['占城稻','番薯','玉米','花生'],
+  tip:'「占城」是地名（今天越南中部），所以是從南方海路來的。番薯、玉米、花生是明清才從美洲傳來。',mem:'占城稻在宋代，番薯玉米在明清。宋早、明清晚。'}
+ ]},
+{name:'明清時期東亞世界的變動',
+ one:'明清是中國商業最熱鬧的時代，白銀和新作物從美洲來；但朝廷一直限制出海和交流，慢慢和世界拉開差距。',
+ pts:['明：1368 朱元璋建國；成祖遷都北京；沿海有倭寇、內陸有流寇；1644 李自成攻進北京，明亡。','清：努爾哈赤建後金，皇太極改國號清；吳三桂開山海關，清軍入關；統治恩威並用。','朝貢貿易：進貢小、回賞大，重面子。鄭和下西洋七次（1405–1433）。','海禁：明朝防倭寇；清初防鄭成功。','美洲白銀流入，以銀為主、銅錢為輔；美洲作物讓糧食和人口增加。','耶穌會傳教士帶來西學；禮儀之爭後清朝禁教；日本鎖國，透過荷蘭學蘭學。'],
+ mem:['海禁：明防倭，清防鄭。','朝貢：進貢小，回賞大。','美洲作物：番、玉、薯、花。'],
+ qs:[
+ {q:'明成祖派鄭和七次下西洋，主要目的是什麼？',o:['宣揚國威，招徠各國來朝貢','打敗倭寇','向歐洲人學習造船','傳播天主教'],
+  tip:'「朝貢」是明代對外的方式。鄭和帶很多禮物出海，是要各國承認明朝的地位。',mem:'鄭和＝宣揚國威加朝貢。1405 年出發，比哥倫布早八十多年。'},
+ {q:'關於朝貢貿易，下列哪一項正確？',o:['外國向中國進貢，中國通常回賞更貴重的東西','中國向外國進貢','雙方完全自由買賣，不用行禮','目的是讓中國賺很多錢'],
+  tip:'朝貢的重點是「面子和政治」。皇帝要顯示大方，回賞常常比貢品還多。',mem:'進貢小，回賞大。'},
+ {q:'明朝實施海禁，主要是為了防備誰？',o:['倭寇','荷蘭人','英國人','鄭成功'],
+  tip:'明代沿海常被海盜騷擾，這些海盜叫倭寇，所以朝廷禁止人民出海。',mem:'明防倭，清防鄭。',trap:'倭寇在沿海（外患），流寇在內陸（內亂），不要搞混。'},
+ {q:'清朝初年實施海禁、遷界，主要是為了對付誰？',o:['鄭成功等反清勢力','倭寇','英國人','俄國人'],
+  tip:'明、清的海禁原因不一樣。清初的敵人是在東南海上抗清的鄭氏。',mem:'明防倭，清防鄭。'},
+ {q:'1644 年李自成攻進北京後，哪位將領開山海關，讓清軍入關？',o:['吳三桂','戚繼光','鄭成功','努爾哈赤'],
+  tip:'「開山海關」就是吳三桂。努爾哈赤 1626 年就去世了，不可能在 1644 年入關；戚繼光是抗倭名將。',mem:'山海關＝吳三桂。'},
+ {q:'下列哪一種作物「不是」從美洲傳入中國的？',o:['稻米','番薯','玉米','花生'],
+  tip:'稻米中國早就有種了。美洲來的口訣：番、玉、薯、花（番薯、玉米、馬鈴薯、花生）。',mem:'美洲作物能種在山坡地和沙地，糧食變多，人口跟著增加。'},
+ {q:'明清時，大量美洲白銀流入中國，對貨幣有什麼影響？',o:['以白銀為主、銅錢為輔，叫銀銅雙本位','全面改用紙幣','只能用銅錢','改用黃金'],
+  tip:'白銀變多，大額交易用白銀，小額買東西用銅錢，所以是「銀、銅」兩種並用。',mem:'「雙本位」就是兩種錢一起用。'},
+ {q:'清朝禁教、中西交流中斷，重要原因是什麼？',o:['禮儀之爭（祭祖祭孔算不算拜偶像）','鴉片戰爭','靖康之禍','土木堡之變'],
+  tip:'傳教士和清廷對「祭祖、祭孔」的看法不同，吵起來，所以清朝禁教。其他三項時間都對不上。',mem:'禮儀之爭 → 禁教 → 交流中斷。'},
+ {t:'f',q:'江戶時代的日本鎖國，只和荷蘭、中國通商，卻透過荷蘭學西方學問。這種學問叫什麼？（請填兩個字）',a:['蘭學'],s:'蘭學',
+  tip:'荷蘭取一個「蘭」字，所以叫蘭學。',mem:'日本：蘭學（荷蘭）；中國：西學（傳教士帶來）。'}
+ ]},
+{name:'西力衝擊下的東亞世界',
+ one:'西方用大砲打開東亞的大門。日本很快學西方、變強；中國改得慢、改得淺，到清末才認真改。',
+ pts:['鴉片戰爭（1840）→ 南京條約（1842）；英法聯軍 → 北京條約（1860）。','黑船（1853）→ 日本開國 → 明治維新（1868）。','自強運動：學器物。甲午戰爭（1894）輸給日本 → 馬關條約（1895）。','戊戌變法（1898）：約 103 天，被慈禧太后終止。','義和團（1900）→ 八國聯軍 → 辛丑條約（1901）。','新政：1905 廢科舉；日俄戰爭後立憲運動升高；1911 皇族內閣。'],
+ mem:['四個條約順序：南、北、馬、辛。','自強學器物 → 甲午輸 → 戊戌想改制度 → 庚子大亂 → 新政立憲。','戊戌變法＝百日維新，約 103 天。'],
+ qs:[
+ {q:'下列條約和割讓土地的配對，哪一組正確？',o:['南京條約—香港島；北京條約—九龍；馬關條約—臺灣、澎湖','南京條約—臺灣；北京條約—香港島；馬關條約—九龍','南京條約—九龍；北京條約—臺灣；馬關條約—香港島','南京條約—澎湖；北京條約—臺灣；馬關條約—香港島'],
+  tip:'用年代想：先英國（1842 香港島），再英法聯軍（1860 九龍，也在香港旁邊），最後才輸給日本（1895 臺灣）。臺灣一定和日本的馬關條約有關。',mem:'南京 → 香港島，北京 → 九龍，馬關 → 臺灣。'},
+ {q:'美國「黑船」到日本後，日本被迫開國。後來日本推動什麼改革，學習西方變強？',o:['明治維新','自強運動','戊戌變法','新政'],
+  tip:'自強運動、戊戌變法、新政都是中國的。日本的是明治維新（1868）。',mem:'黑船 1853 → 明治維新 1868。日本比中國學得更徹底。'},
+ {q:'自強運動主要學習西方的什麼？',o:['槍砲、輪船、工廠等器物','議會制度','男女平等','科舉考試'],
+  tip:'口號是「中學為體，西學為用」：中國的想法和制度不變，只學西方的東西（器物）。',mem:'自強＝學器物；戊戌＝想改教育和制度；明治＝全部都學。'},
+ {q:'1895 年的馬關條約中，清朝必須承認哪個國家獨立？',o:['朝鮮','越南','日本','琉球'],
+  tip:'甲午戰爭是為了朝鮮打起來的。條約第一條就是承認朝鮮獨立（不再是清的屬國）。',mem:'甲午為朝鮮而戰，輸了就承認朝鮮獨立、割臺灣和澎湖、賠 2 億兩。'},
+ {t:'f',q:'戊戌變法又叫「百日維新」，實際大約維持了幾天？（請填數字）',a:['103','103天','約103','約103天','一百零三','一百零三天'],s:'103 天',
+  tip:'從 6 月 11 日到 9 月 21 日，大約 103 天，所以才叫「百日」。',mem:'一〇三天，接近一百天。結束原因是慈禧太后發動政變。'},
+ {q:'1900 年八國聯軍攻進北京，隔年清廷被迫簽下哪個條約？',o:['辛丑條約','北京條約','南京條約','馬關條約'],
+  tip:'小心陷阱：北京條約是 1860 年英法聯軍簽的，不是八國聯軍。1901 是辛丑年，所以叫辛丑條約。',mem:'辛丑＝1901；八國聯軍＝辛丑。'},
+ {q:'日俄戰爭後，不少中國人覺得「立憲有用」，主要因為什麼？',o:['立憲的日本打贏了專制的俄國','俄國靠專制打贏了日本','日本放棄了立憲','中國已經有議會'],
+  tip:'日本明治維新後有憲法（立憲），俄國是專制。小國打贏大國，讓人覺得立憲能讓國家變強。',mem:'日俄戰爭（1904–1905）→ 立憲運動升高。'},
+ {q:'1911 年成立的「皇族內閣」，為什麼讓立憲派很失望？',o:['閣員主要是滿人和皇族','閣員都是漢人','內閣由人民選出','內閣沒有首相'],
+  tip:'名字就是線索：皇族內閣，就是皇族當家。立憲派希望更多人參與，結果還是自己人，後來轉向支持革命。',mem:'13 位閣員，9 位滿人（其中 7 位皇族）。'},
+ {q:'下列四個條約，依簽訂時間由早到晚排列，哪一個正確？',o:['南京 → 北京 → 馬關 → 辛丑','北京 → 南京 → 辛丑 → 馬關','南京 → 馬關 → 北京 → 辛丑','辛丑 → 馬關 → 北京 → 南京'],
+  tip:'年份：1842、1860、1895、1901。',mem:'口訣：南北馬辛。'}
+ ]},
+{name:'晚清社會文化的調適與變遷',
+ one:'西方的東西一件件進來，清末的城市、報紙、家庭和婦女的樣子，也一點一點跟著改變。',
+ pts:['城市：租界有馬路、路燈、自來水；人們開始喝咖啡、吃西餐、坐火車、看電影。','報紙（《申報》1872）、郵政（1896 大清郵政）、電報，讓消息變快。','家庭：開始有人主張個人自由、婚姻自己決定。','婦女：反纏足、辦女學堂（1898 中國女學堂）、進工廠和學校工作。','變化主要在通商口岸和大城市，內地農村變化比較小。'],
+ mem:['通訊三件事：報、郵、電。','婦女三變：放腳、上學、做工。'],
+ qs:[
+ {q:'1872 年，英國商人在上海創辦、影響很大的報紙是哪一份？',o:['《申報》','《時務報》','《新青年》','《人民日報》'],
+  tip:'題目給了年份 1872 和上海。《時務報》是 1896 年才有的，《新青年》是民國以後，《人民日報》離清末更遠。',mem:'申報＝清末很有名的報紙。'},
+ {q:'想在當天把一個很急的短訊傳到遠方，清末最可能用哪一種方式？',o:['電報','報紙','寄信（郵政）','驛站快馬'],
+  tip:'比「快」：電報幾乎馬上就到。報紙是給大家看的，郵政送信要好幾天。',mem:'報紙傳消息給大眾，郵政送信，電報傳急訊。'},
+ {q:'西方「個人自由、平等」的想法傳進來後，清末有些人開始主張什麼？',o:['婚姻可以自己決定','婚姻一定要父母決定','所有人都要住大家族','女子不可以讀書'],
+  tip:'題目說「自由」，就選更自由的那個。傳統才是父母作主。',mem:'傳統：長輩作主；清末：開始有人要自己決定。'},
+ {q:'下列哪一項「不是」清末婦女地位提高的表現？',o:['禁止女子上學','推動反纏足','辦女學堂','進工廠、學校工作'],
+  tip:'「不是」題：反纏足、女學堂、做工都是變好，禁止上學是舊觀念。',mem:'婦女三變：放腳、上學、做工。'},
+ {q:'清末生活的新變化，最先出現在哪裡？',o:['通商口岸和大城市','內地偏遠的農村','蒙古草原','深山村落'],
+  tip:'想「外國人從哪裡進來」：港口和租界。新東西先出現在上海這類大城市，內地農村變化慢。',mem:'新東西先到港口，再慢慢往內地走。'},
+ {t:'f',q:'清末有人推動「不＿＿」運動，希望女子不要再把腳綁小。空格是哪兩個字？',a:['纏足','纏腳'],s:'纏足',
+  tip:'把腳用布緊緊綁住、不讓它長大，叫纏足。反對它，就是「不纏足」。',mem:'反纏足是婦女地位提高的第一步。'},
+ {q:'下列哪一項最能代表清末城市生活受到西方影響？',o:['喝咖啡、吃西餐、坐火車','騎馬打獵','參加科舉考試','穿官服上朝'],
+  tip:'找「西方來的東西」：咖啡、西餐、火車都是。其他三個是傳統生活。',mem:'租界就是西式生活的示範區。'},
+ {q:'報紙、郵政、電報越來越發達，最直接的影響是什麼？',o:['消息和新想法更容易傳開','人們更少讀書','外國人被趕走','只有官員才看得到消息'],
+  tip:'想「通訊變方便會怎樣」：消息傳得快，新想法也跟著傳。',mem:'通訊變方便 → 新思想傳得快 → 社會跟著改變。'}
+ ]}
+];
+</script>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S=null;
+var best={};
+function NL(i){return '第 '+['一','二','三','四','五','六','七','八','九','十'][i]+' 章'}
+function loadBest(){try{best=JSON.parse(localStorage.getItem('h3best')||'{}')||{}}catch(e){best={}}}
+function saveBest(){try{localStorage.setItem('h3best',JSON.stringify(best))}catch(e){}}
+var log={};
+function loadLog(){try{log=JSON.parse(localStorage.getItem('h3log')||'{}')||{}}catch(e){log={}}}
+function saveLog(){try{localStorage.setItem('h3log',JSON.stringify(log))}catch(e){}}
+function qid(it){return it.ch+'|'+it.q.q}
+function rec(it,ok){var id=qid(it),r=log[id]||{n:0,w:0};r.n++;if(!ok)r.w++;r.last=ok?'ok':'bad';r.d=Date.now();log[id]=r;saveLog()}
+function fixLog(it){var r=log[qid(it)];if(r){r.last='ok';if(r.w>0)r.w--;saveLog()}}
+function wrongItems(){var r=[];allQs().forEach(function(it){var l=log[qid(it)];if(l&&l.last==='bad')r.push(it)});return r}
+function wcount(i){var n=0;wrongItems().forEach(function(it){if(it.ch===i)n++});return n?'待複習 '+n+' 題 · ':''}
+function updWb(){var n=wrongItems().length;$('wb').textContent='錯題本（'+n+' 題）';$('wb').disabled=!n;$('wl').disabled=!n}
+function renderWl(){var l=wrongItems(),h='';
+  if(!l.length){h='<p class="hint">目前沒有待複習的錯題。</p>'}
+  else{h='<ul class="miss">';l.forEach(function(it){var q=it.q,a=q.t==='f'?q.s:q.o[0],lg=log[qid(it)];
+    h+='<li><p class="qno">'+NL(it.ch)+'</p><p class="mq">'+esc(q.q)+'</p><p class="ma">正確答案：'+esc(a)+'</p><div class="blk"><b>怎麼想</b>'+esc(q.tip)+'</div><div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div><p class="note2">累積答錯 '+lg.w+' 次</p></li>'});h+='</ul>'}
+  $('wlBody').innerHTML=h;$('wlGo').hidden=!l.length}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function norm(s){return String(s).normalize('NFKC').replace(/[\s\u3000。，、．.]/g,'')}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+var views=['home','chap','play','end','wlp'];
+function show(v){views.forEach(function(x){$(x).hidden=(x!==v)});window.scrollTo(0,0)}
+
+function renderHome(){
+  var box=$('chs');box.innerHTML='';
+  CH.forEach(function(c,i){
+    var b=document.createElement('button');b.className='chc';b.type='button';
+    var bs=best[i];
+    if(bs!=null){b.classList.add('done')}
+    b.innerHTML='<span class="no">第 '+['一','二','三','四','五','六'][i]+' 章</span><span class="nm">'+esc(c.name)+'</span><span class="bs">'+c.qs.length+' 題 · '+wcount(i)+(bs!=null?'最佳 <b>'+bs+'/'+c.qs.length+'</b>':'還沒玩過')+'</span>';
+    b.addEventListener('click',function(){openChap(i)});
+    box.appendChild(b);
+  });
+  $('mixBest').textContent=best.mix!=null?'混合挑戰最佳：'+best.mix+'/12':'';
+  updWb();
+}
+function openChap(i){
+  var c=CH[i];S={chap:i};
+  $('cNo').textContent='第 '+['一','二','三','四','五','六'][i]+' 章';
+  $('cName').textContent=c.name;
+  $('cOne').textContent=c.one;
+  $('cPts').innerHTML=c.pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+  $('cMem').innerHTML=c.mem.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+  $('cGo').textContent='開始練習（'+c.qs.length+' 題）';
+  show('chap');
+}
+function allQs(){var r=[];CH.forEach(function(c,i){c.qs.forEach(function(q){r.push({q:q,ch:i})})});return r}
+function startQuiz(items,mode,chap){
+  items.forEach(function(it){it.res=null;it.ord=null;it.hs=0});
+  S={items:items,i:0,ok:0,bad:0,missed:[],mode:mode,chap:chap,answered:false};
+  $('sOk').textContent='0';$('sBad').textContent='0';
+  show('play');renderQ();
+}
+function label(it){return '第 '+['一','二','三','四','五','六'][it.ch]+' 章'}
+function renderQ(){
+  var it=S.items[S.i],q=it.q;S.answered=false;
+  $('pBar').style.width=(S.i/S.items.length*100)+'%';
+  $('qNo').textContent='第 '+(S.i+1)+' / '+S.items.length+' 題 · '+label(it)+(q.t==='f'?' · 填空':'');
+  $('qText').textContent=q.q;
+  $('fb').hidden=true;$('fb').innerHTML='';
+  $('nextBtn').hidden=true;$('prevBtn').hidden=(S.i===0);
+  var body=$('qBody');body.innerHTML='';
+  if(q.t==='f'){
+    var row=document.createElement('div');row.className='fillrow';
+    var inp=document.createElement('input');inp.type='text';inp.className='inp';inp.id='fin';inp.setAttribute('autocomplete','off');inp.setAttribute('aria-label','你的答案');inp.placeholder='輸入答案';
+    var go=document.createElement('button');go.type='button';go.className='btn';go.textContent='送出';
+    row.appendChild(inp);row.appendChild(go);body.appendChild(row);
+    var send=function(){if(S.answered)return;if(!inp.value.trim()){inp.focus();return}answerFill(it,inp,go)};
+    go.addEventListener('click',send);
+    inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();send()}});
+    inp.focus();
+  }else{
+    if(!it.ord)it.ord=shuffle(q.o.map(function(t,k){return k}));var opts=it.ord.map(function(k){return{t:q.o[k],ok:k===0}});
+    var wrap=document.createElement('div');wrap.className='opts';
+    opts.forEach(function(o){
+      var b=document.createElement('button');b.type='button';b.className='opt';b.textContent=o.t;b._ok=o.ok;
+      b.addEventListener('click',function(){answerMc(it,b,wrap)});
+      wrap.appendChild(b);
+    });
+    body.appendChild(wrap);
+  }
+  if(it.res)restore(it);
+}
+function restore(it){var q=it.q,r=it.res;S.answered=true;
+  if(q.t==='f'){var inp=$('fin');inp.value=r.pick;inp.disabled=true;inp.classList.add(r.ok?'ok':'bad');var g=inp.nextSibling;if(g)g.disabled=true;feedback(r.ok,q.s,q)}
+  else{Array.prototype.forEach.call($('qBody').firstChild.children,function(b){b.disabled=true;if(b._ok)b.classList.add('ok');else if(b.textContent===r.pick)b.classList.add('bad')});feedback(r.ok,q.o[0],q)}
+  afterAnswer()}
+function feedback(ok,ansText,q){
+  var h='<p class="verdict '+(ok?'ok':'bad')+'">'+(ok?'答對了':'答錯了，沒關係，看看怎麼想')+'</p>';
+  h+='<p class="ans">正確答案：'+esc(ansText)+'</p>';
+  h+='<div class="blk"><b>解題技巧</b>'+esc(q.tip)+'</div>';
+  h+='<div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div>';
+  if(q.trap){h+='<div class="blk t"><b>容易錯</b>'+esc(q.trap)+'</div>'}
+  var fb=$('fb');fb.innerHTML=h;fb.hidden=false;
+}
+function afterAnswer(){
+  var last=S.i===S.items.length-1;
+  var nb=$('nextBtn');nb.textContent=last?'看結果':'下一題';nb.hidden=false;nb.focus();
+}
+function mark(ok,it){
+  S.answered=true;
+  if(ok){S.ok++}else{S.bad++;S.missed.push(it)}
+  rec(it,ok);
+  $('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+}
+function answerMc(it,btn,wrap){
+  if(S.answered)return;
+  var ok=!!btn._ok;
+  Array.prototype.forEach.call(wrap.children,function(b){
+    b.disabled=true;
+    if(b._ok)b.classList.add('ok');
+    else if(b===btn)b.classList.add('bad');
+  });
+  it.res={ok:ok,pick:btn.textContent};
+  mark(ok,it);
+  feedback(ok,it.q.o[0],it.q);
+  afterAnswer();
+}
+function answerFill(it,inp,go){
+  var v=norm(inp.value);
+  var ok=it.q.a.some(function(a){return norm(a)===v});
+  inp.disabled=true;go.disabled=true;
+  inp.classList.add(ok?'ok':'bad');
+  it.res={ok:ok,pick:inp.value};
+  mark(ok,it);
+  feedback(ok,it.q.s,it.q);
+  if(!ok){
+    var fix=document.createElement('button');fix.type='button';fix.className='btn ghost';fix.textContent='我的答案意思一樣，算我對';
+    fix.addEventListener('click',function(){
+      if(S.bad>0){S.bad--;S.ok++;if(it.res)it.res.ok=true;fixLog(it);var k=S.missed.indexOf(it);if(k>=0)S.missed.splice(k,1)}
+      $('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+      fix.disabled=true;fix.textContent='已改成答對';
+      var vd=document.querySelector('#fb .verdict');if(vd){vd.className='verdict ok';vd.textContent='答對了（你自己判斷）'}
+      inp.classList.remove('bad');inp.classList.add('ok');
+    });
+    $('fb').appendChild(fix);
+  }
+  afterAnswer();
+}
+function next(){
+  if(!S.answered)return;
+  if(S.i===S.items.length-1){finish();return}
+  S.i++;renderQ();
+}
+function finish(){
+  var n=S.items.length;
+  $('pBar').style.width='100%';
+  var retry=S.mode==='wrong';
+  $('eTitle').textContent=retry?'錯題練習完成':(S.mode==='mix'?'混合挑戰完成':'第 '+['一','二','三','四','五','六'][S.chap]+' 章完成');
+  $('eScore').textContent=S.ok+'/'+n;
+  var r=S.ok/n,msg;
+  if(r>=0.9)msg='很熟了。可以換下一章，或做混合挑戰。';
+  else if(r>=0.6)msg='不錯。把下面錯的題看一遍，再玩一次會更穩。';
+  else msg='先回去看這章的重點和口訣，再玩一次。';
+  $('eMsg').textContent=msg;
+  if(!retry){
+    var key=S.mode==='mix'?'mix':S.chap;
+    if(best[key]==null||S.ok>best[key]){best[key]=S.ok;saveBest()}
+  }
+  var m=$('eMiss');
+  if(S.missed.length){
+    var h='<h3>這次錯的題</h3><ul class="miss">';
+    S.missed.forEach(function(it){
+      var q=it.q,a=q.t==='f'?q.s:q.o[0];
+      h+='<li><p class="mq">'+esc(q.q)+'</p><p class="ma">正確答案：'+esc(a)+'</p><div class="blk"><b>解題技巧</b>'+esc(q.tip)+'</div><div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div></li>';
+    });
+    h+='</ul>';m.innerHTML=h;
+  }else{m.innerHTML=''}
+  $('eWrong').hidden=!S.missed.length;
+  S.final={items:S.items,mode:S.mode,chap:S.chap,missed:S.missed.slice()};
+  show('end');
+}
+function chapItems(i){return shuffle(CH[i].qs.map(function(q){return{q:q,ch:i}}))}
+$('cGo').addEventListener('click',function(){startQuiz(chapItems(S.chap),'chap',S.chap)});
+$('cBack').addEventListener('click',function(){renderHome();show('home')});
+$('mix').addEventListener('click',function(){startQuiz(shuffle(allQs()).slice(0,12),'mix',null)});
+$('nextBtn').addEventListener('click',next);
+$('eHome').addEventListener('click',function(){renderHome();show('home')});
+$('eAgain').addEventListener('click',function(){
+  var f=S.final;
+  if(f.mode==='mix')startQuiz(shuffle(allQs()).slice(0,12),'mix',null);
+  else if(f.mode==='wrong'&&f.items.length){startQuiz(shuffle(f.items),'wrong',f.chap)}
+  else startQuiz(chapItems(f.chap),'chap',f.chap);
+});
+$('eWrong').addEventListener('click',function(){
+  var f=S.final;
+  startQuiz(shuffle(f.missed),'wrong',f.chap);
+});
+$('prevBtn').addEventListener('click',function(){if(S.i>0){S.i--;renderQ()}});
+$('quitBtn').addEventListener('click',function(){renderHome();show('home')});
+$('wb').addEventListener('click',function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),'wrong',null)});
+$('wl').addEventListener('click',function(){renderWl();show('wlp')});
+$('wlGo').addEventListener('click',function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),'wrong',null)});
+$('wlBack').addEventListener('click',function(){renderHome();show('home')});
+$('wlClr').addEventListener('click',function(){if(confirm('確定要清除全部答題紀錄嗎？清掉就找不回來。')){log={};saveLog();best={};saveBest();renderWl();renderHome()}});
+loadBest();loadLog();renderHome();show('home');
+})();
+</script>
+</body>
+</html>

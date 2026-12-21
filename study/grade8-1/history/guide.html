@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國二上歷史 圖解重點（翰林版）</title>
+<meta name="claude:search" content="國中二年級上學期歷史（翰林版）圖解重點整理。六章各有示意圖：朝代時間軸、封建與郡縣、選官三法、絲路與漢人南遷、唐文化傳東亞、宋遼金元、朝貢與海禁、白銀與美洲作物、四個條約、三種改革比較、晚清報紙郵政電報與婦女變化。附口訣與容易搞混的地方。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e9edf0;--card:#f8fafb;--ink:#1c2733;--mute:#58677a;--line:#c5ced8;
+  --indigo:#2c4a7a;--on:#ffffff;--ok:#1f7a5c;--okbg:#d8efe6;--bad:#a8431f;--badbg:#f6e0d6;--gold:#8a6a14;--goldbg:#f3e9c9;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;--gold:#e5c46a;--goldbg:#3a3014;color-scheme:dark;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 var(--sans)}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.wrap{max-width:820px;margin:0 auto;padding:18px 14px 60px}
+h1{font:900 clamp(26px,6.5vw,40px)/1.2 var(--serif);margin:6px 0 2px;letter-spacing:.04em}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:6px 0 12px;position:sticky;top:0;background:var(--paper);z-index:5;border-bottom:1px solid var(--line)}
+nav button{flex:0 0 auto;min-height:44px;padding:6px 14px;border:2px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;font-weight:700;white-space:nowrap}
+nav button[aria-selected="true"]{background:var(--indigo);color:var(--on);border-color:var(--indigo)}
+nav button:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+section.ch{display:none;padding-top:16px}
+section.ch.on{display:block}
+.kick{font:700 13px var(--serif);letter-spacing:.12em;color:var(--mute);margin:0}
+h2{font:900 clamp(22px,5.5vw,30px)/1.3 var(--serif);margin:2px 0 10px}
+h3{font:600 15px var(--serif);letter-spacing:.1em;color:var(--mute);margin:22px 0 8px}
+.one{font:600 19px/1.65 var(--serif);margin:0 0 14px;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--card);border-radius:0 10px 10px 0}
+figure{margin:12px 0;padding:12px 10px 8px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+figure{overflow-x:auto}
+figure svg{display:block;width:100%;height:auto}
+figure{cursor:zoom-in}
+figure.zoom{cursor:zoom-out}
+figure.zoom svg{min-width:860px}
+figcaption{position:sticky;left:0;font-size:14px;color:var(--mute);padding:4px 6px 2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.cd{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.cd b{display:block;font:600 17px var(--serif);margin-bottom:2px}
+.cd p{margin:0;font-size:15.5px}
+.mm{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.mm li{background:var(--okbg);color:var(--ok);border-radius:99px;padding:5px 14px;font-weight:700;font-size:15.5px}
+.trap{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.trap li{background:var(--badbg);border-left:4px solid var(--bad);border-radius:0 10px 10px 0;padding:8px 12px;font-size:15.5px}
+.note{background:var(--goldbg);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:8px 12px;font-size:14.5px;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--paper);font-weight:700}
+.go{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.go button{min-height:44px;padding:8px 18px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.go button.g{background:transparent;color:var(--indigo)}
+/* svg */
+svg text{font-family:var(--sans);fill:var(--ink)}
+.bx{fill:var(--paper);stroke:var(--indigo);stroke-width:2}
+.bx2{fill:var(--okbg);stroke:var(--ok);stroke-width:2}
+.bx3{fill:var(--badbg);stroke:var(--bad);stroke-width:2}
+.bx4{fill:var(--goldbg);stroke:var(--gold);stroke-width:2}
+.ln{stroke:var(--indigo);stroke-width:2.5;fill:none}
+.ar{stroke:var(--indigo);stroke-width:3;fill:none;marker-end:url(#ah)}
+.ar2{stroke:var(--ok);stroke-width:3;fill:none;marker-end:url(#ahg)}
+.ar3{stroke:var(--bad);stroke-width:3;fill:none;marker-end:url(#ahr)}
+.t1{font-size:19px;font-weight:700}
+.t2{font-size:16.5px;fill:var(--mute)}
+.t3{font-size:15.5px;fill:var(--mute)}
+.tw{font-size:13px;font-weight:700;fill:var(--on)}
+
+/* 點開說明 */
+g.hot{cursor:pointer}
+g.hot:hover>.bx,g.hot:hover>.bx2,g.hot:hover>.bx3,g.hot:hover>.bx4{stroke-width:4}
+g.hot:focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
+.badge{fill:var(--indigo)}
+.badge-p{stroke:#fff;stroke-width:2;fill:none}
+#md{position:fixed;inset:0;background:rgba(10,16,24,.55);display:none;align-items:center;justify-content:center;padding:14px;z-index:50}
+#md.on{display:flex}
+#mdc{background:var(--card);color:var(--ink);border-radius:16px;max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:18px 18px 16px;border:1px solid var(--line)}
+#mdc h4{font:900 22px/1.3 var(--serif);margin:0 0 6px}
+#mdc .sc{background:var(--paper);border-radius:12px;padding:8px 6px 2px;margin:8px 0 12px}
+#mdc .sc svg{display:block;width:100%;height:auto;max-height:130px}
+#mdc p{margin:0 0 9px;font-size:16.5px}
+#mdc .kk{background:var(--goldbg);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:8px 12px;font-weight:700;margin-top:10px;font-size:15.5px}
+#mdc button{margin-top:14px;min-height:44px;padding:8px 22px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.i1{fill:var(--card);stroke:var(--indigo);stroke-width:2.5}
+.i2{fill:var(--goldbg);stroke:var(--gold);stroke-width:2.5}
+.is{stroke:var(--indigo);stroke-width:2.5;fill:none;stroke-linecap:round}
+.id{fill:var(--indigo)}
+.hot2{cursor:pointer}
+.cd.hot2:hover,.mm li.hot2:hover{box-shadow:0 0 0 2px var(--indigo)}
+.hot2:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.plus{color:var(--indigo);font-weight:900;margin-left:6px}
+.tplus{fill:var(--indigo);font-weight:900}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2c4a7a"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f7a5c"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8431f"/></marker>
+  </defs>
+</svg>
+
+<div id="md" role="dialog" aria-modal="true" aria-labelledby="mdt"><div id="mdc"><h4 id="mdt"></h4><div class="sc" id="mds"></div><div id="mdb"></div><button type="button" id="mdx">關閉</button></div></div>
+
+<main class="wrap">
+  <h1>國二上歷史 圖解重點</h1>
+  <p class="sub">翰林版 八年級上學期。先看圖，再看重點，最後背口訣。圖是示意圖，不是精準地圖。圖裡有「＋」記號的方塊、圓點、卡片和口訣，都可以點，會跳出發生什麼事。點圖的空白處可以放大。</p>
+
+  <nav id="nav" role="tablist" aria-label="章節">
+    <button role="tab" data-k="0" aria-selected="true">總覽</button>
+    <button role="tab" data-k="1" aria-selected="false">第一章</button>
+    <button role="tab" data-k="2" aria-selected="false">第二章</button>
+    <button role="tab" data-k="3" aria-selected="false">第三章</button>
+    <button role="tab" data-k="4" aria-selected="false">第四章</button>
+    <button role="tab" data-k="5" aria-selected="false">第五章</button>
+    <button role="tab" data-k="6" aria-selected="false">第六章</button>
+  </nav>
+
+  <!-- 總覽 -->
+  <section class="ch on" id="c0">
+    <p class="kick">整學期一條線</p>
+    <h2>十二個關鍵年份，串起整學期</h2>
+    <p class="one">從封建到科舉，從草原民族到元，從明清到被西方打開大門，最後晚清開始改革。</p>
+    <figure>
+      <svg viewBox="0 0 760 260" role="img" aria-label="十二個關鍵年份的時間軸">
+        <line x1="30" y1="130" x2="735" y2="130" class="ln"/>
+        <g id="tl"></g>
+      </svg>
+      <figcaption>上面的是第一到三章（古代），下面的是第四到五章（明清與近代）。年代越往右越晚。</figcaption>
+    </figure>
+    <h3>六章一句話</h3>
+    <div class="cards">
+      <div class="cd"><b>第一章 國家與社會</b><p>分地給親戚，變成皇帝派官；選人從推薦，變成考試。</p></div>
+      <div class="cd"><b>第二章 民族與文化</b><p>草原和中原又打又學，佛教傳入，唐文化傳到東亞。</p></div>
+      <div class="cd"><b>第三章 宋元並立</b><p>遼、金、元先後強大，宋變成多國之一。</p></div>
+      <div class="cd"><b>第四章 明清變動</b><p>白銀和新作物進來，商業熱鬧，但朝廷限制出海。</p></div>
+      <div class="cd"><b>第五章 西力衝擊</b><p>被迫簽四個條約，日本改得快，中國改得慢。</p></div>
+      <div class="cd"><b>第六章 晚清社會</b><p>報紙、郵政、電報出現，家庭和婦女也開始變。</p></div>
+    </div>
+    <div class="go"><button data-go="1">從第一章開始</button></div>
+  </section>
+
+  <!-- 第一章 -->
+  <section class="ch" id="c1">
+    <p class="kick">第一章</p>
+    <h2>商周至隋唐的國家與社會</h2>
+    <p class="one">國家從「分給親戚管」變成「皇帝派人管」；選人從「靠推薦、看家世」變成「靠考試」。</p>
+
+    <h3>圖一　封建和郡縣差在哪</h3>
+    <figure>
+      <svg viewBox="0 0 720 270" role="img" aria-label="封建是天子分地給諸侯，郡縣是皇帝派官去管">
+        <text x="170" y="24" text-anchor="middle" class="t1">封建（商周）</text>
+        <rect x="120" y="36" width="100" height="36" rx="8" class="bx"/><text x="170" y="60" text-anchor="middle" class="t1">天子</text>
+        <path d="M170 72V100M170 100H65M170 100H275M170 100V112" class="ln"/>
+        <rect x="20" y="112" width="90" height="38" rx="8" class="bx2"/><text x="65" y="136" text-anchor="middle" class="t1">諸侯甲</text>
+        <rect x="125" y="112" width="90" height="38" rx="8" class="bx2"/><text x="170" y="136" text-anchor="middle" class="t1">諸侯乙</text>
+        <rect x="230" y="112" width="90" height="38" rx="8" class="bx2"/><text x="275" y="136" text-anchor="middle" class="t1">諸侯丙</text>
+        <text x="170" y="182" text-anchor="middle" class="t2">分給親戚、功臣</text>
+        <text x="170" y="204" text-anchor="middle" class="t2">諸侯要守土、出兵、納貢</text>
+        <text x="170" y="228" text-anchor="middle" class="t1" style="fill:var(--ok)">可以傳給兒子</text>
+
+        <line x1="360" y1="20" x2="360" y2="250" stroke="var(--line)" stroke-width="2" stroke-dasharray="6 6"/>
+
+        <text x="540" y="24" text-anchor="middle" class="t1">郡縣（秦以後）</text>
+        <rect x="490" y="36" width="100" height="36" rx="8" class="bx"/><text x="540" y="60" text-anchor="middle" class="t1">皇帝</text>
+        <path d="M540 72V100M540 100H435M540 100H645M540 100V112" class="ln"/>
+        <rect x="390" y="112" width="90" height="38" rx="8" class="bx3"/><text x="435" y="136" text-anchor="middle" class="t1">郡守</text>
+        <rect x="495" y="112" width="90" height="38" rx="8" class="bx3"/><text x="540" y="136" text-anchor="middle" class="t1">郡守</text>
+        <rect x="600" y="112" width="90" height="38" rx="8" class="bx3"/><text x="645" y="136" text-anchor="middle" class="t1">郡守</text>
+        <text x="540" y="182" text-anchor="middle" class="t2">皇帝派官去管</text>
+        <text x="540" y="204" text-anchor="middle" class="t2">全國分成郡、縣</text>
+        <text x="540" y="228" text-anchor="middle" class="t1" style="fill:var(--bad)">不能傳給兒子，隨時可換</text>
+      </svg>
+      <figcaption>想到「封王、封侯」就是封建；想到「總公司派經理」就是郡縣。</figcaption>
+    </figure>
+
+    <h3>圖二　選人方法三步走</h3>
+    <figure>
+      <svg viewBox="0 0 720 150" role="img" aria-label="漢察舉、魏晉九品中正、隋唐科舉">
+        <rect x="10" y="30" width="190" height="86" rx="12" class="bx"/>
+        <text x="105" y="56" text-anchor="middle" class="t2">漢</text><text x="105" y="82" text-anchor="middle" class="t1">察舉</text><text x="105" y="104" text-anchor="middle" class="t2">靠推薦</text>
+        <rect x="265" y="30" width="190" height="86" rx="12" class="bx3"/>
+        <text x="360" y="56" text-anchor="middle" class="t2">魏晉南北朝</text><text x="360" y="82" text-anchor="middle" class="t1">九品中正制</text><text x="360" y="104" text-anchor="middle" class="t2">看家世，最不公平</text>
+        <rect x="520" y="30" width="190" height="86" rx="12" class="bx2"/>
+        <text x="615" y="56" text-anchor="middle" class="t2">隋唐</text><text x="615" y="82" text-anchor="middle" class="t1">科舉</text><text x="615" y="104" text-anchor="middle" class="t2">靠考試，進士最受重視</text>
+        <path d="M200 73H262" class="ar"/><path d="M455 73H517" class="ar"/>
+      </svg>
+      <figcaption>越晚越公平：推薦 → 看家世 → 考試。</figcaption>
+    </figure>
+
+    <h3>重點</h3>
+    <div class="cards">
+      <div class="cd"><b>百家爭鳴</b><p>儒：仁禮。道：順自然。法：賞罰。墨：兼愛、非攻。</p></div>
+      <div class="cd"><b>秦統一（前 221）</b><p>統一文字、度量衡、貨幣、車軌，用郡縣管全國。</p></div>
+      <div class="cd"><b>九品中正的問題</b><p>最後只看出身，大官都出自大家族，形成門第。</p></div>
+    </div>
+    <h3>口訣</h3>
+    <ul class="mm"><li>推、世、考</li><li>字、量、錢、車</li><li>儒仁禮・道自然・法賞罰・墨兼愛</li></ul>
+    <h3>容易搞混</h3>
+    <ul class="trap"><li>封建可以傳給兒子，郡縣的官不能。</li><li>科舉是隋唐才開始，秦不是。</li></ul>
+    <div class="go"><button data-go="2">下一章</button><button class="g" data-go="0">回總覽</button></div>
+  </section>
+
+  <!-- 第二章 -->
+  <section class="ch" id="c2">
+    <p class="kick">第二章</p>
+    <h2>商周至隋唐的民族與文化</h2>
+    <p class="one">草原民族和中原人又打又學，漢人往南搬，佛教傳進來，唐文化再傳到整個東亞。</p>
+
+    <h3>圖一　人往哪裡走</h3>
+    <figure>
+      <svg viewBox="0 0 720 300" role="img" aria-label="草原民族缺糧南下，戰亂時漢人往南遷，絲路往西">
+        <rect x="10" y="10" width="700" height="80" rx="12" class="bx4"/>
+        <text x="30" y="40" class="t1">北方草原（游牧）</text><text x="30" y="66" class="t2">雨少，缺糧食和日用品</text>
+        <rect x="10" y="110" width="700" height="80" rx="12" class="bx2"/>
+        <text x="30" y="140" class="t1">中原（農耕）</text><text x="30" y="166" class="t2">長城一帶是農牧的分界</text>
+        <rect x="10" y="210" width="700" height="80" rx="12" class="bx"/>
+        <text x="30" y="240" class="t1">南方（江南）</text><text x="30" y="266" class="t2">被慢慢開發，重心往南移</text>
+        <path d="M330 90V108" class="ar3"/><text x="342" y="104" class="t2">缺糧，南下</text>
+        <path d="M330 190V208" class="ar"/><text x="342" y="206" class="t2">北方戰亂，漢人南遷</text>
+        <path d="M600 150H690" class="ar2"/><text x="520" y="144" class="t2">絲路（張騫打通）</text><text x="640" y="172" text-anchor="middle" class="t3">往西域</text>
+      </svg>
+      <figcaption>張騫（約前 139）通西域，打通絲路：絲綢往西，葡萄往東。</figcaption>
+    </figure>
+
+    <h3>圖二　唐文化傳到哪裡</h3>
+    <figure>
+      <svg viewBox="0 0 720 260" role="img" aria-label="唐文化傳到日本、朝鮮、越南">
+        <circle cx="360" cy="130" r="52" class="bx4"/><text x="360" y="126" text-anchor="middle" class="t1">唐</text><text x="360" y="148" text-anchor="middle" class="t3">長安</text>
+        <rect x="560" y="30" width="140" height="56" rx="10" class="bx"/><text x="630" y="54" text-anchor="middle" class="t1">日本</text><text x="630" y="74" text-anchor="middle" class="t3">派遣唐使來學</text>
+        <rect x="560" y="102" width="140" height="56" rx="10" class="bx"/><text x="630" y="126" text-anchor="middle" class="t1">朝鮮</text><text x="630" y="146" text-anchor="middle" class="t3">新羅學唐文化</text>
+        <rect x="560" y="174" width="140" height="56" rx="10" class="bx"/><text x="630" y="198" text-anchor="middle" class="t1">越南</text><text x="630" y="218" text-anchor="middle" class="t3">唐設安南都護府</text>
+        <path d="M408 108L556 62" class="ar2"/><path d="M412 130H556" class="ar2"/><path d="M408 152L556 200" class="ar2"/>
+        <rect x="20" y="40" width="150" height="56" rx="10" class="bx2"/><text x="95" y="64" text-anchor="middle" class="t1">玄奘</text><text x="95" y="84" text-anchor="middle" class="t3">向西到印度取經</text>
+        <rect x="20" y="164" width="150" height="56" rx="10" class="bx2"/><text x="95" y="188" text-anchor="middle" class="t1">鑑真</text><text x="95" y="208" text-anchor="middle" class="t3">向東去日本傳法</text>
+        <path d="M172 68L304 112" class="ar2" style="marker-end:none"/><path d="M172 192L304 148" class="ar2" style="marker-end:none"/>
+      </svg>
+      <figcaption>佛教從東漢傳入，唐代最興盛。玄奘向西、鑑真向東。</figcaption>
+    </figure>
+
+    <h3>北魏孝文帝漢化五件事（494 遷洛陽）</h3>
+    <div class="cards">
+      <div class="cd"><b>1 遷都洛陽</b><p>從平城搬到中原。</p></div>
+      <div class="cd"><b>2 改姓元</b><p>鮮卑姓改成漢姓。</p></div>
+      <div class="cd"><b>3 說漢語</b><p>朝廷用漢語。</p></div>
+      <div class="cd"><b>4 穿漢服</b><p>禁穿胡服。</p></div>
+      <div class="cd"><b>5 鼓勵通婚</b><p>胡人和漢人通婚。</p></div>
+    </div>
+    <h3>口訣</h3>
+    <ul class="mm"><li>遷、姓、語、服、婚</li><li>玄奘向西，鑑真向東</li><li>名字有「胡」，多半從外來</li></ul>
+    <h3>容易搞混</h3>
+    <ul class="trap"><li>孝文帝是鮮卑人學漢人，不是漢人學鮮卑。</li><li>北魏是鮮卑；遼是契丹；金是女真；元是蒙古。</li></ul>
+    <div class="go"><button data-go="3">下一章</button><button class="g" data-go="1">上一章</button></div>
+  </section>
+
+  <!-- 第三章 -->
+  <section class="ch" id="c3">
+    <p class="kick">第三章</p>
+    <h2>宋元多民族並立的時期</h2>
+    <p class="one">宋朝不再是唯一的大國，北方先有遼、金，最後蒙古建立元；但經濟、科技、文化都很發達。</p>
+
+    <h3>圖一　宋、遼、金、元先後順序</h3>
+    <figure>
+      <svg viewBox="0 0 720 250" role="img" aria-label="宋遼金元並立與四個重要事件">
+        <text x="10" y="40" class="t1">南方</text>
+        <rect x="70" y="20" width="280" height="30" rx="8" class="bx"/><text x="210" y="41" text-anchor="middle" class="t1">北宋</text>
+        <rect x="350" y="20" width="270" height="30" rx="8" class="bx3"/><text x="485" y="41" text-anchor="middle" class="t1">南宋（定都江南）</text>
+        <text x="10" y="110" class="t1">北方</text>
+        <rect x="70" y="90" width="170" height="30" rx="8" class="bx4"/><text x="155" y="111" text-anchor="middle" class="t1">遼（契丹）</text>
+        <rect x="260" y="90" width="150" height="30" rx="8" class="bx4"/><text x="335" y="111" text-anchor="middle" class="t1">金（女真）</text>
+        <rect x="430" y="90" width="280" height="30" rx="8" class="bx2"/><text x="570" y="111" text-anchor="middle" class="t1">蒙古 → 元</text>
+        <g class="t3">
+          <line x1="180" y1="130" x2="180" y2="150" stroke="var(--ink)" stroke-width="2"/><circle data-hot="1" cx="180" cy="152" r="7" fill="var(--indigo)"/><text x="180" y="168" text-anchor="middle" class="t1">1005</text><text x="180" y="186" text-anchor="middle" class="t3">澶淵之盟</text>
+          <line x1="350" y1="130" x2="350" y2="150" stroke="var(--ink)" stroke-width="2"/><circle data-hot="1" cx="350" cy="152" r="7" fill="var(--indigo)"/><text x="350" y="168" text-anchor="middle" class="t1">1127</text><text x="350" y="186" text-anchor="middle" class="t3">靖康之禍</text>
+          <line x1="470" y1="130" x2="470" y2="150" stroke="var(--ink)" stroke-width="2"/><circle data-hot="1" cx="470" cy="152" r="7" fill="var(--indigo)"/><text x="470" y="168" text-anchor="middle" class="t1">1206</text><text x="470" y="186" text-anchor="middle" class="t3">鐵木真稱汗</text>
+          <line x1="560" y1="130" x2="560" y2="150" stroke="var(--ink)" stroke-width="2"/><circle data-hot="1" cx="560" cy="152" r="7" fill="var(--indigo)"/><text x="560" y="168" text-anchor="middle" class="t1">1271</text><text x="560" y="186" text-anchor="middle" class="t3">元建立</text>
+          <line x1="650" y1="130" x2="650" y2="150" stroke="var(--ink)" stroke-width="2"/><circle data-hot="1" cx="650" cy="152" r="7" fill="var(--indigo)"/><text x="650" y="168" text-anchor="middle" class="t1">1279</text><text x="650" y="186" text-anchor="middle" class="t3">元滅南宋</text>
+        </g>
+        <text x="360" y="230" text-anchor="middle" class="t2">長條的長短只是示意，不是精準的年數。</text>
+      </svg>
+      <figcaption>澶淵之盟：宋每年給遼銀十萬兩、絹二十萬匹，約為兄弟之國。</figcaption>
+    </figure>
+
+    <h3>圖二　元朝的四等人（課本通說）</h3>
+    <figure>
+      <svg viewBox="0 0 720 230" role="img" aria-label="元的四等人由高到低：蒙古人、色目人、漢人、南人">
+        <polygon points="360,12 430,56 290,56" class="bx4"/><text x="360" y="48" text-anchor="middle" class="t1">蒙古人</text>
+        <polygon points="290,60 430,60 500,104 220,104" class="bx"/><text x="360" y="90" text-anchor="middle" class="t1">色目人（西域人）</text>
+        <polygon points="220,108 500,108 570,152 150,152" class="bx2"/><text x="360" y="136" text-anchor="middle" class="t1">漢人（原來金朝統治的人）</text>
+        <polygon points="150,156 570,156 640,200 80,200" class="bx3"/><text x="360" y="184" text-anchor="middle" class="t1">南人（原來南宋統治的人）</text>
+      </svg>
+      <figcaption>南宋最後被滅，所以南人排最後。</figcaption>
+    </figure>
+    <div class="note">這是課本和多數教材的說法。有學者指出元朝官方文件沒有明文規定「四等人」，學界有爭論。國中考試還是照課本。</div>
+
+    <h3>經濟、科技、文化</h3>
+    <div class="cards">
+      <div class="cd"><b>占城稻</b><p>宋真宗時從福建推廣，耐旱、成熟快，糧食變多。</p></div>
+      <div class="cd"><b>交子</b><p>宋代的紙幣，攜帶方便。</p></div>
+      <div class="cd"><b>朱熹理學</b><p>宋代理學集大成，影響朝鮮和日本。</p></div>
+      <div class="cd"><b>三大發明</b><p>火藥用在武器，指南針用在航海，印刷術用在書。</p></div>
+    </div>
+    <h3>口訣</h3>
+    <ul class="mm"><li>遼契丹・金女真・元蒙古</li><li>蒙、色、漢、南</li><li>藥、針、印</li></ul>
+    <h3>容易搞混</h3>
+    <ul class="trap"><li>1005 的澶淵之盟是宋跟遼，不是金（金 1127 才滅北宋）。</li><li>土木堡之變和靖難之變是明朝，不是靖康之禍。</li></ul>
+    <div class="go"><button data-go="4">下一章</button><button class="g" data-go="2">上一章</button></div>
+  </section>
+
+  <!-- 第四章 -->
+  <section class="ch" id="c4">
+    <p class="kick">第四章</p>
+    <h2>明清時期東亞世界的變動</h2>
+    <p class="one">明清是商業最熱鬧的時代，白銀和新作物從美洲來；但朝廷一直限制出海和交流。</p>
+
+    <h3>圖一　朝貢貿易：進貢小，回賞大</h3>
+    <figure>
+      <svg viewBox="0 0 720 200" role="img" aria-label="外國進貢，中國回賞更貴重的東西">
+        <rect x="20" y="60" width="150" height="80" rx="12" class="bx"/><text x="95" y="96" text-anchor="middle" class="t1">外國</text><text x="95" y="120" text-anchor="middle" class="t3">朝貢使者</text>
+        <rect x="550" y="60" width="150" height="80" rx="12" class="bx4"/><text x="625" y="96" text-anchor="middle" class="t1">明、清</text><text x="625" y="120" text-anchor="middle" class="t3">皇帝</text>
+        <path d="M172 85H546" class="ar" style="stroke-width:2"/><text x="360" y="76" text-anchor="middle" class="t2">進貢（東西不多）</text>
+        <path d="M546 118H172" class="ar2" style="stroke-width:7"/><text x="360" y="150" text-anchor="middle" class="t2">回賞（常常更貴重）</text>
+        <text x="360" y="186" text-anchor="middle" class="t3">重點是面子和政治，不是賺錢。鄭和下西洋七次（1405–1433）</text>
+      </svg>
+    </figure>
+
+    <h3>圖二　白銀和新作物從美洲來</h3>
+    <figure>
+      <svg viewBox="0 0 720 210" role="img" aria-label="美洲的白銀和作物傳入中國">
+        <rect x="20" y="60" width="170" height="90" rx="12" class="bx4"/><text x="105" y="94" text-anchor="middle" class="t1">美洲</text><text x="105" y="118" text-anchor="middle" class="t3">白銀、番薯、玉米…</text>
+        <rect x="530" y="60" width="170" height="90" rx="12" class="bx2"/><text x="615" y="94" text-anchor="middle" class="t1">中國</text><text x="615" y="118" text-anchor="middle" class="t3">明清</text>
+        <path d="M192 90H526" class="ar2"/><text x="360" y="82" text-anchor="middle" class="t2">白銀 → 銀銅雙本位</text>
+        <path d="M192 128H526" class="ar2"/><text x="360" y="150" text-anchor="middle" class="t2">新作物 → 糧食多、人口增</text>
+        <text x="360" y="192" text-anchor="middle" class="t3">口訣：番、玉、薯、花</text>
+      </svg>
+    </figure>
+
+    <h3>海禁：誰防誰？</h3>
+    <div class="cards">
+      <div class="cd"><b>明朝海禁</b><p>防倭寇（沿海的海盜）。</p></div>
+      <div class="cd"><b>清初海禁</b><p>防鄭成功等反清勢力（遷界令約 1661 年）。</p></div>
+    </div>
+
+    <h3>改朝換代</h3>
+    <div class="cards">
+      <div class="cd"><b>1368 明</b><p>朱元璋建國；成祖遷都北京。</p></div>
+      <div class="cd"><b>1644 清入關</b><p>李自成攻進北京，吳三桂開山海關，清軍入關。</p></div>
+      <div class="cd"><b>日本鎖國</b><p>只和荷蘭、中國通商，透過荷蘭學蘭學。</p></div>
+      <div class="cd"><b>禮儀之爭</b><p>祭祖、祭孔算不算拜偶像？吵不攏，清朝禁教。</p></div>
+    </div>
+    <h3>口訣</h3>
+    <ul class="mm"><li>明防倭，清防鄭</li><li>進貢小，回賞大</li><li>番、玉、薯、花</li></ul>
+    <h3>容易搞混</h3>
+    <ul class="trap"><li>倭寇在沿海（外患），流寇在內陸（內亂）。</li><li>稻米不是美洲來的，中國早就有。</li></ul>
+    <div class="go"><button data-go="5">下一章</button><button class="g" data-go="3">上一章</button></div>
+  </section>
+
+  <!-- 第五章 -->
+  <section class="ch" id="c5">
+    <p class="kick">第五章</p>
+    <h2>西力衝擊下的東亞世界</h2>
+    <p class="one">西方用大砲打開東亞的大門。日本很快學西方、變強；中國改得慢、改得淺。</p>
+
+    <h3>圖一　四個條約，越簽越慘</h3>
+    <figure>
+      <svg viewBox="0 0 720 290" role="img" aria-label="南京、北京、馬關、辛丑四個條約像階梯往上">
+        <rect x="20" y="200" width="160" height="80" rx="8" class="bx"/><text x="100" y="228" text-anchor="middle" class="t1">1842 南京</text><text x="100" y="250" text-anchor="middle" class="t3">割香港島、五口通商</text><text x="100" y="268" text-anchor="middle" class="t3">賠 2100 萬銀元</text>
+        <rect x="200" y="150" width="160" height="130" rx="8" class="bx"/><text x="280" y="178" text-anchor="middle" class="t1">1860 北京</text><text x="280" y="200" text-anchor="middle" class="t3">英法聯軍後</text><text x="280" y="218" text-anchor="middle" class="t3">割九龍司</text><text x="280" y="236" text-anchor="middle" class="t3">賠款增加</text>
+        <rect x="380" y="90" width="160" height="190" rx="8" class="bx3"/><text x="460" y="118" text-anchor="middle" class="t1">1895 馬關</text><text x="460" y="140" text-anchor="middle" class="t3">甲午戰敗，輸日本</text><text x="460" y="158" text-anchor="middle" class="t3">承認朝鮮獨立</text><text x="460" y="176" text-anchor="middle" class="t3">割臺灣、澎湖</text><text x="460" y="194" text-anchor="middle" class="t3">（遼東後來歸還）</text><text x="460" y="212" text-anchor="middle" class="t3">賠 2 億兩</text>
+        <rect x="560" y="30" width="150" height="250" rx="8" class="bx3"/><text x="635" y="58" text-anchor="middle" class="t1">1901 辛丑</text><text x="635" y="80" text-anchor="middle" class="t3">八國聯軍後</text><text x="635" y="98" text-anchor="middle" class="t3">賠 4.5 億兩</text><text x="635" y="116" text-anchor="middle" class="t3">分 39 年付</text><text x="635" y="134" text-anchor="middle" class="t3">北京使館區駐兵</text><text x="635" y="152" text-anchor="middle" class="t3">共 11 國簽約</text>
+      </svg>
+      <figcaption>口訣：南北馬辛，年份 1842、1860、1895、1901。</figcaption>
+    </figure>
+
+    <h3>圖二　日本和中國的改革比一比</h3>
+    <figure>
+      <svg viewBox="0 0 720 242" role="img" aria-label="日本黑船後明治維新；中國自強運動、戊戌變法、新政">
+        <text x="10" y="32" class="t1">日本</text>
+        <rect x="70" y="12" width="140" height="34" rx="8" class="bx4"/><text x="140" y="34" text-anchor="middle" class="t1">1853 黑船</text>
+        <path d="M212 29H258" class="ar"/>
+        <rect x="260" y="12" width="220" height="34" rx="8" class="bx2"/><text x="370" y="34" text-anchor="middle" class="t1">1868 明治維新</text>
+        <text x="10" y="112" class="t1">中國</text>
+        <rect x="70" y="80" width="140" height="62" rx="8" class="bx"/><text x="140" y="104" text-anchor="middle" class="t1">自強運動</text><text x="140" y="124" text-anchor="middle" class="t3">只學器物</text>
+        <path d="M212 111H238" class="ar"/>
+        <rect x="240" y="80" width="140" height="62" rx="8" class="bx3"/><text x="310" y="104" text-anchor="middle" class="t1">1895 甲午輸</text><text x="310" y="124" text-anchor="middle" class="t3">才知道不夠</text>
+        <path d="M382 111H408"  class="ar"/>
+        <rect x="410" y="80" width="140" height="62" rx="8" class="bx"/><text x="480" y="104" text-anchor="middle" class="t1">1898 戊戌變法</text><text x="480" y="124" text-anchor="middle" class="t3">約 103 天</text>
+        <path d="M552 111H578"  class="ar"/>
+        <rect x="580" y="80" width="130" height="62" rx="8" class="bx2"/><text x="645" y="104" text-anchor="middle" class="t1">新政</text><text x="645" y="124" text-anchor="middle" class="t3">1905 廢科舉</text>
+        <text data-hot="t" x="360" y="176" text-anchor="middle" class="t2">1900 義和團 → 八國聯軍</text>
+        <text data-hot="t" x="360" y="202" text-anchor="middle" class="t2">1904–1905 日俄戰爭 → 立憲運動升高</text>
+        <text data-hot="t" x="360" y="228" text-anchor="middle" class="t2">1911 皇族內閣：13 位閣員，9 位滿人（7 位皇族）</text>
+      </svg>
+    </figure>
+
+    <div class="cards">
+      <div class="cd"><b>自強運動</b><p>學槍砲、輪船、工廠。口號：中學為體，西學為用。</p></div>
+      <div class="cd"><b>戊戌變法</b><p>1898 年 6 月 11 日到 9 月 21 日，慈禧太后發動政變結束。</p></div>
+      <div class="cd"><b>日俄戰爭</b><p>立憲的日本打贏專制的俄國，很多人覺得立憲有用。</p></div>
+    </div>
+    <h3>口訣</h3>
+    <ul class="mm"><li>南北馬辛</li><li>自強學器物 → 戊戌想改制度 → 新政立憲</li><li>辛丑＝1901＝八國聯軍</li></ul>
+    <h3>容易搞混</h3>
+    <ul class="trap"><li>北京條約是 1860 英法聯軍；八國聯軍是 1901 辛丑條約。</li><li>課本常把天津條約（1858）和北京條約（1860）合在一起講，題目以課本為準。</li></ul>
+    <div class="go"><button data-go="6">下一章</button><button class="g" data-go="4">上一章</button></div>
+  </section>
+
+  <!-- 第六章 -->
+  <section class="ch" id="c6">
+    <p class="kick">第六章</p>
+    <h2>晚清社會文化的調適與變遷</h2>
+    <p class="one">西方的東西一件件進來，清末的城市、報紙、家庭和婦女，也一點一點跟著改變。</p>
+
+    <h3>圖一　消息變快：報、郵、電</h3>
+    <figure>
+      <svg viewBox="0 0 720 190" role="img" aria-label="報紙、郵政、電報讓消息傳得更快">
+        <rect x="20" y="30" width="210" height="110" rx="12" class="bx"/>
+        <text x="125" y="62" text-anchor="middle" class="t1">報紙</text><text x="125" y="88" text-anchor="middle" class="t3">《申報》1872 年</text><text x="125" y="108" text-anchor="middle" class="t3">在上海創辦</text><text x="125" y="128" text-anchor="middle" class="t3">消息給大家看</text>
+        <rect x="255" y="30" width="210" height="110" rx="12" class="bx"/>
+        <text x="360" y="62" text-anchor="middle" class="t1">郵政</text><text x="360" y="88" text-anchor="middle" class="t3">大清郵政 1896 年</text><text x="360" y="108" text-anchor="middle" class="t3">批准開辦</text><text x="360" y="128" text-anchor="middle" class="t3">送信、送東西</text>
+        <rect x="490" y="30" width="210" height="110" rx="12" class="bx2"/>
+        <text x="595" y="62" text-anchor="middle" class="t1">電報</text><text x="595" y="88" text-anchor="middle" class="t3">最快</text><text x="595" y="108" text-anchor="middle" class="t3">急訊幾乎馬上到</text>
+        <text x="360" y="174" text-anchor="middle" class="t2">新東西先出現在通商口岸和大城市（上海租界），內地農村變化慢</text>
+      </svg>
+    </figure>
+
+    <h3>圖二　婦女三變</h3>
+    <figure>
+      <svg viewBox="0 0 720 150" role="img" aria-label="婦女放腳、上學、做工">
+        <rect x="20" y="30" width="200" height="90" rx="12" class="bx2"/><text x="120" y="64" text-anchor="middle" class="t1">放腳</text><text x="120" y="90" text-anchor="middle" class="t3">不纏足運動</text>
+        <rect x="260" y="30" width="200" height="90" rx="12" class="bx2"/><text x="360" y="64" text-anchor="middle" class="t1">上學</text><text x="360" y="90" text-anchor="middle" class="t3">1898 中國女學堂（上海）</text>
+        <rect x="500" y="30" width="200" height="90" rx="12" class="bx2"/><text x="600" y="64" text-anchor="middle" class="t1">做工</text><text x="600" y="90" text-anchor="middle" class="t3">進工廠、學校工作</text>
+        <path d="M222 75H256" class="ar2"/><path d="M462 75H496" class="ar2"/>
+      </svg>
+      <figcaption>中國女學堂是中國人自己辦的第一所女學堂；有些教材寫成「經正女學」，以你的課本為準。</figcaption>
+    </figure>
+
+    <div class="cards">
+      <div class="cd"><b>城市生活</b><p>喝咖啡、吃西餐、坐火車、看電影，租界有馬路、路燈、自來水。</p></div>
+      <div class="cd"><b>家庭觀念</b><p>開始有人主張個人自由，婚姻自己決定。</p></div>
+    </div>
+    <h3>口訣</h3>
+    <ul class="mm"><li>報、郵、電</li><li>放腳、上學、做工</li></ul>
+    <h3>容易搞混</h3>
+    <ul class="trap"><li>報紙給大眾看、郵政送信、電報傳急訊，用途不同。</li><li>變化主要在港口和大城市，不是全國一起變。</li></ul>
+    <div class="go"><button data-go="0">回總覽</button><button class="g" data-go="5">上一章</button></div>
+    <p class="note" style="margin-top:20px">題目是依常考重點原創的，內容整理自學校課程計畫與公開資料，不是翰林課本原文。要考試請以課本和老師為準。</p>
+  </section>
+</main>
+
+<script>
+(function(){
+  /* 時間軸 */
+  var ev=[['前221','秦統一'],['494','北魏遷洛陽'],['1005','澶淵之盟'],['1127','靖康之禍'],['1206','鐵木真稱汗'],['1271','元建立'],['1368','明建國'],['1644','清入關'],['1842','南京條約'],['1895','馬關條約'],['1901','辛丑條約'],['1911','皇族內閣']];
+  var g=document.getElementById('tl'),h='';
+  ev.forEach(function(e,i){
+    var x=60+i*60,up=(i%2===0),late=i>=7;
+    var fill=late?'var(--bad)':'var(--indigo)';
+    var ty=up?95:172, ly=up?110:122;
+    h+='<line x1="'+x+'" y1="'+(up?123:137)+'" x2="'+x+'" y2="'+(up?100:158)+'" stroke="'+fill+'" stroke-width="2"/>';
+    h+='<circle data-hot="1" cx="'+x+'" cy="130" r="8" fill="'+fill+'"/>';
+    h+='<text x="'+x+'" y="'+(up?82:178)+'" text-anchor="middle" style="font-size:21px;font-weight:700">'+e[0]+'</text>';
+    h+='<text x="'+x+'" y="'+(up?64:196)+'" text-anchor="middle" style="font-size:17px;fill:var(--mute)">'+e[1]+'</text>';
+  });
+  g.innerHTML=h;
+
+
+  /* ---- 點開說明 ---- */
+  var IC={
+    ship:'<path d="M8 38h44l-6 12H14z" class="i2"/><path d="M30 8v30" class="is"/><path d="M30 10l16 22H30z" class="i1"/>',
+    cannon:'<rect x="6" y="26" width="38" height="12" rx="6" class="i2" transform="rotate(-12 25 32)"/><circle cx="22" cy="44" r="9" class="i1"/><circle cx="22" cy="44" r="2" class="id"/><path d="M48 18l6-4M49 24h7" class="is"/>',
+    factory:'<rect x="8" y="26" width="36" height="24" class="i1"/><rect x="38" y="10" width="8" height="40" class="i2"/><path d="M8 26l10-8v8l10-8v8l10-8" class="is"/><path d="M44 6c4-2 8 0 8 3" class="is"/>',
+    scroll:'<rect x="12" y="8" width="36" height="44" rx="4" class="i1"/><path d="M19 20h22M19 28h22M19 36h14" class="is"/>',
+    school:'<path d="M6 26L30 12l24 14z" class="i2"/><rect x="12" y="26" width="36" height="22" class="i1"/><rect x="26" y="34" width="8" height="14" class="id"/>',
+    paper:'<rect x="8" y="10" width="44" height="40" rx="3" class="i1"/><rect x="14" y="16" width="14" height="10" class="i2"/><path d="M32 18h14M32 24h14M14 32h32M14 38h32M14 44h20" class="is"/>',
+    telegraph:'<path d="M30 6v48M16 14h28M20 22h20" class="is"/><path d="M8 40q8-8 16 0M36 40q8-8 16 0" class="is"/>',
+    mail:'<rect x="8" y="16" width="44" height="30" rx="3" class="i1"/><path d="M8 18l22 16 22-16" class="is"/>',
+    coin:'<circle cx="30" cy="30" r="22" class="i2"/><rect x="24" y="24" width="12" height="12" class="i1"/>',
+    crop:'<path d="M30 54V16" class="is"/><path d="M30 24c-10-2-12-10-12-14 8 0 12 6 12 14zM30 24c10-2 12-10 12-14-8 0-12 6-12 14zM30 38c-10-2-12-10-12-14 8 0 12 6 12 14zM30 38c10-2 12-10 12-14-8 0-12 6-12 14z" class="i1"/>',
+    palace:'<path d="M4 24L30 8l26 16z" class="i2"/><rect x="10" y="24" width="40" height="6" class="i1"/><path d="M16 30v22M26 30v22M34 30v22M44 30v22M6 52h48" class="is"/>',
+    tent:'<path d="M6 50L30 12l24 38z" class="i1"/><path d="M30 12v38M20 50l10-16 10 16" class="is"/>',
+    wall:'<path d="M4 50V30h6v-6h6v6h6v-6h6v6h6v-6h6v6h6v-6h6v6h4v20z" class="i1"/><path d="M4 40h52" class="is"/>',
+    book:'<path d="M8 12h20c3 0 4 2 4 4v34c0-2-1-4-4-4H8z" class="i1"/><path d="M52 12H32c-3 0-4 2-4 4v34c0-2 1-4 4-4h20z" class="i2"/>',
+    people:'<circle cx="20" cy="18" r="7" class="i2"/><path d="M8 48c0-12 24-12 24 0z" class="i1"/><circle cx="42" cy="22" r="6" class="i1"/><path d="M32 50c0-10 20-10 20 0z" class="i2"/>',
+    shoe:'<path d="M10 40c0-8 4-18 14-18h8v10c8 0 20 2 20 10v4H10z" class="i1"/><path d="M10 48h42" class="is"/>',
+    crown:'<path d="M10 44V20l12 12 8-16 8 16 12-12v24z" class="i2"/>'
+  };
+  var DB=[
+   [/^天子/,'封建：天子分地',[['palace','天子'],['people','親戚、功臣']],['商、西周的天子管不了這麼大的地方，就把土地分給親戚和功臣，叫做「封」。','拿到土地的人叫諸侯，要替天子守土、出兵、納貢。','時間久了，諸侯越來越強，天子越來越弱，到了東周就變成春秋戰國，各國互相打仗。'],'封建＝分地給親戚，土地可以傳給兒子。'],
+   [/^諸侯/,'諸侯：地方的小國王',[['people','諸侯'],['wall','自己的土地']],['諸侯在自己的土地上當「小國王」，自己收稅、自己練兵。','土地和地位可以傳給兒子，所以他們越來越像獨立的國家。'],'封建的人可以傳給兒子。'],
+   [/^皇帝$/,'郡縣：皇帝派官',[['crown','皇帝'],['scroll','詔令']],['前 221 年，秦統一天下，不再分封，改成郡縣制。','全國分成郡，郡下面有縣，官員都由皇帝派。','這樣皇帝的命令比較容易傳到各地。'],'郡縣＝皇帝派的官。'],
+   [/^郡守/,'郡守：皇帝派的官',[['people','郡守'],['scroll','聽皇帝的']],['郡守是皇帝派去管郡的官，不是靠出身繼承的。','皇帝可以隨時調換或撤掉他，所以地方比較聽中央的。'],'郡縣的官不能傳給兒子。'],
+   [/^漢$/,'漢代的察舉',[['people','地方推薦'],['scroll','朝廷任官']],['漢代由地方官推薦「有品德、有才能」的人，讓他們到朝廷當官，叫察舉。','好處是有機會找到人才；問題是推薦容易靠關係和名聲。'],'察舉＝靠推薦。'],
+   [/^魏晉南北朝|^九品中正/,'九品中正制',[['people','中正官評等'],['palace','大家族']],['魏晉南北朝時，朝廷派「中正官」把人才分成九等，再依等級任官。','一開始看品德和能力，後來越來越只看家世。','結果大官幾乎都出自大家族，形成「門第」，出身不好的人很難出頭。'],'九品中正＝看家世，最不公平。'],
+   [/^隋唐$/,'科舉：用考試選人',[['scroll','考卷'],['book','讀書'],['people','考上當官']],['隋文帝廢掉九品中正制，改用考試選官；隋煬帝設進士科。','唐代繼續擴大，明經和進士最受重視，其中進士科最被看重。','讀書人不用靠家世，考得好就能當官，所以比較公平。'],'科舉從隋唐開始，不是秦。'],
+   [/^北方草原/,'北方草原：為什麼常南下？',[['tent','游牧'],['wall','長城']],['北方草原雨少，不適合種田，人們靠放牧牛羊馬生活。','糧食、布和鐵器常常不夠，所以草原民族會南下交換，有時也會南下搶。','漢朝和匈奴就是長期對抗。'],'缺糧 → 南下。'],
+   [/^中原/,'中原：農耕地區',[['crop','種田'],['wall','長城附近是分界']],['中原雨量比較足，主要靠種田生活。','長城附近大約是農耕和游牧的分界。','兩邊常常打仗，也會做生意、互相學習。'],'農牧分界大約在長城一帶。'],
+   [/^南方/,'江南：漢人南遷',[['people','漢人南遷'],['crop','開發南方']],['魏晉南北朝時，北方戰亂很多，大批漢人往南搬。','他們把北方的技術和文化帶到南方，南方慢慢被開發。','從此經濟和文化的重心，慢慢往南移。'],'北方戰亂 → 漢人南遷。'],
+   [/^唐$/,'唐：東亞的文化中心',[['palace','長安'],['people','各國使者']],['唐朝首都長安，是當時東亞最重要的文化中心之一。','日本、朝鮮、越南等地都學唐的文字、制度和佛教，這叫唐文化傳到東亞。']],
+   [/^日本$/,'日本：遣唐使',[['ship','遣唐使'],['book','學文字制度']],['日本一次又一次派「遣唐使」坐船到中國，學習制度、文字、佛教和生活文化。','在唐之前，也派過「遣隋使」。'],'遣＝派。遣唐使＝派到唐朝的使者。'],
+   [/^朝鮮/,'朝鮮：新羅',[['book','漢字'],['palace','制度']],['朝鮮半島的新羅和唐往來密切，學習漢字、制度和佛教。']],
+   [/^越南/,'越南：安南都護府',[['palace','都護府'],['book','漢文化']],['唐朝在越南北部設置安南都護府，管理這個地方。','越南因此受漢文化影響很深。']],
+   [/^玄奘/,'玄奘：向西取經',[['people','玄奘'],['book','佛經']],['玄奘是唐初的僧人，不遠千里到印度學習佛法。','他帶回大量佛經，回國後翻譯。','後來《西遊記》裡唐僧的故事，就是從他的經歷得到靈感。'],'玄奘向西取經。'],
+   [/^鑑真/,'鑑真：向東傳法',[['ship','東渡'],['book','佛法']],['鑑真是唐代高僧，應日本邀請去傳授佛法。','他多次渡海都失敗，過程中還失明，最後才到達日本。'],'鑑真向東去日本。'],
+   [/遷洛陽/,'494：孝文帝遷都洛陽',[['palace','洛陽'],['people','胡漢通婚']],['494 年，鮮卑人的北魏孝文帝把首都從平城遷到洛陽。','他推動漢化：遷都、改姓（皇室改姓元）、說漢語、穿漢服、鼓勵胡漢通婚。','這是鮮卑人學漢人，不是漢人學鮮卑。'],'遷、姓、語、服、婚。'],
+   [/秦統一/,'前 221：秦統一',[['crown','始皇帝'],['scroll','字量錢車']],['秦王嬴政滅掉六國，前 221 年統一天下，自稱「始皇帝」。','他統一文字、度量衡、貨幣和車軌，並用郡縣制管理全國。'],'字、量、錢、車。'],
+   [/^北宋/,'北宋：和遼講和',[['palace','北宋'],['coin','銀、絹']],['宋朝在北方一直受到遼的壓力。','1005 年簽了澶淵之盟，用銀和絹換和平。']],
+   [/^南宋/,'南宋：往南重建',[['palace','南宋'],['ship','江南']],['1127 年靖康之禍後，宋室往南渡江，在南方重建宋朝，史稱南宋。','南宋一直要面對北方的金，後來又面對蒙古。']],
+   [/^遼/,'遼：契丹人建立',[['tent','契丹'],['coin','宋給的銀絹']],['遼是契丹人建立的國家，在北方，和宋長期對抗，後來講和。','1005 年的澶淵之盟，宋每年給遼銀十萬兩、絹二十萬匹。'],'遼＝契丹。'],
+   [/^金（/,'金：女真人建立',[['tent','女真'],['palace','開封']],['金是女真人建立的國家。','1127 年金軍攻下宋的首都開封，抓走徽宗和欽宗，北宋滅亡。'],'金＝女真。'],
+   [/^蒙古 →/,'蒙古到元',[['tent','蒙古'],['palace','元朝']],['1206 年鐵木真成為成吉思汗，蒙古快速壯大。','1271 年忽必烈定國號為「元」，1279 年滅南宋，統一全中國。'],'元＝蒙古。'],
+   [/^蒙古人/,'蒙古人：最高一等',[['people','蒙古人']],['元朝的統治民族，在四等人裡地位最高。'],'課本說法：蒙、色、漢、南。學界對「四等人」有爭論，考試照課本。'],
+   [/^色目人/,'色目人：第二等',[['people','西域、中亞']],['來自西域和中亞的人，常幫元朝管理財稅、做生意，地位排第二。'],'蒙、色、漢、南。'],
+   [/^漢人/,'漢人：第三等',[['people','原金朝統治的人']],['指原本在金朝統治下的北方人，包括漢人、契丹人和女真人等。'],'漢人是原來金朝統治的人。'],
+   [/^南人/,'南人：最後一等',[['people','原南宋統治的人']],['指原本在南宋統治下的南方人。','南宋最後才被滅，所以排最後。'],'南人是原來南宋統治的人。'],
+   [/澶淵/,'1005：澶淵之盟',[['scroll','盟約'],['coin','銀十萬、絹二十萬']],['1005 年，宋和遼在澶淵講和，約為「兄弟之國」。','宋每年給遼銀十萬兩、絹二十萬匹，換來和平。'],'澶淵之盟是宋跟遼，不是金。'],
+   [/靖康/,'1127：靖康之禍',[['tent','金軍'],['palace','開封']],['1127 年，金軍攻下宋的首都開封，抓走徽宗和欽宗，北宋滅亡。','之後宋室南渡，在南方建立南宋。'],'靖康＝北宋亡。'],
+   [/鐵木真/,'1206：鐵木真稱汗',[['tent','蒙古'],['crown','成吉思汗']],['1206 年，鐵木真統一蒙古各部，被尊為成吉思汗。','蒙古從此快速壯大。']],
+   [/元建立/,'1271：元朝建立',[['crown','忽必烈'],['palace','元']],['1271 年，忽必烈定國號為「元」。','1279 年滅南宋，統一全中國。']],
+   [/元滅南宋/,'1279：元滅南宋',[['crown','元'],['palace','南宋滅亡']],['1279 年，元滅掉南宋，統一全中國。','之後，中國由蒙古人建立的朝代統治。']],
+   [/明建國/,'1368：明朝建立',[['crown','朱元璋'],['palace','明']],['朱元璋建立明朝，定都南京。','後來明成祖把首都遷到北京。']],
+   [/清入關/,'1644：清入關',[['palace','北京'],['wall','山海關']],['1644 年，李自成攻進北京，明朝皇帝崇禎自縊，明朝滅亡。','明朝大將吳三桂打開山海關，讓清軍入關，清朝進入北京。'],'山海關＝吳三桂。'],
+   [/^外國/,'外國：進貢',[['ship','使者'],['scroll','貢品']],['外國使者帶著特產到中國，向皇帝「進貢」，表示承認中國的地位。','進貢的東西通常不多。'],'進貢小。'],
+   [/^明、清/,'明清皇帝：回賞',[['crown','皇帝'],['coin','回賞']],['皇帝收到貢品後，會「回賞」更貴重的東西，顯示大國的氣度。','重點是面子和政治，不是賺錢。','明成祖派鄭和下西洋七次（1405–1433），就是要讓各國來朝貢。'],'回賞大。'],
+   [/^美洲/,'美洲：白銀和作物',[['coin','白銀'],['crop','番薯、玉米']],['大航海後，西班牙等國從美洲開採大量白銀，也把美洲的作物帶到世界各地。','白銀透過貿易流入中國；番薯、玉米、馬鈴薯、花生也傳了進來。'],'番、玉、薯、花。'],
+   [/^中國$/,'中國：白銀多、人口增',[['coin','銀銅雙本位'],['crop','糧食變多']],['白銀越來越多，大額交易用銀、小額買東西用銅錢，叫銀銅雙本位。','新作物可以種在山坡地和沙地，糧食變多，人口跟著增加。']],
+   [/南京/,'1842：南京條約',[['ship','英國軍艦'],['scroll','條約']],['鴉片戰爭中國輸給英國，1842 年簽南京條約。','內容有：割讓香港島；開放廣州、廈門、福州、寧波、上海五個港口通商；賠款 2100 萬銀元；廢除公行。'],'南京 → 香港島。'],
+   [/1860/,'1860：北京條約',[['ship','英法聯軍'],['scroll','條約']],['英法聯軍攻入北京後，1860 年簽北京條約。','割讓九龍司（九龍半島南部）給英國，賠款也增加。','公使駐北京、增開通商口岸這些規定，寫在 1858 年的天津條約裡，北京條約又確認了一次，課本常合在一起講。'],'北京 → 九龍。'],
+   [/馬關/,'1895：馬關條約',[['ship','日本'],['scroll','條約']],['1894 年甲午戰爭，中國輸給日本。1895 年簽馬關條約。','內容有：承認朝鮮獨立；割讓臺灣、澎湖和遼東半島；賠款 2 億兩；增開沙市、重慶、蘇州、杭州通商。','遼東半島後來因為俄、德、法三國干涉，日本又還給中國（中國另外付了贖金）。'],'馬關 → 臺灣。'],
+   [/辛丑/,'1901：辛丑條約',[['cannon','八國聯軍'],['scroll','條約']],['義和團事件後，八國聯軍攻進北京。1901 年清朝簽辛丑條約。','賠款 4.5 億兩，分 39 年付清；北京設使館區，也可以在鐵路沿線駐兵。','簽約的國家共 11 個（八國再加荷蘭、比利時、西班牙）。'],'辛丑＝1901＝八國聯軍。'],
+   [/黑船/,'1853：黑船來了',[['ship','黑船'],['cannon','軍艦']],['1853 年，美國海軍的培里帶四艘軍艦到日本浦賀，要求日本開國。','船身是黑色的，所以日本人叫它「黑船」。','1854 年日本簽日美和親條約，開放下田和函館，結束兩百多年的鎖國。']],
+   [/明治維新/,'1868：明治維新',[['factory','工業'],['school','教育'],['cannon','軍隊']],['1868 年，日本推動明治維新，向西方學習。','不只學機器和軍隊，也改政治、教育、工商業。','日本因此很快變強。'],'日本學得全面；中國的自強運動只學器物。'],
+   [/^自強運動/,'自強運動：只學器物',[['factory','工廠'],['ship','輪船'],['cannon','槍砲']],['鴉片戰爭和英法聯軍之後，清朝官員覺得要先學西方的「船堅砲利」。','他們辦工廠、造槍砲和輪船，例如上海的江南製造總局（1865 年創辦）。','口號是「中學為體，西學為用」：中國的想法和制度不變，只學西方的東西。','只學器物、不改制度，所以後來在甲午戰爭輸了。'],'自強＝學器物。'],
+   [/甲午輸/,'1895：甲午戰爭輸了',[['ship','日本軍艦'],['scroll','馬關條約']],['1894 年中國和日本為了朝鮮打起來，叫甲午戰爭，中國輸了。','大家才發現，光學器物不夠，連制度也要改。','隔年簽下馬關條約，割讓臺灣。'],'才知道不夠 → 想改制度。'],
+   [/戊戌變法/,'1898：戊戌變法',[['school','新學堂'],['paper','辦報'],['people','康有為、梁啟超']],['1898 年 6 月 11 日，光緒皇帝在康有為、梁啟超等人支持下開始變法。','內容有：廢八股、辦新式學堂（京師大學堂）、鼓勵辦工商業、辦報紙。','慈禧太后等守舊勢力反對，9 月 21 日發動政變，囚禁光緒，變法只維持約 103 天。','譚嗣同等六位維新人士被殺，康有為、梁啟超逃亡海外。'],'戊戌變法＝百日維新，約 103 天。'],
+   [/^新政/,'新政：清朝自己改',[['school','新學堂'],['scroll','廢科舉'],['cannon','新軍']],['義和團事件後，清朝自己也知道要改了，推動「新政」。','重點有：辦新式學堂、練新式軍隊，1905 年廢除科舉。','日俄戰爭（1904–1905）後，很多人覺得立憲有用，立憲運動升高。'],'1905 廢科舉。'],
+   [/皇族內閣/,'1911：皇族內閣',[['palace','皇族'],['people','13 位閣員']],['1911 年清朝成立內閣，13 位閣員裡 9 位是滿人，其中 7 位是皇族。','想要真正立憲的人很失望，覺得清朝沒有誠意，後來有些人轉而支持革命。'],'皇族內閣讓立憲派失望。'],
+   [/^報紙/,'報紙：申報',[['paper','申報'],['people','讀報的人']],['《申報》1872 年由英國商人美查在上海創辦，是清末很有名的報紙。','報紙讓一般人也能知道國內外的消息，新想法傳得更快。'],'報紙給大眾看。'],
+   [/^郵政/,'郵政：大清郵政',[['mail','信'],['ship','送到各地']],['1896 年清朝批准開辦「大清郵政」，由政府經營，專門送信和東西。'],'郵政送信，要好幾天。'],
+   [/^電報/,'電報：最快',[['telegraph','電報'],['paper','急訊']],['電報可以用電流把訊息傳到很遠的地方，幾乎馬上就收到。','最適合傳急的短訊，所以軍事、政府和商人都用得到。'],'急訊用電報。'],
+   [/^放腳/,'放腳：不纏足',[['shoe','放腳'],['people','女孩']],['傳統上女孩從小把腳用布緊緊綁住，叫「纏足」，走路很痛、很不方便。','清末有人推動「不纏足」運動，鼓勵放腳。'],'婦女地位提高的第一步。'],
+   [/^上學/,'上學：女學堂',[['school','女學堂'],['book','讀書']],['1898 年，上海成立了中國人自己辦的第一所女學堂，叫中國女學堂（有些教材寫成「經正女學」）。','女孩開始有機會讀書。'],'以你的課本寫法為準。'],
+   [/^做工/,'做工：進工廠',[['factory','工廠'],['people','婦女']],['清末有些婦女開始進工廠、學校工作。','工作讓她們有機會自己賺錢。']]
+  ];
+  var NS='http://www.w3.org/2000/svg';
+  function label(texts){
+    var a=texts.map(function(t){return t.textContent});
+    var f=a[0]||'';
+    if(/^(前)?\d+$/.test(f)&&a[1])f=f+' '+a[1];
+    return f;
+  }
+  function findDb(l){for(var i=0;i<DB.length;i++){if(DB[i][0].test(l))return DB[i]}return null}
+  function inBox(el,t){
+    var x=parseFloat(t.getAttribute('x')),y=parseFloat(t.getAttribute('y'));
+    if(el.tagName==='rect'){var rx=+el.getAttribute('x'),ry=+el.getAttribute('y'),w=+el.getAttribute('width'),hh=+el.getAttribute('height');return x>=rx&&x<=rx+w&&y>=ry&&y<=ry+hh+2}
+    if(el.tagName==='circle'){var cx=+el.getAttribute('cx'),cy=+el.getAttribute('cy'),r=+el.getAttribute('r');return Math.abs(x-cx)<=r&&Math.abs(y-cy)<=r}
+    if(el.tagName==='polygon'){var p=el.getAttribute('points').trim().split(/\s+/).map(function(q){return q.split(',').map(Number)});var xs=p.map(function(q){return q[0]}),ys=p.map(function(q){return q[1]});return x>=Math.min.apply(0,xs)&&x<=Math.max.apply(0,xs)&&y>=Math.min.apply(0,ys)&&y<=Math.max.apply(0,ys)+2}
+    return true;
+  }
+  function wire(container){
+    var kids=Array.prototype.slice.call(container.children);
+    for(var i=0;i<kids.length;i++){
+      var el=kids[i],tn=el.tagName;
+      if(tn==='g'&&el.id!=='tl'){wire(el);continue}
+      if(tn==='g'&&el.id==='tl'){wire(el);continue}
+      if(tn==='text'&&el.getAttribute('data-hot')==='t'){
+        var lb=el.textContent,dd=lookup(EXTRA,lb)||findDb(lb);
+        if(dd){
+          var gg=document.createElementNS(NS,'g');gg.setAttribute('class','hot');gg.setAttribute('tabindex','0');gg.setAttribute('role','button');gg.setAttribute('aria-label',dd[1]+'，點開看說明');
+          container.insertBefore(gg,el);gg.appendChild(el);
+          var ts=document.createElementNS(NS,'tspan');ts.setAttribute('class','tplus');ts.textContent=' ＋';el.appendChild(ts);
+          (function(d2){gg.addEventListener('click',function(ev){ev.stopPropagation();openMd(d2)});gg.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();ev.stopPropagation();openMd(d2)}})})(dd);
+        }
+        continue;
+      }
+      var cls=el.getAttribute('class')||'';
+      var hot=el.hasAttribute('data-hot'),box=/^bx/.test(cls);
+      if(!(hot||box))continue;
+      var texts=[];
+      for(var j=i+1;j<kids.length&&kids[j].tagName==='text';j++){
+        if(box&&!inBox(el,kids[j]))break;
+        texts.push(kids[j]);if(hot&&texts.length===2)break;
+      }
+      if(!texts.length)continue;
+      var db=findDb(label(texts));
+      if(!db)continue;
+      var g=document.createElementNS(NS,'g');
+      g.setAttribute('class','hot');g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',db[1]+'，點開看說明');
+      container.insertBefore(g,el);
+      g.appendChild(el);texts.forEach(function(t){g.appendChild(t)});
+      if(el.tagName==='rect'){
+        var cx=+el.getAttribute('x')+(+el.getAttribute('width'))-2,cy=+el.getAttribute('y')+2;
+        var b=document.createElementNS(NS,'circle');b.setAttribute('class','badge');b.setAttribute('cx',cx);b.setAttribute('cy',cy);b.setAttribute('r',9);g.appendChild(b);
+        var pp=document.createElementNS(NS,'path');pp.setAttribute('class','badge-p');pp.setAttribute('d','M'+(cx-4)+' '+cy+'h8M'+cx+' '+(cy-4)+'v8');g.appendChild(pp);
+      }
+      (function(d){
+        g.addEventListener('click',function(ev){ev.stopPropagation();openMd(d)});
+        g.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();ev.stopPropagation();openMd(d)}});
+      })(db);
+    }
+  }
+  var lastFocus=null;
+  function openMd(d){
+    lastFocus=document.activeElement;
+    document.getElementById('mdt').textContent=d[1];
+    var sc='<svg viewBox="0 0 '+(d[2].length*100)+' 92" role="img" aria-label="示意圖">';
+    d[2].forEach(function(p,k){sc+='<g transform="translate('+(k*100+20)+',4)">'+IC[p[0]]+'</g><text x="'+(k*100+50)+'" y="82" text-anchor="middle" style="font-size:14px;font-weight:700">'+p[1]+'</text>'});
+    sc+='</svg>';
+    var mdsE=document.getElementById('mds');mdsE.innerHTML=sc;mdsE.style.display=d[2].length?'':'none';
+    var b='';d[3].forEach(function(t){var p=document.createElement('p');p.textContent=t;b+=p.outerHTML});
+    if(d[4]){var k=document.createElement('div');k.className='kk';k.textContent='考試重點：'+d[4];b+=k.outerHTML}
+    document.getElementById('mdb').innerHTML=b;
+    document.getElementById('md').classList.add('on');
+    document.getElementById('mdx').focus();
+  }
+  function closeMd(){document.getElementById('md').classList.remove('on');if(lastFocus&&lastFocus.focus){try{lastFocus.focus()}catch(e){}}}
+  document.getElementById('mdx').addEventListener('click',closeMd);
+  document.getElementById('md').addEventListener('click',function(e){if(e.target===this)closeMd()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMd()});
+
+  var EXTRA=[
+   [/義和團/,'1900：義和團與八國聯軍',[['people','義和團'],['cannon','八國聯軍']],['1900 年，華北出現義和團，反對洋人，攻擊教堂和外國人。','後來八國聯軍攻進北京。1901 年清朝簽辛丑條約，賠款 4.5 億兩。'],'義和團 → 八國聯軍 → 辛丑條約。'],
+   [/日俄/,'日俄戰爭（1904–1905）',[['ship','日本'],['cannon','俄國']],['1904 到 1905 年，日本和俄國在中國東北一帶打仗，日本贏了。','日本是立憲的國家，俄國是專制的國家。很多中國人因此覺得「立憲能讓國家變強」，立憲運動就升高了。'],'立憲的日本贏了專制的俄國。'],
+   [/^百家爭鳴/,'百家爭鳴：四派想法',[['book','學說'],['people','學者']],['春秋戰國時天下很亂，各派學者提出不同的治國方法，所以叫百家爭鳴。','儒家（孔子）講仁愛和禮；道家（老子）講順著自然；法家（商鞅、韓非）講法令和賞罰，後來幫助秦國變強；墨家（墨子）講兼愛、非攻。'],'儒仁禮、道自然、法賞罰、墨兼愛。'],
+   [/^1 遷都/,'遷都洛陽',[['palace','洛陽'],['wall','平城']],['原來的首都平城在比較北方、靠近草原的地方。','洛陽在中原，是漢人的古都，比較方便統治農耕地區和漢人。','有些留在北方的鮮卑軍人不滿，覺得被看輕，後來 523 年爆發六鎮之亂，北魏慢慢分裂。'],'遷都是漢化五件事的第一件。'],
+   [/^2 改姓/,'改姓元',[['people','鮮卑人'],['scroll','漢姓']],['孝文帝把鮮卑人的複姓改成漢姓。','皇室本來姓拓跋，改成「元」，所以孝文帝後來叫元宏。']],
+   [/^3 說漢語/,'說漢語',[['people','朝廷'],['book','漢語']],['在洛陽的朝廷，要求大家改說漢語。']],
+   [/^4 穿漢服/,'穿漢服',[['people','朝廷'],['shoe','衣著']],['朝廷禁止穿胡服（北方游牧民族的衣服），改穿漢人的衣服。']],
+   [/^5 鼓勵通婚/,'鼓勵通婚',[['people','胡人'],['people','漢人']],['鼓勵鮮卑人和漢人通婚，讓兩個族群慢慢融合。']],
+   [/^占城稻/,'占城稻',[['crop','稻'],['ship','從南方來']],['占城是今天越南中部的地方。','1012 年左右，宋真宗從福建取得占城稻的種子，開始推廣種植。','占城稻耐旱、成熟比較快，糧食變多。'],'占城稻在宋代；番薯、玉米在明清。'],
+   [/^交子/,'交子：宋代紙幣',[['coin','銅錢'],['paper','紙幣']],['交子是宋代出現的紙幣。','銅錢又重又不好帶，大額交易很不方便，所以出現了可以代替錢的紙。']],
+   [/^朱熹/,'朱熹與理學',[['book','理學'],['people','朱熹']],['朱熹是宋代的學者，把理學整理成完整的學問，叫「集大成」。','他的想法後來也影響了朝鮮和日本。']],
+   [/^三大發明/,'三大發明',[['cannon','火藥'],['ship','指南針'],['book','印刷術']],['火藥：用在武器。','指南針：用在航海，幫船隻辨別方向。','印刷術：讓書本可以大量印，知識傳得更廣。'],'藥、針、印。'],
+   [/^明朝海禁/,'明朝海禁：防倭寇',[['ship','倭寇'],['wall','海岸']],['明朝初年開始限制民間出海貿易，一個重要原因是防備沿海的倭寇（海盜）。','官方主要接受「朝貢」的貿易。'],'明防倭。'],
+   [/^清初海禁/,'清初海禁：防鄭成功',[['ship','鄭成功'],['wall','海岸']],['清初，鄭成功等人在東南沿海抗清。','清朝為了切斷他們的物資和人力，下了海禁令，約 1661 年前後又下遷界令，要沿海居民往內地搬。'],'清防鄭。'],
+   [/^1368/,'1368：明朝建立',[['crown','朱元璋'],['palace','明']],['朱元璋建立明朝，定都南京。','後來明成祖把首都遷到北京。']],
+   [/^日本鎖國/,'日本鎖國與蘭學',[['ship','荷蘭船'],['book','蘭學']],['日本江戶幕府限制外國人來往，只和荷蘭、中國通商，持續了兩百多年。','日本人透過荷蘭人帶來的書學習西方學問，叫「蘭學」。','1853 年黑船來了，鎖國才結束。'],'荷蘭 → 蘭學。'],
+   [/^禮儀之爭/,'禮儀之爭',[['people','傳教士'],['scroll','祭祖祭孔']],['明末清初，歐洲傳教士把天文、數學等西方知識帶到中國。','傳教士和中國人對「祭祖、祭孔算不算拜偶像」看法不同，吵了很久，叫禮儀之爭。','後來清朝禁教，中西交流中斷。'],'禮儀之爭 → 禁教。'],
+   [/^城市生活/,'清末城市生活',[['palace','租界'],['people','市民']],['通商口岸的租界有馬路、路燈、自來水，生活比較現代。','人們開始喝咖啡、吃西餐、坐火車、看電影。','這些變化先出現在上海這類大城市，內地農村變化慢。']],
+   [/^家庭觀念/,'家庭觀念的改變',[['people','一家人']],['傳統上，婚姻常由父母決定，家族很重要。','西方「個人自由、平等」的想法進來後，開始有人主張婚姻自己決定。']]
+  ];
+  var CHIP=[
+   [/^推、世、考/,'口訣：推、世、考',[['people','推薦'],['palace','家世'],['scroll','考試']],['三個字對應三種選官方法，照時間順序背：','推＝漢代察舉，靠推薦。','世＝魏晉南北朝九品中正制，看家世。','考＝隋唐科舉，靠考試。','記法：越晚越公平。']],
+   [/^字、量、錢、車/,'口訣：字、量、錢、車',[['book','文字'],['coin','貨幣']],['秦統一後統一的四樣東西：','字＝文字（以前各國寫法不同）','量＝度量衡（長度、容量、重量的標準）','錢＝貨幣','車＝車軌（車輪的寬度，讓車子在全國道路都能走）']],
+   [/^儒仁禮/,'口訣：四派一個重點',[['book','儒'],['book','道'],['book','法'],['book','墨']],['儒家（孔子）：仁、禮。','道家（老子）：順自然。','法家（商鞅、韓非）：賞罰，後來幫助秦國變強。','墨家（墨子）：兼愛、非攻。']],
+   [/^遷、姓、語、服、婚/,'口訣：遷、姓、語、服、婚',[['palace','遷'],['scroll','姓'],['people','語服婚']],['孝文帝漢化五件事：','遷＝遷都洛陽','姓＝鮮卑姓改漢姓（皇室姓元）','語＝朝廷說漢語','服＝穿漢服、禁胡服','婚＝鼓勵胡人和漢人通婚']],
+   [/^玄奘向西/,'口訣：玄奘向西，鑑真向東',[['people','玄奘'],['ship','鑑真']],['玄奘：唐代僧人，向西去印度取經。','鑑真：唐代高僧，向東去日本傳法。','記法：看方向。一個是把佛經帶回來，一個是把佛法帶出去。']],
+   [/^名字有「胡」/,'口訣：名字有「胡」',[['tent','草原'],['coin','西域']],['胡人是古代對北方和西域民族的稱呼。','很多外來的東西名字有「胡」：胡服、胡椒、胡桃、胡床（類似椅子）。','看到「胡」字，多半是從草原或西域傳來的。']],
+   [/^遼契丹/,'口訣：遼契丹・金女真・元蒙古',[['tent','遼 契丹'],['tent','金 女真'],['tent','元 蒙古']],['遼＝契丹人建立','金＝女真人建立','元＝蒙古人建立','三個朝代配三個民族，照順序背，不會搞混。']],
+   [/^蒙、色、漢、南/,'口訣：蒙、色、漢、南',[['people','四等人']],['元朝四等人由高到低：蒙古人、色目人、漢人、南人。','色目人＝西域、中亞來的人；漢人＝原本金朝統治的人；南人＝原本南宋統治的人。','（四等人是課本說法，學界有爭論，考試照課本。）']],
+   [/^藥、針、印/,'口訣：藥、針、印',[['cannon','藥'],['ship','針'],['book','印']],['火藥、指南針、印刷術。','藥用在武器，針用在航海辨方向，印刷術用在書本。']],
+   [/^明防倭/,'口訣：明防倭，清防鄭',[['ship','明 倭寇'],['ship','清 鄭成功']],['明朝海禁是為了防倭寇（沿海的海盜）。','清初海禁、遷界是為了對付鄭成功等反清勢力。','記法：明→倭，清→鄭，原因不一樣。']],
+   [/^進貢小/,'口訣：進貢小，回賞大',[['scroll','進貢'],['coin','回賞']],['外國進貢的東西不多，中國皇帝回賞的東西更貴重。','因為重點是面子和政治，不是賺錢。']],
+   [/^番、玉、薯、花/,'口訣：番、玉、薯、花',[['crop','番薯'],['crop','玉米'],['crop','馬鈴薯'],['crop','花生']],['從美洲傳來的四種作物：番薯、玉米、馬鈴薯、花生。','稻米不是，中國早就有。']],
+   [/^南北馬辛/,'口訣：南北馬辛',[['scroll','南京'],['scroll','北京'],['scroll','馬關'],['scroll','辛丑']],['四個條約依時間：南京（1842）、北京（1860）、馬關（1895）、辛丑（1901）。','順便記割地：南京割香港島、北京割九龍、馬關割臺灣。']],
+   [/^自強學器物/,'口訣：學器物 → 改制度 → 新政立憲',[['factory','器物'],['school','制度'],['scroll','立憲']],['自強運動：只學器物（槍砲、輪船、工廠）。','甲午戰爭輸了以後，才想改制度，所以有戊戌變法。','義和團之後，清朝自己推動新政，準備立憲。']],
+   [/^辛丑＝1901/,'口訣：辛丑＝1901＝八國聯軍',[['cannon','八國聯軍'],['scroll','辛丑條約']],['辛丑條約簽在 1901 年（辛丑年）。','它是義和團事件後，八國聯軍攻進北京才簽的。','別和 1860 年英法聯軍的北京條約搞混。']],
+   [/^報、郵、電/,'口訣：報、郵、電',[['paper','報紙'],['mail','郵政'],['telegraph','電報']],['報紙：《申報》，給大家看消息。','郵政：大清郵政，送信。','電報：傳急訊，最快。']],
+   [/^放腳、上學/,'口訣：放腳、上學、做工',[['shoe','放腳'],['school','上學'],['factory','做工']],['放腳＝不纏足','上學＝女學堂','做工＝進工廠、學校工作']]
+  ];
+  function lookup(list,l){for(var i=0;i<list.length;i++){if(list[i][0].test(l))return list[i]}return null}
+  function mkHot2(el,d,labelTxt){
+    el.classList.add('hot2');el.setAttribute('tabindex','0');el.setAttribute('role','button');el.setAttribute('aria-label',labelTxt+'，點開看說明');
+    el.addEventListener('click',function(ev){ev.stopPropagation();openMd(d)});
+    el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openMd(d)}});
+  }
+  function plus(el){var p=document.createElement('span');p.className='plus';p.textContent='＋';p.setAttribute('aria-hidden','true');el.appendChild(p)}
+  Array.prototype.forEach.call(document.querySelectorAll('figure svg'),function(sv){wire(sv)});
+  /* 總覽卡片：點了跳到那一章 */
+  Array.prototype.forEach.call(document.querySelectorAll('#c0 .cd'),function(c,i){
+    c.classList.add('hot2');c.setAttribute('tabindex','0');c.setAttribute('role','button');
+    var b=c.querySelector('b');if(b)plus(b);
+    c.addEventListener('click',function(){show(i+1)});
+    c.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();show(i+1)}});
+  });
+  /* 章節卡片 */
+  Array.prototype.forEach.call(document.querySelectorAll('section.ch:not(#c0) .cd'),function(c){
+    var b=c.querySelector('b');if(!b)return;
+    var t=b.textContent.trim();
+    var d=lookup(EXTRA,t)||lookup(DB,t);
+    if(d){mkHot2(c,d,t);plus(b)}
+  });
+  /* 口訣 */
+  Array.prototype.forEach.call(document.querySelectorAll('.mm li'),function(li){
+    var t=li.textContent.trim();var d=lookup(CHIP,t);
+    if(d){mkHot2(li,d,t);plus(li)}
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('figure'),function(f){f.addEventListener('click',function(){f.classList.toggle('zoom')})});
+  /* 分頁 */
+  var btns=document.querySelectorAll('#nav button'),secs=document.querySelectorAll('section.ch');
+  function show(k){
+    Array.prototype.forEach.call(secs,function(s,i){s.classList.toggle('on',i==k)});
+    Array.prototype.forEach.call(btns,function(b){b.setAttribute('aria-selected',b.getAttribute('data-k')==k?'true':'false')});
+    window.scrollTo(0,0);
+    try{localStorage.setItem('hg-last',String(k))}catch(e){}
+  }
+  Array.prototype.forEach.call(btns,function(b){b.addEventListener('click',function(){show(b.getAttribute('data-k'))})});
+  Array.prototype.forEach.call(document.querySelectorAll('[data-go]'),function(b){b.addEventListener('click',function(){show(b.getAttribute('data-go'))})});
+  try{var l=localStorage.getItem('hg-last');if(l&&/^[0-6]$/.test(l))show(l)}catch(e){}
+})();
+</script>
+</body>
+</html>

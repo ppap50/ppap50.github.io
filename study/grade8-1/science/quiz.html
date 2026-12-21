@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國二上理化 章節闖關</title>
+<meta name="claude:search" content="國中二年級上學期理化（翰林版）按章練習：基本測量、物質的世界、波動與聲音、光影像與顏色、溫度與熱、物質的基本結構。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+/* 設計：靛墨藍灰紙面，朝代時間軸當作視覺主線，答對用玉綠，答錯用磚橙 */
+:root{
+  --paper:#e9edf0;--card:#f8fafb;--ink:#1c2733;--mute:#58677a;--line:#c5ced8;
+  --indigo:#2c4a7a;--on:#ffffff;--ok:#1f7a5c;--okbg:#d8efe6;--bad:#a8431f;--badbg:#f6e0d6;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 var(--sans)}
+button,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+h1{font:900 clamp(28px,7vw,42px)/1.2 var(--serif);margin:8px 0 4px;letter-spacing:.04em}
+.sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+.ribbon{display:flex;align-items:center;overflow-x:auto;padding:14px 4px 10px;margin:0 0 18px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.ribbon span{position:relative;flex:0 0 auto;padding:0 12px;font:600 15px var(--serif);white-space:nowrap}
+.ribbon span::after{content:"";position:absolute;right:-1px;top:50%;width:2px;height:12px;margin-top:-6px;background:var(--line)}
+.ribbon span:last-child::after{display:none}
+.ribbon .on{color:var(--indigo)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px}
+.panel[hidden]{display:none}
+h2{font:900 24px/1.3 var(--serif);margin:0 0 4px}
+h3{font:600 15px var(--serif);color:var(--mute);letter-spacing:.1em;margin:18px 0 6px}
+.hint{color:var(--mute);margin:0 0 16px;font-size:15px}
+.btn{padding:10px 20px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--indigo)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn:focus-visible,.opt:focus-visible,.chc:focus-visible,.inp:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 4px}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:12px 0 4px}
+.chc{text-align:left;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--paper);cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.chc:hover{border-color:var(--indigo)}
+.chc .no{font:700 13px var(--serif);color:var(--mute);letter-spacing:.1em}
+.chc .nm{font:600 18px/1.4 var(--serif)}
+.chc .bs{font-size:14px;color:var(--mute)}
+.chc .bs b{color:var(--ink)}
+.chc.done{border-color:var(--ok)}
+.one{font:600 19px/1.6 var(--serif);margin:6px 0 4px;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper)}
+.pl{margin:0;padding-left:1.2em}
+.pl li{margin:4px 0}
+.mm{margin:0;padding-left:1.2em;color:var(--ok);font-weight:500}
+.mm li{margin:4px 0}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:0 0 12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--indigo);transition:width .3s}
+.qno{font:600 14px var(--serif);color:var(--mute);letter-spacing:.08em}
+.q{font:600 20px/1.6 var(--serif);margin:4px 0 14px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{text-align:left;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--indigo)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.fillrow{display:flex;gap:8px;flex-wrap:wrap}
+.inp{flex:1 1 180px;min-width:0;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);font-size:18px}
+.inp.ok{border-color:var(--ok);background:var(--okbg)}
+.inp.bad{border-color:var(--bad);background:var(--badbg)}
+.fb{margin:14px 0 0}
+.fb[hidden]{display:none}
+.verdict{font:900 20px var(--serif);margin:0 0 4px}
+.verdict.ok{color:var(--ok)}
+.verdict.bad{color:var(--bad)}
+.ans{margin:0 0 10px;font-weight:700}
+.blk{margin:8px 0 0;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper);font-size:16px}
+.blk b{display:block;font:600 13px var(--serif);letter-spacing:.12em;color:var(--mute);margin-bottom:2px}
+.blk.m{border-left-color:var(--ok)}
+.blk.t{border-left-color:var(--bad)}
+.score{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.score li{padding:2px 10px;border:1px solid var(--line);border-radius:99px}
+.end{text-align:center;padding:6px 0 0}
+.end .big{font:900 52px var(--serif);color:var(--indigo);margin:0}
+.miss{text-align:left;margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.miss li{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.miss .mq{font-weight:700;margin:0 0 4px}
+.miss .ma{color:var(--ok);font-weight:700;margin:0 0 4px}
+.note{margin:18px 0 0;font-size:13.5px;color:var(--mute)}
+@media (max-width:520px){.panel{padding:16px 14px}}
+
+.wl{margin:0;padding:0}
+.note2{margin:6px 0 0;font-size:13.5px;color:var(--mute)}
+.btn.sm{padding:8px 14px;font-size:15px}
+.actions .grow{flex:1}
+</style>
+
+<main class="wrap">
+  <h1>國二上理化 章節闖關</h1>
+  <p class="sub">翰林版 八年級上學期，六章各自練習。題目是依常考重點原創的，不是歷年原題。</p>
+
+  <section class="panel" id="home">
+    <h2>選一章開始</h2>
+    <p class="hint">先點章名看重點，再開始練習。答對答錯都會告訴你怎麼想、怎麼記。</p>
+    <div class="chs" id="chs"></div>
+    <div class="actions"><button class="btn" id="wb" disabled>錯題本</button><button class="btn ghost" id="wl" disabled>看錯題清單</button><button class="btn ghost" id="mix">全部混合挑戰（隨機 12 題）</button></div>
+    <p class="note" id="mixBest"></p>
+  </section>
+
+  <section class="panel" id="chap" hidden>
+    <p class="qno" id="cNo"></p>
+    <h2 id="cName"></h2>
+    <p class="one" id="cOne"></p>
+    <h3>重點</h3>
+    <ul class="pl" id="cPts"></ul>
+    <h3>口訣</h3>
+    <ul class="mm" id="cMem"></ul>
+    <div class="actions">
+      <button class="btn" id="cGo">開始練習</button>
+      <button class="btn ghost" id="cBack">回章列表</button>
+    </div>
+  </section>
+
+  <section class="panel" id="play" hidden>
+    <ul class="score" aria-label="戰績">
+      <li>答對 <b id="sOk">0</b></li>
+      <li>答錯 <b id="sBad">0</b></li>
+    </ul>
+    <div class="bar" aria-hidden="true"><i id="pBar" style="width:0%"></i></div>
+    <p class="qno" id="qNo"></p>
+    <p class="q" id="qText"></p>
+    <div id="qBody"></div>
+    <div class="fb" id="fb" hidden aria-live="polite"></div>
+    <div class="actions"><button class="btn ghost" id="prevBtn" hidden>上一題</button><button class="btn" id="nextBtn" hidden>下一題</button><button class="btn ghost sm" id="quitBtn">回首頁</button></div>
+  </section>
+
+  <section class="panel" id="wlp" hidden>
+    <h2>錯題清單</h2>
+    <p class="hint">這裡是你答錯、還沒答對過的題。再答對一次，就會從清單拿掉。紀錄存在這個瀏覽器裡。</p>
+    <div id="wlBody"></div>
+    <div class="actions"><button class="btn" id="wlGo">練習這些錯題</button><button class="btn ghost" id="wlBack">回首頁</button><button class="btn ghost sm" id="wlClr">清除全部紀錄</button></div>
+  </section>
+
+  <section class="panel" id="end" hidden>
+    <div class="end">
+      <h2 id="eTitle">完成</h2>
+      <p class="big" id="eScore">0/0</p>
+      <p class="hint" id="eMsg"></p>
+    </div>
+    <div id="eMiss"></div>
+    <div class="actions" style="justify-content:center">
+      <button class="btn" id="eWrong" hidden>只練錯的題</button>
+      <button class="btn ghost" id="eAgain">再玩一次</button>
+      <button class="btn ghost" id="eHome">回章列表</button>
+    </div>
+  </section>
+</main>
+
+<script>
+/* 題庫：選擇題 o 的第一個選項是正確答案（顯示時會打亂）；填空題 t:'f'，a 是可接受的答案 */
+var CH=[
+{name:'基本測量',
+ one:'測量要選對工具、讀對刻度，還要知道一定會有誤差。密度＝質量÷體積。',
+ pts:['長度、質量、時間是基本物理量，單位：公尺、公斤、秒。','1 毫升（mL）＝ 1 立方公分（cm³）；1 公升＝ 1000 毫升。','讀刻度：要估讀到「最小刻度的下一位」。','量筒讀數：視線和凹面最低處同高。','密度＝質量 ÷ 體積，單位常用 g/cm³。水的密度約 1 g/cm³。','密度比水大會沉，比水小會浮（不溶於水時）。','誤差一定有；多量幾次取平均，可以減少誤差。'],
+ mem:['密度＝質量÷體積。','1 mL＝1 cm³。','估到最小刻度的下一位。'],
+ qs:[
+ {q:'一個物體質量 120 g，體積 40 cm³，密度是多少？',o:['3 g/cm³','0.33 g/cm³','80 g/cm³','4800 g/cm³'],tip:'密度＝質量÷體積＝120÷40＝3。不要把除法寫反。',mem:'質量放上面，體積放下面。'},
+ {q:'1 公升等於多少毫升？',o:['1000 毫升','100 毫升','10 毫升','10000 毫升'],tip:'公升（L）和毫升（mL）差 1000 倍。',mem:'L＝1000 mL。'},
+ {q:'用刻度尺量長度，最小刻度是 1 毫米，估讀要估到哪一位？',o:['0.1 毫米','1 毫米','0.01 毫米','1 公分'],tip:'要估到最小刻度的下一位，也就是 1 毫米的下一位 0.1 毫米。',mem:'估到最小刻度的下一位。'},
+ {q:'用量筒量水的體積，視線應該怎麼放？',o:['和水面凹面最低處同高','從上面往下看','從下面往上看','隨便看'],tip:'視線不平，讀數會偏大或偏小。',mem:'平視凹面最低處。'},
+ {q:'一塊不溶於水的物質密度是 0.8 g/cm³，放入水中會怎樣？',o:['浮在水面','沉到水底','溶掉','不一定'],tip:'水的密度約 1 g/cm³；比水小就浮，比水大就沉。',mem:'比水小浮，比水大沉。'},
+ {q:'下列哪個方法可以減少測量的誤差？',o:['多量幾次，取平均值','只量一次','換成比較粗糙的尺','把數字湊成整數'],tip:'多次測量取平均，可以減少人為的偶然誤差。',mem:'多量幾次取平均。'},
+ {q:'2.5 公尺等於多少公分？',o:['250 公分','25 公分','2500 公分','0.25 公分'],tip:'1 公尺＝100 公分，所以乘 100。',mem:'1 m＝100 cm。'},
+ {q:'測量時「一定會有誤差」，這句話對嗎？',o:['對，任何測量都有誤差','不對，用好儀器就沒有','不對，量越多次越沒有','要看量的是什麼'],tip:'再精密的儀器也有誤差，我們只能盡量減少。',mem:'誤差不能完全避免。'},
+ {t:'f',q:'1 毫升等於幾立方公分？（填數字）',a:['1','１'],s:'1',tip:'1 mL＝1 cm³。',mem:'1 mL＝1 cm³。'}
+ ]},
+{name:'物質的世界',
+ one:'物質有三態；溶液有溶質和溶劑；混合物可以用不同方法分開。',
+ pts:['物質三態：固體、液體、氣體。固體粒子排得緊、只在原位振動；氣體粒子距離遠、可自由移動。','物理變化：沒有產生新物質（例如融化、溶解）。化學變化：產生新物質（例如燃燒、生鏽）。','溶液＝溶質＋溶劑。例：食鹽水，食鹽是溶質，水是溶劑。','百分率濃度＝溶質質量 ÷ 溶液質量 × 100%。','混合物分離：過濾（不溶固體和液體）、蒸發（溶質從溶液）、蒸餾（沸點不同的液體）、層析（色素）。'],
+ mem:['濃度＝溶質÷溶液×100%（溶液＝溶質＋溶劑）。','泥沙用過濾，食鹽用蒸發，酒精用蒸餾。'],
+ qs:[
+ {q:'20 g 糖溶在 80 g 水裡，糖水的百分率濃度是多少？',o:['20%','25%','80%','16%'],tip:'溶液＝20＋80＝100 g；濃度＝20÷100×100%＝20%。分母是「溶液」，不是水。',mem:'分母是整杯溶液。'},
+ {q:'食鹽水中，溶質和溶劑分別是什麼？',o:['溶質是食鹽，溶劑是水','溶質是水，溶劑是食鹽','兩個都是溶質','兩個都是溶劑'],tip:'被溶解的叫溶質，用來溶解的叫溶劑。',mem:'被溶掉的是溶質。'},
+ {q:'要把泥沙和水分開，最適合用哪種方法？',o:['過濾','蒸餾','層析','蒸發'],tip:'不溶於水的固體和液體，用過濾紙隔開。',mem:'固體＋液體，不溶，過濾。'},
+ {q:'要從海水得到食鹽，最適合用哪種方法？',o:['蒸發','過濾','層析','磁鐵吸'],tip:'鹽溶在水裡，過濾濾不掉；把水蒸發掉，鹽就留下。',mem:'溶在裡面的固體，蒸發。'},
+ {q:'要把酒精和水分開，最適合用哪種方法？',o:['蒸餾','過濾','蒸發','傾析'],tip:'酒精和水沸點不同，加熱後先蒸出來的是沸點低的，再冷凝收集。',mem:'沸點不同的液體，蒸餾。'},
+ {q:'下列哪一個是化學變化？',o:['鐵生鏽','冰融化','糖溶在水裡','水蒸氣凝結'],tip:'鐵生鏽產生了新物質（鐵鏽）。其他三個只是狀態改變或溶解，沒有新物質。',mem:'有新物質＝化學變化。'},
+ {q:'關於氣體的粒子，哪一個說法正確？',o:['粒子距離遠，可以自由移動','粒子排得很緊，不會動','粒子只能在固定位置上振動','粒子會變成別的物質'],tip:'固體粒子緊、只振動；氣體粒子距離遠、自由移動。',mem:'固體緊，氣體鬆。'},
+ {q:'把糖水加熱，讓一部分水蒸發掉，糖水濃度會怎樣？',o:['變大','變小','不變','變成 0'],tip:'糖沒有少，水變少，溶液變少，所以濃度變大。',mem:'水少了，濃度變大。'},
+ {t:'f',q:'要分離墨水裡不同的色素，常用什麼方法？（填兩個字）',a:['層析'],s:'層析',tip:'不同色素在濾紙上跑的速度不同，會分開。',mem:'色素用層析。'}
+ ]},
+{name:'波動與聲音',
+ one:'波傳遞的是能量，不是物質。聲音是波，要有介質才能傳。',
+ pts:['波傳遞能量，介質只在原位附近振動，不會跟著跑。','橫波：振動方向和前進方向垂直（例如水波、繩波）。縱波：振動方向和前進方向平行（例如聲波）。','波速＝頻率×波長（v＝fλ）。','聲音需要介質，真空不能傳聲；一般聲速：固體＞液體＞氣體；空氣中約 340 m/s。','聲音三要素：音量（振幅）、音調（頻率）、音色（波形）。','人耳可聽頻率約 20～20000 Hz；超過 20000 Hz 是超聲波。','噪音的單位是分貝（dB）。'],
+ mem:['音量看振幅，音調看頻率，音色看波形。','v＝fλ。','回聲距離＝速率×時間÷2。'],
+ qs:[
+ {q:'聲音的「音調高低」主要和什麼有關？',o:['頻率','振幅','波形','速率'],tip:'頻率越高，音調越高。振幅管音量，波形管音色。',mem:'音調＝頻率。'},
+ {q:'聲音的「音量大小」主要和什麼有關？',o:['振幅','頻率','波長','溫度'],tip:'振幅越大，聲音越大聲。',mem:'音量＝振幅。'},
+ {q:'兩種不同的樂器彈同一個音，我們還是能分辨，是因為哪個不同？',o:['音色','音調','音量','波速'],tip:'音調、音量相同時，波形不同，聽起來的音色就不同。',mem:'分辨誰在發聲看音色。'},
+ {q:'頻率 50 Hz、波長 2 m 的波，波速是多少？',o:['100 m/s','25 m/s','52 m/s','48 m/s'],tip:'v＝f×λ＝50×2＝100。',mem:'波速＝頻率×波長。'},
+ {q:'為什麼在太空中（真空）聽不到聲音？',o:['聲音需要介質才能傳','太空太冷','太空太暗','太空聲音太小'],tip:'聲波要靠空氣、水或固體等介質傳；真空沒有介質。',mem:'聲音不能在真空傳。'},
+ {q:'看到閃電後 3 秒才聽到雷聲，聲速以 340 m/s 計，閃電約在多遠？',o:['約 1020 公尺','約 113 公尺','約 340 公尺','約 3 公尺'],tip:'距離＝速率×時間＝340×3＝1020。光速太快，看到閃電的時間可以不算。',mem:'距離＝速率×時間。'},
+ {q:'對著山谷喊話，2 秒後聽到回聲，聲速 340 m/s，山壁距離約多遠？',o:['340 公尺','680 公尺','170 公尺','1360 公尺'],tip:'聲音來回走了 340×2＝680 公尺，單程要除以 2＝340。',mem:'回聲要除以 2。'},
+ {q:'下列哪一種是縱波？',o:['聲波','繩子上下抖動的波','水面的波紋','拋出去的球'],tip:'聲波的振動方向和前進方向平行，是縱波。',mem:'聲波＝縱波。'},
+ {t:'f',q:'人耳可聽的頻率上限約是幾赫茲？（填數字，下限是 20）',a:['20000','2萬','兩萬','20,000'],s:'20000',tip:'約 20～20000 Hz，超過的叫超聲波。',mem:'20～20000 Hz。'}
+ ]},
+{name:'光、影像與顏色',
+ one:'光走直線，遇到鏡子會反射，進入水會折射；透鏡能讓光聚集或散開。',
+ pts:['光在同一種均勻介質中走直線，所以有影子。','反射定律：入射角＝反射角（角度從法線量起）。','平面鏡成像：正立、等大、左右相反的虛像，像距＝物距。','折射：光從空氣斜射入水，會偏向法線。','凸透鏡會聚光，凹透鏡會散光。','凸透鏡成像：物距大於 2 倍焦距＝倒立縮小實像（像相機）；小於焦距＝正立放大虛像（像放大鏡）。','白光經三稜鏡色散成紅橙黃綠藍靛紫，紫光偏折最大。光的三原色是紅、綠、藍。'],
+ mem:['入射角＝反射角。','平面鏡：正立等大左右反。','色散：紅偏折最小，紫最大。'],
+ qs:[
+ {q:'光線以 30° 的入射角照到平面鏡，反射角是多少？',o:['30°','60°','90°','0°'],tip:'反射定律：入射角＝反射角，都是從法線量起。',mem:'入射角＝反射角。'},
+ {q:'站在平面鏡前 3 公尺，你和鏡中的像相距多遠？',o:['6 公尺','3 公尺','1.5 公尺','9 公尺'],tip:'像距＝物距，你離鏡 3 m，像在鏡後 3 m，共 6 m。',mem:'像距等於物距。'},
+ {q:'平面鏡成像的性質，哪一項是正確的？',o:['正立、等大的虛像','倒立、縮小的實像','正立、放大的實像','倒立、等大的實像'],tip:'平面鏡的像是虛像，大小和你一樣，且左右相反。',mem:'平面鏡：正立等大虛像。'},
+ {q:'把筷子斜放進水裡，看起來像折斷，是什麼現象？',o:['折射','反射','色散','直進'],tip:'光從水中進入空氣，方向改變，叫折射。',mem:'水中看起來變形＝折射。'},
+ {q:'光從空氣斜射入水中，折射光會怎樣？',o:['偏向法線','遠離法線','沿原方向不變','反射回去'],tip:'從空氣進入水（較密的介質），光速變慢，會偏向法線。',mem:'空氣進水，偏向法線。'},
+ {q:'凸透鏡成像，物體在 2 倍焦距以外，會成什麼像？',o:['倒立縮小的實像','正立放大的虛像','倒立放大的實像','正立縮小的虛像'],tip:'相機就是這種。物體在焦距內才是放大鏡（正立放大虛像）。',mem:'遠處＝倒立縮小實像。'},
+ {q:'用放大鏡看字，字要放在哪裡？',o:['焦距以內','焦距外','2 倍焦距以外','任何地方'],tip:'物距小於焦距，成正立放大的虛像，就是放大鏡的用法。',mem:'放大鏡：物在焦距內。'},
+ {q:'白光經過三稜鏡後，偏折最大的是哪種顏色的光？',o:['紫光','紅光','綠光','黃光'],tip:'紅光偏折最小，紫光偏折最大，所以分成一條彩帶。',mem:'紅最小、紫最大。'},
+ {t:'f',q:'光的三原色是紅、綠和什麼色？（填一個字）',a:['藍'],s:'藍',tip:'紅、綠、藍三色光混合可得白光。',mem:'紅綠藍。'}
+ ]},
+{name:'溫度與熱',
+ one:'溫度是冷熱的程度，熱量是能量。熱會由高溫傳到低溫，傳法有三種。',
+ pts:['溫度計利用熱脹冷縮。攝氏：水結冰 0°C，水沸騰 100°C（一大氣壓）。','熱量單位：卡（cal）。1 卡＝讓 1 克的水升高 1°C 所需的熱。','熱量＝質量×比熱×溫度變化（H＝m×s×Δt）。水的比熱約 1 cal/g·°C，比很多物質大。','熱由高溫物體傳到低溫物體，直到溫度相同（熱平衡）。','熱的傳播：傳導（固體，例如金屬湯匙）、對流（液體、氣體流動）、輻射（不需介質，例如太陽）。'],
+ mem:['H＝m×s×Δt。','傳導固體，對流流體，輻射不用介質。','水的比熱大，溫度不容易改變。'],
+ qs:[
+ {q:'100 g 的水，溫度升高 10°C，需要吸收多少熱量？（水的比熱 1 cal/g·°C）',o:['1000 cal','100 cal','10 cal','110 cal'],tip:'H＝m×s×Δt＝100×1×10＝1000。',mem:'三個數字相乘。'},
+ {q:'太陽的熱可以傳到地球，主要是靠哪種方式？',o:['輻射','傳導','對流','蒸發'],tip:'太空是真空，沒有介質，只有輻射不需要介質。',mem:'真空傳熱＝輻射。'},
+ {q:'金屬湯匙放進熱湯裡，握柄也變燙，是哪種傳熱？',o:['傳導','對流','輻射','蒸發'],tip:'熱沿著固體一路傳過去，叫傳導。',mem:'固體傳熱＝傳導。'},
+ {q:'燒開水時，水會上下流動，是哪種傳熱？',o:['對流','傳導','輻射','蒸餾'],tip:'受熱的水變輕上升，冷水下沉，形成流動，叫對流。',mem:'液體、氣體流動＝對流。'},
+ {q:'100 g、20°C 的水，和 100 g、80°C 的水混合，不計熱散失，最後約幾度？',o:['50°C','100°C','60°C','40°C'],tip:'水量一樣，熱平衡後在中間：(20＋80)÷2＝50。',mem:'一樣多的水，取中間。'},
+ {q:'為什麼海邊白天比內陸涼、晚上比內陸暖？',o:['水的比熱大，溫度不容易改變','水比較輕','海水會流動','太陽照不到海'],tip:'水比熱大，吸收很多熱也升溫慢，放熱也降溫慢。',mem:'比熱大，溫度不容易變。'},
+ {q:'熱量的傳遞方向是？',o:['從高溫物體到低溫物體','從低溫物體到高溫物體','兩邊同時','沒有方向'],tip:'熱會自然地由高溫傳向低溫，直到溫度相同。',mem:'高溫傳到低溫。'},
+ {q:'溫度計能量出溫度，利用的是什麼原理？',o:['熱脹冷縮','熱縮冷脹','輻射','反射'],tip:'液體受熱膨脹、受冷收縮，刻度就會變。',mem:'熱脹冷縮。'},
+ {t:'f',q:'熱的三種傳播方式：傳導、對流，還有哪一種？（填兩個字）',a:['輻射'],s:'輻射',tip:'輻射不需要介質。',mem:'導、對、輻。'}
+ ]},
+{name:'物質的基本結構',
+ one:'物質由原子組成；原子有原子核和電子；元素依性質排在週期表。',
+ pts:['元素：只由一種原子組成，不能再分解（例如氧、鐵）。化合物：兩種以上元素結合，可以分解（例如水、二氧化碳）。','原子＝原子核（質子＋中子）＋電子。質子帶正電、電子帶負電、中子不帶電。原子整體不帶電。','原子序＝質子數。','週期表：橫列叫週期，直行叫族。同族元素性質相似。','科學史：道耳吞提出原子說，湯姆森發現電子，拉塞福發現原子核。','常見元素符號：氫 H、碳 C、氧 O、鈉 Na、氯 Cl、鐵 Fe、銅 Cu。','化學式：水 H₂O、二氧化碳 CO₂、氧氣 O₂。'],
+ mem:['質子正、電子負、中子不帶電。','原子序＝質子數。','同族（直行）性質像。'],
+ qs:[
+ {q:'下列哪一個是化合物？',o:['水','氧氣','鐵','氫氣'],tip:'水由氫和氧兩種元素結合而成，是化合物。氧氣、鐵、氫氣只含一種元素。',mem:'兩種以上元素＝化合物。'},
+ {q:'氧氣（O₂）屬於什麼？',o:['元素','化合物','混合物','溶液'],tip:'氧氣只由氧原子組成，是元素（雖然是兩個原子連成分子）。',mem:'一種原子＝元素。'},
+ {q:'質子帶什麼電？',o:['正電','負電','不帶電','有時正有時負'],tip:'質子正、電子負、中子不帶電。',mem:'質正，電負，中不帶。'},
+ {q:'原子序等於什麼？',o:['質子數','中子數','質子加中子','電子加中子'],tip:'原子序代表原子核裡有幾個質子。',mem:'原子序＝質子數。'},
+ {q:'週期表中，同一直行（同一族）的元素有什麼特色？',o:['性質相似','原子序相同','質量相同','顏色相同'],tip:'同族元素最外層電子數相似，所以性質相近。',mem:'直行是族，性質像。'},
+ {q:'原子核由什麼組成？',o:['質子和中子','質子和電子','中子和電子','只有質子'],tip:'電子在原子核外面繞著。',mem:'核＝質子＋中子。'},
+ {q:'哪位科學家發現原子裡有帶負電的電子？',o:['湯姆森','道耳吞','拉塞福','牛頓'],tip:'道耳吞提原子說，湯姆森發現電子，拉塞福發現原子核。',mem:'湯姆森→電子。'},
+ {q:'二氧化碳的化學式是 CO₂，表示一個分子裡有幾個原子？',o:['3 個（1 個碳、2 個氧）','2 個','1 個','4 個'],tip:'C 後面沒有數字就是 1 個，O₂ 是 2 個，共 3 個。',mem:'下標數字是個數。'},
+ {t:'f',q:'原子裡帶負電的粒子叫什麼？（填兩個字）',a:['電子'],s:'電子',tip:'電子在原子核外。',mem:'電子帶負電。'}
+ ]}
+];
+</script>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S=null;
+var best={};
+function loadBest(){try{best=JSON.parse(localStorage.getItem('s3best')||'{}')||{}}catch(e){best={}}}
+function saveBest(){try{localStorage.setItem('s3best',JSON.stringify(best))}catch(e){}}
+var log={};
+function loadLog(){try{log=JSON.parse(localStorage.getItem('s3log')||'{}')||{}}catch(e){log={}}}
+function saveLog(){try{localStorage.setItem('s3log',JSON.stringify(log))}catch(e){}}
+function qid(it){return it.ch+'|'+it.q.q}
+function rec(it,ok){var id=qid(it),r=log[id]||{n:0,w:0};r.n++;if(!ok)r.w++;r.last=ok?'ok':'bad';r.d=Date.now();log[id]=r;saveLog()}
+function fixLog(it){var r=log[qid(it)];if(r){r.last='ok';if(r.w>0)r.w--;saveLog()}}
+function wrongItems(){var r=[];allQs().forEach(function(it){var l=log[qid(it)];if(l&&l.last==='bad')r.push(it)});return r}
+function wcount(i){var n=0;wrongItems().forEach(function(it){if(it.ch===i)n++});return n?'待複習 '+n+' 題 · ':''}
+function updWb(){var n=wrongItems().length;$('wb').textContent='錯題本（'+n+' 題）';$('wb').disabled=!n;$('wl').disabled=!n}
+function renderWl(){var l=wrongItems(),h='';
+  if(!l.length){h='<p class="hint">目前沒有待複習的錯題。</p>'}
+  else{h='<ul class="miss">';l.forEach(function(it){var q=it.q,a=q.t==='f'?q.s:q.o[0],lg=log[qid(it)];
+    h+='<li><p class="qno">'+NL(it.ch)+'</p><p class="mq">'+esc(q.q)+'</p><p class="ma">正確答案：'+esc(a)+'</p><div class="blk"><b>怎麼想</b>'+esc(q.tip)+'</div><div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div><p class="note2">累積答錯 '+lg.w+' 次</p></li>'});h+='</ul>'}
+  $('wlBody').innerHTML=h;$('wlGo').hidden=!l.length}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function norm(s){return String(s).normalize('NFKC').replace(/[\s\u3000。，、．.]/g,'')}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+var views=['home','chap','play','end','wlp'];
+function show(v){views.forEach(function(x){$(x).hidden=(x!==v)});window.scrollTo(0,0)}
+
+function renderHome(){
+  var box=$('chs');box.innerHTML='';
+  CH.forEach(function(c,i){
+    var b=document.createElement('button');b.className='chc';b.type='button';
+    var bs=best[i];
+    if(bs!=null){b.classList.add('done')}
+    b.innerHTML='<span class="no">'+NL(i)+'</span><span class="nm">'+esc(c.name)+'</span><span class="bs">'+c.qs.length+' 題 · '+wcount(i)+(bs!=null?'最佳 <b>'+bs+'/'+c.qs.length+'</b>':'還沒玩過')+'</span>';
+    b.addEventListener('click',function(){openChap(i)});
+    box.appendChild(b);
+  });
+  $('mixBest').textContent=best.mix!=null?'混合挑戰最佳：'+best.mix+'/12':'';
+  updWb();
+}
+function openChap(i){
+  var c=CH[i];S={chap:i};
+  $('cNo').textContent=NL(i);
+  $('cName').textContent=c.name;
+  $('cOne').textContent=c.one;
+  $('cPts').innerHTML=c.pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+  $('cMem').innerHTML=c.mem.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+  $('cGo').textContent='開始練習（'+c.qs.length+' 題）';
+  show('chap');
+}
+function allQs(){var r=[];CH.forEach(function(c,i){c.qs.forEach(function(q){r.push({q:q,ch:i})})});return r}
+function startQuiz(items,mode,chap){
+  items.forEach(function(it){it.res=null;it.ord=null;it.hs=0});
+  S={items:items,i:0,ok:0,bad:0,missed:[],mode:mode,chap:chap,answered:false};
+  $('sOk').textContent='0';$('sBad').textContent='0';
+  show('play');renderQ();
+}
+function NL(i){return '第 '+['一','二','三','四','五','六','七','八','九','十'][i]+' 章'}
+function label(it){return NL(it.ch)}
+function renderQ(){
+  var it=S.items[S.i],q=it.q;S.answered=false;
+  $('pBar').style.width=(S.i/S.items.length*100)+'%';
+  $('qNo').textContent='第 '+(S.i+1)+' / '+S.items.length+' 題 · '+label(it)+(q.t==='f'?' · 填空':'');
+  $('qText').textContent=q.q;
+  $('fb').hidden=true;$('fb').innerHTML='';
+  $('nextBtn').hidden=true;$('prevBtn').hidden=(S.i===0);
+  var body=$('qBody');body.innerHTML='';
+  if(q.t==='f'){
+    var row=document.createElement('div');row.className='fillrow';
+    var inp=document.createElement('input');inp.type='text';inp.className='inp';inp.id='fin';inp.setAttribute('autocomplete','off');inp.setAttribute('aria-label','你的答案');inp.placeholder='輸入答案';
+    var go=document.createElement('button');go.type='button';go.className='btn';go.textContent='送出';
+    row.appendChild(inp);row.appendChild(go);body.appendChild(row);
+    var send=function(){if(S.answered)return;if(!inp.value.trim()){inp.focus();return}answerFill(it,inp,go)};
+    go.addEventListener('click',send);
+    inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();send()}});
+    inp.focus();
+  }else{
+    if(!it.ord)it.ord=shuffle(q.o.map(function(t,k){return k}));var opts=it.ord.map(function(k){return{t:q.o[k],ok:k===0}});
+    var wrap=document.createElement('div');wrap.className='opts';
+    opts.forEach(function(o){
+      var b=document.createElement('button');b.type='button';b.className='opt';b.textContent=o.t;b._ok=o.ok;
+      b.addEventListener('click',function(){answerMc(it,b,wrap)});
+      wrap.appendChild(b);
+    });
+    body.appendChild(wrap);
+  }
+  if(it.res)restore(it);
+}
+function restore(it){var q=it.q,r=it.res;S.answered=true;
+  if(q.t==='f'){var inp=$('fin');inp.value=r.pick;inp.disabled=true;inp.classList.add(r.ok?'ok':'bad');var g=inp.nextSibling;if(g)g.disabled=true;feedback(r.ok,q.s,q)}
+  else{Array.prototype.forEach.call($('qBody').firstChild.children,function(b){b.disabled=true;if(b._ok)b.classList.add('ok');else if(b.textContent===r.pick)b.classList.add('bad')});feedback(r.ok,q.o[0],q)}
+  afterAnswer()}
+function feedback(ok,ansText,q){
+  var h='<p class="verdict '+(ok?'ok':'bad')+'">'+(ok?'答對了':'答錯了，沒關係，看看怎麼想')+'</p>';
+  h+='<p class="ans">正確答案：'+esc(ansText)+'</p>';
+  h+='<div class="blk"><b>解題技巧</b>'+esc(q.tip)+'</div>';
+  h+='<div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div>';
+  if(q.trap){h+='<div class="blk t"><b>容易錯</b>'+esc(q.trap)+'</div>'}
+  var fb=$('fb');fb.innerHTML=h;fb.hidden=false;
+}
+function afterAnswer(){
+  var last=S.i===S.items.length-1;
+  var nb=$('nextBtn');nb.textContent=last?'看結果':'下一題';nb.hidden=false;nb.focus();
+}
+function mark(ok,it){
+  S.answered=true;
+  if(ok){S.ok++}else{S.bad++;S.missed.push(it)}
+  rec(it,ok);
+  $('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+}
+function answerMc(it,btn,wrap){
+  if(S.answered)return;
+  var ok=!!btn._ok;
+  Array.prototype.forEach.call(wrap.children,function(b){
+    b.disabled=true;
+    if(b._ok)b.classList.add('ok');
+    else if(b===btn)b.classList.add('bad');
+  });
+  it.res={ok:ok,pick:btn.textContent};
+  mark(ok,it);
+  feedback(ok,it.q.o[0],it.q);
+  afterAnswer();
+}
+function answerFill(it,inp,go){
+  var v=norm(inp.value);
+  var ok=it.q.a.some(function(a){return norm(a)===v});
+  inp.disabled=true;go.disabled=true;
+  inp.classList.add(ok?'ok':'bad');
+  it.res={ok:ok,pick:inp.value};
+  mark(ok,it);
+  feedback(ok,it.q.s,it.q);
+  if(!ok){
+    var fix=document.createElement('button');fix.type='button';fix.className='btn ghost';fix.textContent='我的答案意思一樣，算我對';
+    fix.addEventListener('click',function(){
+      if(S.bad>0){S.bad--;S.ok++;if(it.res)it.res.ok=true;fixLog(it);var k=S.missed.indexOf(it);if(k>=0)S.missed.splice(k,1)}
+      $('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+      fix.disabled=true;fix.textContent='已改成答對';
+      var vd=document.querySelector('#fb .verdict');if(vd){vd.className='verdict ok';vd.textContent='答對了（你自己判斷）'}
+      inp.classList.remove('bad');inp.classList.add('ok');
+    });
+    $('fb').appendChild(fix);
+  }
+  afterAnswer();
+}
+function next(){
+  if(!S.answered)return;
+  if(S.i===S.items.length-1){finish();return}
+  S.i++;renderQ();
+}
+function finish(){
+  var n=S.items.length;
+  $('pBar').style.width='100%';
+  var retry=S.mode==='wrong';
+  $('eTitle').textContent=retry?'錯題練習完成':(S.mode==='mix'?'混合挑戰完成':NL(S.chap)+'完成');
+  $('eScore').textContent=S.ok+'/'+n;
+  var r=S.ok/n,msg;
+  if(r>=0.9)msg='很熟了。可以換下一章，或做混合挑戰。';
+  else if(r>=0.6)msg='不錯。把下面錯的題看一遍，再玩一次會更穩。';
+  else msg='先回去看這章的重點和口訣，再玩一次。';
+  $('eMsg').textContent=msg;
+  if(!retry){
+    var key=S.mode==='mix'?'mix':S.chap;
+    if(best[key]==null||S.ok>best[key]){best[key]=S.ok;saveBest()}
+  }
+  var m=$('eMiss');
+  if(S.missed.length){
+    var h='<h3>這次錯的題</h3><ul class="miss">';
+    S.missed.forEach(function(it){
+      var q=it.q,a=q.t==='f'?q.s:q.o[0];
+      h+='<li><p class="mq">'+esc(q.q)+'</p><p class="ma">正確答案：'+esc(a)+'</p><div class="blk"><b>解題技巧</b>'+esc(q.tip)+'</div><div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div></li>';
+    });
+    h+='</ul>';m.innerHTML=h;
+  }else{m.innerHTML=''}
+  $('eWrong').hidden=!S.missed.length;
+  S.final={items:S.items,mode:S.mode,chap:S.chap,missed:S.missed.slice()};
+  show('end');
+}
+function chapItems(i){return shuffle(CH[i].qs.map(function(q){return{q:q,ch:i}}))}
+$('cGo').addEventListener('click',function(){startQuiz(chapItems(S.chap),'chap',S.chap)});
+$('cBack').addEventListener('click',function(){renderHome();show('home')});
+$('mix').addEventListener('click',function(){startQuiz(shuffle(allQs()).slice(0,12),'mix',null)});
+$('nextBtn').addEventListener('click',next);
+$('eHome').addEventListener('click',function(){renderHome();show('home')});
+$('eAgain').addEventListener('click',function(){
+  var f=S.final;
+  if(f.mode==='mix')startQuiz(shuffle(allQs()).slice(0,12),'mix',null);
+  else if(f.mode==='wrong'&&f.items.length){startQuiz(shuffle(f.items),'wrong',f.chap)}
+  else startQuiz(chapItems(f.chap),'chap',f.chap);
+});
+$('eWrong').addEventListener('click',function(){
+  var f=S.final;
+  startQuiz(shuffle(f.missed),'wrong',f.chap);
+});
+$('prevBtn').addEventListener('click',function(){if(S.i>0){S.i--;renderQ()}});
+$('quitBtn').addEventListener('click',function(){renderHome();show('home')});
+$('wb').addEventListener('click',function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),'wrong',null)});
+$('wl').addEventListener('click',function(){renderWl();show('wlp')});
+$('wlGo').addEventListener('click',function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),'wrong',null)});
+$('wlBack').addEventListener('click',function(){renderHome();show('home')});
+$('wlClr').addEventListener('click',function(){if(confirm('確定要清除全部答題紀錄嗎？清掉就找不回來。')){log={};saveLog();best={};saveBest();renderWl();renderHome()}});
+loadBest();loadLog();renderHome();show('home');
+})();
+</script>
+</body>
+</html>

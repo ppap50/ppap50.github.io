@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國二上地理 章節闖關</title>
+<meta name="claude:search" content="國中二年級上學期地理（翰林版）按章節練習。共六章：中國的自然環境、人口、產業與經濟、全球關聯、東北亞的環境與文化、東北亞的經濟。每題都有解題技巧和記憶方法。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+/* 設計：靛墨藍灰紙面，朝代時間軸當作視覺主線，答對用玉綠，答錯用磚橙 */
+:root{
+  --paper:#e9edf0;--card:#f8fafb;--ink:#1c2733;--mute:#58677a;--line:#c5ced8;
+  --indigo:#2c4a7a;--on:#ffffff;--ok:#1f7a5c;--okbg:#d8efe6;--bad:#a8431f;--badbg:#f6e0d6;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 var(--sans)}
+button,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+h1{font:900 clamp(28px,7vw,42px)/1.2 var(--serif);margin:8px 0 4px;letter-spacing:.04em}
+.sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+.ribbon{display:flex;align-items:center;overflow-x:auto;padding:14px 4px 10px;margin:0 0 18px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.ribbon span{position:relative;flex:0 0 auto;padding:0 12px;font:600 15px var(--serif);white-space:nowrap}
+.ribbon span::after{content:"";position:absolute;right:-1px;top:50%;width:2px;height:12px;margin-top:-6px;background:var(--line)}
+.ribbon span:last-child::after{display:none}
+.ribbon .on{color:var(--indigo)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px}
+.panel[hidden]{display:none}
+h2{font:900 24px/1.3 var(--serif);margin:0 0 4px}
+h3{font:600 15px var(--serif);color:var(--mute);letter-spacing:.1em;margin:18px 0 6px}
+.hint{color:var(--mute);margin:0 0 16px;font-size:15px}
+.btn{padding:10px 20px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--indigo)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn:focus-visible,.opt:focus-visible,.chc:focus-visible,.inp:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 4px}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:12px 0 4px}
+.chc{text-align:left;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--paper);cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.chc:hover{border-color:var(--indigo)}
+.chc .no{font:700 13px var(--serif);color:var(--mute);letter-spacing:.1em}
+.chc .nm{font:600 18px/1.4 var(--serif)}
+.chc .bs{font-size:14px;color:var(--mute)}
+.chc .bs b{color:var(--ink)}
+.chc.done{border-color:var(--ok)}
+.one{font:600 19px/1.6 var(--serif);margin:6px 0 4px;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper)}
+.pl{margin:0;padding-left:1.2em}
+.pl li{margin:4px 0}
+.mm{margin:0;padding-left:1.2em;color:var(--ok);font-weight:500}
+.mm li{margin:4px 0}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:0 0 12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--indigo);transition:width .3s}
+.qno{font:600 14px var(--serif);color:var(--mute);letter-spacing:.08em}
+.q{font:600 20px/1.6 var(--serif);margin:4px 0 14px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{text-align:left;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--indigo)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.fillrow{display:flex;gap:8px;flex-wrap:wrap}
+.inp{flex:1 1 180px;min-width:0;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);font-size:18px}
+.inp.ok{border-color:var(--ok);background:var(--okbg)}
+.inp.bad{border-color:var(--bad);background:var(--badbg)}
+.fb{margin:14px 0 0}
+.fb[hidden]{display:none}
+.verdict{font:900 20px var(--serif);margin:0 0 4px}
+.verdict.ok{color:var(--ok)}
+.verdict.bad{color:var(--bad)}
+.ans{margin:0 0 10px;font-weight:700}
+.blk{margin:8px 0 0;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper);font-size:16px}
+.blk b{display:block;font:600 13px var(--serif);letter-spacing:.12em;color:var(--mute);margin-bottom:2px}
+.blk.m{border-left-color:var(--ok)}
+.blk.t{border-left-color:var(--bad)}
+.score{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.score li{padding:2px 10px;border:1px solid var(--line);border-radius:99px}
+.end{text-align:center;padding:6px 0 0}
+.end .big{font:900 52px var(--serif);color:var(--indigo);margin:0}
+.miss{text-align:left;margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.miss li{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.miss .mq{font-weight:700;margin:0 0 4px}
+.miss .ma{color:var(--ok);font-weight:700;margin:0 0 4px}
+.note{margin:18px 0 0;font-size:13.5px;color:var(--mute)}
+@media (max-width:520px){.panel{padding:16px 14px}}
+
+.wl{margin:0;padding:0}
+.note2{margin:6px 0 0;font-size:13.5px;color:var(--mute)}
+.btn.sm{padding:8px 14px;font-size:15px}
+.actions .grow{flex:1}
+</style>
+
+<main class="wrap">
+  <h1>國二上地理 章節闖關</h1>
+  <p class="sub">翰林版 八年級上學期，六章各自練習。題目是依常考重點原創的，不是歷年原題。</p>
+
+  <section class="panel" id="home">
+    <h2>選一章開始</h2>
+    <p class="hint">先點章節看重點，再開始練習。答對答錯都會告訴你怎麼想、怎麼記。</p>
+    <div class="chs" id="chs"></div>
+    <div class="actions"><button class="btn" id="wb" disabled>錯題本</button><button class="btn ghost" id="wl" disabled>看錯題清單</button><button class="btn ghost" id="mix">全章混合挑戰（隨機 12 題）</button></div>
+    <p class="note" id="mixBest"></p>
+  </section>
+
+  <section class="panel" id="chap" hidden>
+    <p class="qno" id="cNo"></p>
+    <h2 id="cName"></h2>
+    <p class="one" id="cOne"></p>
+    <h3>重點</h3>
+    <ul class="pl" id="cPts"></ul>
+    <h3>口訣</h3>
+    <ul class="mm" id="cMem"></ul>
+    <div class="actions">
+      <button class="btn" id="cGo">開始練習</button>
+      <button class="btn ghost" id="cBack">回章節列表</button>
+    </div>
+  </section>
+
+  <section class="panel" id="play" hidden>
+    <ul class="score" aria-label="戰績">
+      <li>答對 <b id="sOk">0</b></li>
+      <li>答錯 <b id="sBad">0</b></li>
+    </ul>
+    <div class="bar" aria-hidden="true"><i id="pBar" style="width:0%"></i></div>
+    <p class="qno" id="qNo"></p>
+    <p class="q" id="qText"></p>
+    <div id="qBody"></div>
+    <div class="fb" id="fb" hidden aria-live="polite"></div>
+    <div class="actions"><button class="btn ghost" id="prevBtn" hidden>上一題</button><button class="btn" id="nextBtn" hidden>下一題</button><button class="btn ghost sm" id="quitBtn">回首頁</button></div>
+  </section>
+
+  <section class="panel" id="wlp" hidden>
+    <h2>錯題清單</h2>
+    <p class="hint">這裡是你答錯、還沒答對過的題。再答對一次，就會從清單拿掉。紀錄存在這個瀏覽器裡。</p>
+    <div id="wlBody"></div>
+    <div class="actions"><button class="btn" id="wlGo">練習這些錯題</button><button class="btn ghost" id="wlBack">回首頁</button><button class="btn ghost sm" id="wlClr">清除全部紀錄</button></div>
+  </section>
+
+  <section class="panel" id="end" hidden>
+    <div class="end">
+      <h2 id="eTitle">完成</h2>
+      <p class="big" id="eScore">0/0</p>
+      <p class="hint" id="eMsg"></p>
+    </div>
+    <div id="eMiss"></div>
+    <div class="actions" style="justify-content:center">
+      <button class="btn" id="eWrong" hidden>只練錯的題</button>
+      <button class="btn ghost" id="eAgain">再玩一次</button>
+      <button class="btn ghost" id="eHome">回章節列表</button>
+    </div>
+  </section>
+</main>
+
+<script>
+/* 題庫：選擇題 o 的第一個選項是正確答案（顯示時會打亂）；填空題 t:'f'，a 是可接受的答案 */
+var CH=[
+{name:'中國的自然環境',
+ one:'地勢西高東低，所以河流往東流；夏天海風帶雨，冬天陸風冷乾；全國分成三大氣候區。',
+ pts:['地勢像三級階梯：第一階梯是青藏高原（4000 公尺以上），第二階梯是高原和盆地（約 1000～2000 公尺），第三階梯是平原和丘陵（500 公尺以下）。','三大平原：東北平原、華北平原、長江中下游平原。三大高原：內蒙古高原、黃土高原、雲貴高原。','季風：夏天風從海吹向陸，暖濕多雨；冬天風從陸吹向海，冷乾。','三大氣候區：東邊季風氣候區、西北乾燥氣候區、青藏高原高地氣候區。','秦嶺—淮河線是南北分界：1 月 0 度C、年降水約 800 毫米，北邊旱田種麥，南邊水田種稻。'],
+ mem:['階梯口訣：高中低（青藏高原、高原盆地、平原）。','東季西乾青高：東邊季風、西北乾燥、青藏高地。','零、八百、麥、稻：秦嶺淮河線。'],
+ qs:[
+ {q:'中國的地勢是「西高東低」，所以黃河、長江大多往哪個方向流？',o:['往東流入海','往西流入沙漠','往北流入北極','往南流入印度洋'],
+  tip:'水往低處流。西邊高、東邊低，水就往東邊流，最後入海。',mem:'西高東低，河流往東。'},
+ {q:'中國地勢的第一階梯是什麼？',o:['青藏高原','華北平原','四川盆地','黃土高原'],
+  tip:'第一階梯是最高的一階，平均海拔在 4000 公尺以上，就是青藏高原。',mem:'高中低：第一階梯（高）＝青藏高原。',trap:'黃土高原在第二階梯，不是第一階梯。'},
+ {q:'下列哪一個地形位在第三階梯？',o:['華北平原','塔里木盆地','黃土高原','青藏高原'],
+  tip:'第三階梯是最低的一階，主要是平原和丘陵。四個選項只有華北平原是平原。',mem:'第三階梯＝三大平原＋東南丘陵。'},
+ {q:'下列哪一項是秦嶺—淮河線的特徵？',o:['大致是年降水量約 800 毫米的分界','線的北邊冬天不會結冰','線的南邊主要種小麥','線的東邊就是沙漠'],
+  tip:'秦淮線北邊 1 月在 0 度C 以下，冬天河會結冰；南邊在 0 度以上。南邊種水稻，北邊種小麥。只有第一個選項對。',mem:'零、八百、麥、稻。',trap:'南稻北麥，不要記反。'},
+ {q:'夏季風帶來暖暖濕濕的空氣，所以中國東邊夏天多雨。夏季風是從哪裡吹向哪裡？',o:['從海洋吹向陸地','從陸地吹向海洋','從南極吹向北極','只在高原上吹'],
+  tip:'夏天陸地比海熱，陸地氣壓低，海上的風就吹向陸地，帶來水氣。',mem:'夏季風：海 → 陸，暖濕。冬季風：陸 → 海，冷乾。'},
+ {q:'中國西北雨很少，主要原因是什麼？',o:['離海很遠，海上的濕空氣到不了','靠近赤道，太陽太大','冬天沒有風','全年都被大雪蓋住'],
+  tip:'雨需要水氣，水氣從海上來。離海越遠，雨越少。',mem:'乾燥區＝離海遠、雨少，多沙漠和草原。'},
+ {t:'f',q:'青藏高原因為海拔很高、氣溫低，屬於哪一種氣候區？（填「○○氣候區」前面兩個字）',a:['高地','高地氣候','高地氣候區'],s:'高地',
+  tip:'氣候用高度來決定的，叫高地氣候。越高越冷。',mem:'東季西乾青高：青藏高原＝高地。'},
+ {q:'秦嶺—淮河線的兩邊，農業有什麼不同？',o:['北邊多旱田種小麥，南邊多水田種水稻','北邊多水田，南邊多旱田','兩邊都只種水稻','兩邊都只放牧'],
+  tip:'南方雨多、溫暖，適合水稻；北方雨少，適合小麥。',mem:'北麥南稻。北方人多吃麵，南方人多吃飯。'},
+ {q:'黃土高原上的黃土又鬆又厚，下大雨時容易發生什麼事？',o:['泥沙被沖走，流進黃河','土變成很硬的石頭','產生很多沙漠','形成很深的海'],
+  tip:'土鬆就容易被水沖走，泥沙流進黃河，所以黃河水很黃。',mem:'黃土鬆 → 流失 → 黃河泥沙多。'}
+ ]},
+{name:'中國的人口',
+ one:'人多住在雨水夠、平原多的東南邊；一胎化讓孩子變少、老人變多。',
+ pts:['胡煥庸線：從黑河畫到騰衝。東南側約 43% 面積、94% 人口；西北側約 57% 面積、6% 人口。','農牧分界：大約以 400 毫米降水為界，東南多種田，西北多放牧。','人口西北少，因為高原、沙漠，又乾又冷，種田不容易。','文化重心南移：北方戰亂，人和技術往南搬，南方慢慢發達。','一胎化：1979 年開始，2015 年底放寬，2016 年二孩，2021 年三孩。','一胎化帶來少子化、性別比失衡、人口老化。','環境負載力：一個地方的資源，最多能養活的人口。'],
+ mem:['九四六，五七四三。','四百毫米分農牧。','七九一孩，一六二孩，二一三孩。'],
+ qs:[
+ {q:'胡煥庸線是從哪裡畫到哪裡？',o:['黑河到騰衝','北京到上海','烏魯木齊到拉薩','哈爾濱到廣州'],
+  tip:'這條線是從東北的黑河，直直畫到西南的騰衝。',mem:'黑河—騰衝，東北到西南。'},
+ {q:'胡煥庸線的東南側，大約有多少比例的人口？',o:['約 94%','約 50%','約 20%','約 6%'],
+  tip:'東南側面積只占約 43%，卻住了大多數人，約 94%。西北側才是 6%。',mem:'九四六：東南 94、西北 6。',trap:'94 和 6 不要記反。'},
+ {q:'中國西北人口比較少，主要原因是什麼？',o:['多高原、沙漠，又乾又冷','太靠近海邊','雨水太多','都是平原，不能種田'],
+  tip:'人要有水和糧食。西北缺水又冷，人就少。',mem:'人口少＝乾、冷、不好種田。'},
+ {q:'一般用年降水量約多少毫米，來分農耕區和畜牧區？',o:['約 400 毫米','約 100 毫米','約 2000 毫米','約 5000 毫米'],
+  tip:'雨量夠才能種田。分界的雨量大約是 400 毫米。',mem:'四百毫米分農牧。多雨種田、少雨放牧。'},
+ {q:'歷史上，為什麼人口和經濟的重心慢慢往南移？',o:['北方常有戰亂，人和技術往南搬','南方變得比北方冷','北方不再有平原','南方沒有水'],
+  tip:'人會往安全的地方搬。北方戰亂，人帶著技術往南，南方就慢慢發達。',mem:'戰亂 → 南遷 → 南方開發。'},
+ {q:'中國的一胎化（一孩政策）是從哪一年開始的？',o:['1979 年','1949 年','1992 年','2016 年'],
+  tip:'1979 年開始，到 2015 年。2016 年才開始二孩。',mem:'七九一孩。'},
+ {t:'f',q:'2016 年起，政府改成一對夫妻可以生幾個孩子？（填數字的中文，例如「三」）',a:['二','兩','2','二孩','兩個','二個'],s:'二',
+  tip:'2016 是二孩；2021 年才放寬成三孩。',mem:'一六二孩，二一三孩。'},
+ {q:'下列哪一項「不是」一胎化帶來的問題？',o:['孩子變得越來越多','少子化','性別比失衡','人口老化'],
+  tip:'「不是」題。一胎化是為了控制人口，結果是孩子變少，所以「孩子越來越多」不對。',mem:'少子化、性別比失衡、老化。'},
+ {q:'「環境負載力」的意思是什麼？',o:['一個地方的資源最多能養活多少人','一個地方的大樓有多高','一個地方有多少條河','一個地方一年下多少雨'],
+  tip:'負載是「承受」。環境能承受、養活的人口有上限。',mem:'人超過負載力，水和糧食就不夠。'}
+ ]},
+{name:'中國的產業與經濟',
+ one:'改革開放先從沿海開始，再往內陸擴大；農業要轉型，城市越變越大。',
+ pts:['改革開放：1978 年開始，對內改革、對外開放。','經濟特區：1980 年深圳、珠海、汕頭、廈門；1988 年海南。吸引外資和技術。','四大經濟區：東部、中部、西部、東北。東部沿海最早發展。','西部大開發：修鐵路公路，縮小和東部的差距。東北是老工業基地，需要轉型。','農業轉型：從小農自己吃，變成機械化、規模化、賣給市場。','都市化：農民進城打工（農民工），城市變大，也有塞車、污染、房價等問題。'],
+ mem:['深珠汕廈，後加海南。','東中西，加東北。','農業轉型：機械、規模、賣市場。'],
+ qs:[
+ {q:'中國的「改革開放」是從哪一年開始的？',o:['1978 年','1949 年','1992 年','2013 年'],
+  tip:'1978 年底，決定「對內改革、對外開放」。2013 年是一帶一路。',mem:'七八改革開放。'},
+ {q:'下列哪一個「不是」1980 年最早設立的經濟特區？',o:['上海','深圳','珠海','廈門'],
+  tip:'1980 年的四個：深圳、珠海、汕頭、廈門。上海不在其中。',mem:'深珠汕廈。',trap:'上海是大城市，但不是最早的特區。'},
+ {q:'設立經濟特區的主要目的是什麼？',o:['吸引外國公司來投資和帶來技術','讓人民都搬去海邊','禁止出口','只賣東西給本地人'],
+  tip:'特區用優惠政策吸引外資，工廠一多，經濟就起來。',mem:'特區＝特別優惠，招商引資。'},
+ {q:'中國四大經濟區中，哪一區位在沿海，最早發展起來？',o:['東部','中部','西部','東北'],
+  tip:'沿海交通方便，有港口，所以東部最早。',mem:'東部＝沿海、最早富。'},
+ {q:'東北過去是重工業基地，後來為什麼需要「振興」？',o:['舊工廠老化，需要轉型','因為沒有土地','因為都沒有人','因為全部變成沙漠'],
+  tip:'老工業基地用了很久，設備舊，要轉型更新。',mem:'東北＝老工業基地＋糧倉。'},
+ {q:'「西部大開發」的主要目的是什麼？',o:['縮小西部和東部的發展差距','讓東部的工廠都關掉','把人都搬到沙漠','不再發展農業'],
+  tip:'西部發展比較慢，政府修路、開發資源來追上。',mem:'西部＝地大人少，政策補強。'},
+ {q:'下列哪一項最能代表「農業轉型」？',o:['從一家一小塊田，變成機械化、規模化','全部改成放牧','全部不種田','只靠人力和牛耕'],
+  tip:'轉型就是改變。現代農業講求機械、規模和市場。',mem:'轉型＝機械、規模、賣市場。'},
+ {t:'f',q:'離開農村，到城市工作的農民，常被稱為什麼？（填三個字）',a:['農民工'],s:'農民工',
+  tip:'農民變成工人，就叫農民工。',mem:'農民＋工人＝農民工。'},
+ {q:'都市化讓城市變大，可能帶來下列哪一種問題？',o:['塞車、空氣污染、房價變高','地變得比較小','雨完全不下了','河流往西流'],
+  tip:'人太多太集中，交通、空氣、住房都會有壓力。',mem:'都市化＝進城＋城市問題。'}
+ ]},
+{name:'中國的經濟發展與全球關聯',
+ one:'先當「世界工廠」，賺錢後人民買得起，變成「世界市場」，也開始到國外投資。',
+ pts:['世界工廠：外資進來、勞力多、工資低，做出來的東西賣到世界各地。','世界市場：人口多、收入變高，成為很大的消費市場。','對外投資：中國公司到國外設廠、買公司、蓋港口。','一帶一路：2013 年提出。一帶＝陸上絲綢之路經濟帶，一路＝21 世紀海上絲綢之路。','2013 年 9 月在哈薩克提出一帶，10 月在印尼提出一路。','經濟發展也帶來環境問題，要平衡發展和保護環境。'],
+ mem:['工廠 → 市場。','九月哈，十月印。','一帶陸、一路海。'],
+ qs:[
+ {q:'中國被稱為「世界工廠」，主要是因為什麼？',o:['勞力多、工資低，有大量外資來設廠，產品賣到世界','因為沒有人住在城市','因為只種稻米','因為不跟外國往來'],
+  tip:'世界工廠是「幫全世界做東西」。條件是便宜的勞力加外資。',mem:'世界工廠＝人力便宜＋出口。'},
+ {q:'中國後來也被稱為「世界市場」，主要是因為什麼？',o:['人口多、收入變高，買東西的力量變大','因為只賣不買','因為人口越來越少','因為工廠都關了'],
+  tip:'市場就是「買東西的人」。人多又買得起，就是大市場。',mem:'從做東西，到買東西。'},
+ {q:'「一帶一路」中的「一帶」，是指哪一條路線？',o:['陸上的絲綢之路經濟帶','海上的絲綢之路','南北大運河','長江航道'],
+  tip:'帶＝一長條陸地，路＝海上航路。',mem:'一帶陸，一路海。',trap:'「帶」和「路」很容易記反。'},
+ {q:'「21 世紀海上絲綢之路」是從哪裡經過？',o:['從中國沿海經南海、印度洋到非洲和歐洲','從北京經蒙古到俄羅斯','從青藏高原到印度','從東北到日本海'],
+  tip:'海上絲路是走海，所以要經過海洋和港口。',mem:'一路：海上，東南亞、印度洋、非洲、歐洲。'},
+ {q:'2013 年 9 月，在哪個國家提出了「絲綢之路經濟帶」？',o:['哈薩克','印尼','日本','南韓'],
+  tip:'陸路（一帶）在中亞的哈薩克提出，海路（一路）在東南亞的印尼提出。',mem:'九月哈，十月印。'},
+ {t:'f',q:'「一帶一路」是哪一年提出的？（填數字）',a:['2013','2013年','二〇一三'],s:'2013',
+  tip:'2013 年，同年 9 月和 10 月先後提出。',mem:'一帶一路 2013。'},
+ {q:'中國公司到國外設工廠、蓋港口，這屬於什麼？',o:['對外投資','進口','關稅','移民'],
+  tip:'把錢投到國外，叫對外投資。',mem:'一帶一路常包含港口、鐵路等投資。'},
+ {q:'經濟快速發展，常常帶來下列哪一種環境問題？',o:['空氣和水的污染','沙漠變森林','河流變乾淨','地震變少'],
+  tip:'工廠多、用煤和石油多，就會有污染。',mem:'經濟↑環境↓，要平衡。'},
+ {q:'下列哪一組變化順序最合理？',o:['世界工廠 → 世界市場 → 對外投資','世界市場 → 世界工廠 → 沒有貿易','對外投資 → 世界工廠 → 沒有工廠','世界工廠 → 沒有出口 → 世界市場'],
+  tip:'先靠便宜勞力做出口，賺錢後人民變富，再往外投資。',mem:'工廠 → 市場 → 投資。'}
+ ]},
+{name:'東北亞的自然環境與文化',
+ one:'日本是長長的島國，地震多；朝鮮半島連著大陸，冬天冷；兩地都受漢文化影響。',
+ pts:['日本四大島：北海道、本州、四國、九州。本州最大，人最多。','日本位在環太平洋火山帶，周圍有四塊板塊擠壓，所以地震、火山多。','日本四面環海，南北很長，比較溫和多雨；北海道冬天冷，雪大。','朝鮮半島連著大陸，冬天比日本冷，夏天熱。','南北韓：北韓山多田少，南韓西南有平原，稻作多。分界約在北緯 38 度附近。','日本和朝鮮半島都受漢文化影響：漢字、儒家、佛教。'],
+ mem:['北、本、四、九。','四板塊＋環太平洋。','南稻北山。'],
+ qs:[
+ {q:'日本四大島中，面積最大、人口最多的是哪一個？',o:['本州','北海道','四國','九州'],
+  tip:'東京、大阪都在本州，本州最大。',mem:'北、本、四、九，本州最大。',trap:'北海道看起來大，但沒有本州大。'},
+ {q:'日本為什麼地震特別多？',o:['位在板塊交界，又在環太平洋火山帶上','因為離赤道太近','因為沒有山','因為雨太多'],
+  tip:'地震來自板塊擠壓。日本周圍有好幾塊板塊交界，所以地震多。',mem:'板塊擠壓＝地震、火山、海嘯。'},
+ {t:'f',q:'日本位在環太平洋什麼帶上？（填兩個字，例如「地震」或「火山」都可以）',a:['火山','火山帶','地震','地震帶','火山地震帶','火山地震'],s:'火山',
+  tip:'環太平洋火山帶，也是地震很多的地方，又叫「火環」。',mem:'環太平洋＝火山、地震帶。'},
+ {q:'日本四面環海，所以氣候和同緯度的大陸比起來有什麼特色？',o:['比較溫和、雨水較多','特別乾燥','特別寒冷','完全不下雨'],
+  tip:'海洋的水不容易變熱或變冷，所以靠海的氣候比較溫和，水氣也多。',mem:'靠海＝溫和多雨。'},
+ {q:'朝鮮半島的冬天，通常比日本太平洋沿岸冷，主要原因是什麼？',o:['靠近大陸，冬季風從大陸吹來','靠近赤道','沒有海','太陽不會照到'],
+  tip:'冬天風從冷的大陸吹向海，越靠近大陸越冷。',mem:'靠大陸＝冬冷夏熱，溫差大。'},
+ {q:'南北韓的農業條件不同，下列哪一項正確？',o:['北韓山多，可以種田的地比較少','北韓平原比南韓多很多','南韓沒有雨','兩邊的地形完全一樣'],
+  tip:'北韓山地多，耕地比例小，常常糧食不夠；南韓西南有平原，適合種稻。',mem:'南稻北山。'},
+ {q:'日本和朝鮮半島的文化有哪些共同的來源？',o:['漢字、儒家、佛教等漢文化','阿拉伯文化','美洲原住民文化','非洲文化'],
+  tip:'兩地很早就和中國往來，學了漢字、儒家和佛教。',mem:'漢字、儒家、佛教。'},
+ {q:'日本最北的島是哪一個？冬天很冷、雪很大。',o:['北海道','九州','四國','本州'],
+  tip:'北海道在最北，所以最冷。九州在西南。',mem:'北海道＝最北、最冷。'},
+ {q:'南北韓之間的分界，大約在北緯多少度附近？',o:['38 度','10 度','60 度','0 度'],
+  tip:'朝鮮半島戰後以接近北緯 38 度的線分成南北。',mem:'三八線。'}
+ ]},
+{name:'東北亞的經濟發展與挑戰',
+ one:'日本靠加工出口、南韓靠財閥出口、北韓走計畫經濟；三地走了不同的路。',
+ pts:['日本資源少，進口原料、加工後出口，汽車、電子、機械有名。','日本 1990 年泡沫經濟破滅，之後有很長的不景氣（失落的二十年）；現在少子高齡。','日本的觀光和動漫、美食等文化產業也很重要。','南韓 1960 年代起，政府訂五年計畫，靠出口和大財閥發展，叫「漢江奇蹟」。','1997 年南韓發生外匯危機，向 IMF 求助後重整。','北韓是計畫經濟，重工業和軍事為主，輕工業和農業被忽略，糧食常不夠。','主要都市：日本東京、大阪、札幌；南韓首爾、釜山；北韓平壤。'],
+ mem:['日加工，韓財閥，北重軍。','南韓＝漢江奇蹟。','日本＝失落的二十年。'],
+ qs:[
+ {q:'日本自己的資源很少，主要靠什麼方式賺錢？',o:['進口原料，加工後出口','把原料全部賣掉','只靠種稻米','只靠放牧'],
+  tip:'資源少，就買原料回來加工，做成汽車、電子再賣出去。',mem:'日本：加工出口。'},
+ {q:'日本在 1990 年左右，房地產和股市泡沫破滅，之後出現什麼狀況？',o:['很長一段時間經濟不景氣','經濟突然變成全世界第一','人口大量增加','所有工廠搬到北海道'],
+  tip:'泡沫破了，價格大跌，經濟長期不好，被叫做「失落的二十年」。',mem:'日本：泡沫破 → 失落的二十年。'},
+ {q:'日本現在面臨的人口問題是什麼？',o:['少子高齡化','人口太年輕','人口爆炸','男女一樣多所以沒問題'],
+  tip:'生的孩子少，老人又越來越多，叫少子高齡化。',mem:'少子＋高齡。'},
+ {q:'南韓從 1960 年代開始快速成長，被稱為什麼？',o:['漢江奇蹟','尼羅河奇蹟','泡沫經濟','文化大革命'],
+  tip:'南韓首都首爾旁邊有漢江，快速成長就叫漢江奇蹟。',mem:'南韓＝漢江奇蹟。',trap:'泡沫經濟和失落的二十年是日本。'},
+ {t:'f',q:'南韓靠三星、現代、LG 等大型企業集團帶動經濟，這種大企業集團叫什麼？（填兩個字）',a:['財閥'],s:'財閥',
+  tip:'南韓經濟靠大財閥帶動，政府也大力支持。',mem:'韓財閥。'},
+ {q:'北韓的經濟特色，下列哪一項正確？',o:['計畫經濟，重工業和軍事為主','完全自由貿易','主要靠觀光','主要靠高科技電子'],
+  tip:'北韓由政府決定生產什麼，重點在重工業和軍事，輕工業和農業被忽略。',mem:'北重軍。'},
+ {q:'1997 年，南韓發生外匯危機，後來向哪個機構求助？',o:['國際貨幣基金（IMF）','聯合國兒童基金','奧運委員會','世界衛生組織'],
+  tip:'外匯危機是錢的問題，找國際貨幣基金幫忙。',mem:'1997 外匯危機，IMF。'},
+ {q:'下列哪一項屬於日本的文化與觀光產業？',o:['動漫、美食、溫泉、神社','原油輸出','香蕉出口','咖啡園'],
+  tip:'日本有很多外國旅客，喜歡動漫、美食、溫泉、古寺。',mem:'觀光和文化也是重要產業。'},
+ {q:'下列哪一組「國家和經濟特色」配對正確？',o:['日本—加工出口、南韓—財閥、北韓—重工與軍事','日本—計畫經濟、南韓—靠觀光、北韓—財閥','日本—財閥、南韓—計畫經濟、北韓—加工出口','日本—重工與軍事、南韓—加工出口、北韓—財閥'],
+  tip:'先抓最確定的：北韓是計畫經濟；南韓是財閥；日本是加工出口。',mem:'日加工，韓財閥，北重軍。'}
+ ]}
+];
+</script>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S=null;
+var best={};
+function NL(i){return '第 '+['一','二','三','四','五','六','七','八','九','十'][i]+' 章'}
+function loadBest(){try{best=JSON.parse(localStorage.getItem('g3best')||'{}')||{}}catch(e){best={}}}
+function saveBest(){try{localStorage.setItem('g3best',JSON.stringify(best))}catch(e){}}
+var log={};
+function loadLog(){try{log=JSON.parse(localStorage.getItem('g3log')||'{}')||{}}catch(e){log={}}}
+function saveLog(){try{localStorage.setItem('g3log',JSON.stringify(log))}catch(e){}}
+function qid(it){return it.ch+'|'+it.q.q}
+function rec(it,ok){var id=qid(it),r=log[id]||{n:0,w:0};r.n++;if(!ok)r.w++;r.last=ok?'ok':'bad';r.d=Date.now();log[id]=r;saveLog()}
+function fixLog(it){var r=log[qid(it)];if(r){r.last='ok';if(r.w>0)r.w--;saveLog()}}
+function wrongItems(){var r=[];allQs().forEach(function(it){var l=log[qid(it)];if(l&&l.last==='bad')r.push(it)});return r}
+function wcount(i){var n=0;wrongItems().forEach(function(it){if(it.ch===i)n++});return n?'待複習 '+n+' 題 · ':''}
+function updWb(){var n=wrongItems().length;$('wb').textContent='錯題本（'+n+' 題）';$('wb').disabled=!n;$('wl').disabled=!n}
+function renderWl(){var l=wrongItems(),h='';
+  if(!l.length){h='<p class="hint">目前沒有待複習的錯題。</p>'}
+  else{h='<ul class="miss">';l.forEach(function(it){var q=it.q,a=q.t==='f'?q.s:q.o[0],lg=log[qid(it)];
+    h+='<li><p class="qno">'+NL(it.ch)+'</p><p class="mq">'+esc(q.q)+'</p><p class="ma">正確答案：'+esc(a)+'</p><div class="blk"><b>怎麼想</b>'+esc(q.tip)+'</div><div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div><p class="note2">累積答錯 '+lg.w+' 次</p></li>'});h+='</ul>'}
+  $('wlBody').innerHTML=h;$('wlGo').hidden=!l.length}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function norm(s){return String(s).normalize('NFKC').replace(/[\s\u3000。，、．.]/g,'')}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+var views=['home','chap','play','end','wlp'];
+function show(v){views.forEach(function(x){$(x).hidden=(x!==v)});window.scrollTo(0,0)}
+
+function renderHome(){
+  var box=$('chs');box.innerHTML='';
+  CH.forEach(function(c,i){
+    var b=document.createElement('button');b.className='chc';b.type='button';
+    var bs=best[i];
+    if(bs!=null){b.classList.add('done')}
+    b.innerHTML='<span class="no">第 '+['一','二','三','四','五','六'][i]+' 章</span><span class="nm">'+esc(c.name)+'</span><span class="bs">'+c.qs.length+' 題 · '+wcount(i)+(bs!=null?'最佳 <b>'+bs+'/'+c.qs.length+'</b>':'還沒玩過')+'</span>';
+    b.addEventListener('click',function(){openChap(i)});
+    box.appendChild(b);
+  });
+  $('mixBest').textContent=best.mix!=null?'混合挑戰最佳：'+best.mix+'/12':'';
+  updWb();
+}
+function openChap(i){
+  var c=CH[i];S={chap:i};
+  $('cNo').textContent='第 '+['一','二','三','四','五','六'][i]+' 章';
+  $('cName').textContent=c.name;
+  $('cOne').textContent=c.one;
+  $('cPts').innerHTML=c.pts.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+  $('cMem').innerHTML=c.mem.map(function(p){return '<li>'+esc(p)+'</li>'}).join('');
+  $('cGo').textContent='開始練習（'+c.qs.length+' 題）';
+  show('chap');
+}
+function allQs(){var r=[];CH.forEach(function(c,i){c.qs.forEach(function(q){r.push({q:q,ch:i})})});return r}
+function startQuiz(items,mode,chap){
+  items.forEach(function(it){it.res=null;it.ord=null;it.hs=0});
+  S={items:items,i:0,ok:0,bad:0,missed:[],mode:mode,chap:chap,answered:false};
+  $('sOk').textContent='0';$('sBad').textContent='0';
+  show('play');renderQ();
+}
+function label(it){return '第 '+['一','二','三','四','五','六'][it.ch]+' 章'}
+function renderQ(){
+  var it=S.items[S.i],q=it.q;S.answered=false;
+  $('pBar').style.width=(S.i/S.items.length*100)+'%';
+  $('qNo').textContent='第 '+(S.i+1)+' / '+S.items.length+' 題 · '+label(it)+(q.t==='f'?' · 填空':'');
+  $('qText').textContent=q.q;
+  $('fb').hidden=true;$('fb').innerHTML='';
+  $('nextBtn').hidden=true;$('prevBtn').hidden=(S.i===0);
+  var body=$('qBody');body.innerHTML='';
+  if(q.t==='f'){
+    var row=document.createElement('div');row.className='fillrow';
+    var inp=document.createElement('input');inp.type='text';inp.className='inp';inp.id='fin';inp.setAttribute('autocomplete','off');inp.setAttribute('aria-label','你的答案');inp.placeholder='輸入答案';
+    var go=document.createElement('button');go.type='button';go.className='btn';go.textContent='送出';
+    row.appendChild(inp);row.appendChild(go);body.appendChild(row);
+    var send=function(){if(S.answered)return;if(!inp.value.trim()){inp.focus();return}answerFill(it,inp,go)};
+    go.addEventListener('click',send);
+    inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();send()}});
+    inp.focus();
+  }else{
+    if(!it.ord)it.ord=shuffle(q.o.map(function(t,k){return k}));var opts=it.ord.map(function(k){return{t:q.o[k],ok:k===0}});
+    var wrap=document.createElement('div');wrap.className='opts';
+    opts.forEach(function(o){
+      var b=document.createElement('button');b.type='button';b.className='opt';b.textContent=o.t;b._ok=o.ok;
+      b.addEventListener('click',function(){answerMc(it,b,wrap)});
+      wrap.appendChild(b);
+    });
+    body.appendChild(wrap);
+  }
+  if(it.res)restore(it);
+}
+function restore(it){var q=it.q,r=it.res;S.answered=true;
+  if(q.t==='f'){var inp=$('fin');inp.value=r.pick;inp.disabled=true;inp.classList.add(r.ok?'ok':'bad');var g=inp.nextSibling;if(g)g.disabled=true;feedback(r.ok,q.s,q)}
+  else{Array.prototype.forEach.call($('qBody').firstChild.children,function(b){b.disabled=true;if(b._ok)b.classList.add('ok');else if(b.textContent===r.pick)b.classList.add('bad')});feedback(r.ok,q.o[0],q)}
+  afterAnswer()}
+function feedback(ok,ansText,q){
+  var h='<p class="verdict '+(ok?'ok':'bad')+'">'+(ok?'答對了':'答錯了，沒關係，看看怎麼想')+'</p>';
+  h+='<p class="ans">正確答案：'+esc(ansText)+'</p>';
+  h+='<div class="blk"><b>解題技巧</b>'+esc(q.tip)+'</div>';
+  h+='<div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div>';
+  if(q.trap){h+='<div class="blk t"><b>容易錯</b>'+esc(q.trap)+'</div>'}
+  var fb=$('fb');fb.innerHTML=h;fb.hidden=false;
+}
+function afterAnswer(){
+  var last=S.i===S.items.length-1;
+  var nb=$('nextBtn');nb.textContent=last?'看結果':'下一題';nb.hidden=false;nb.focus();
+}
+function mark(ok,it){
+  S.answered=true;
+  if(ok){S.ok++}else{S.bad++;S.missed.push(it)}
+  rec(it,ok);
+  $('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+}
+function answerMc(it,btn,wrap){
+  if(S.answered)return;
+  var ok=!!btn._ok;
+  Array.prototype.forEach.call(wrap.children,function(b){
+    b.disabled=true;
+    if(b._ok)b.classList.add('ok');
+    else if(b===btn)b.classList.add('bad');
+  });
+  it.res={ok:ok,pick:btn.textContent};
+  mark(ok,it);
+  feedback(ok,it.q.o[0],it.q);
+  afterAnswer();
+}
+function answerFill(it,inp,go){
+  var v=norm(inp.value);
+  var ok=it.q.a.some(function(a){return norm(a)===v});
+  inp.disabled=true;go.disabled=true;
+  inp.classList.add(ok?'ok':'bad');
+  it.res={ok:ok,pick:inp.value};
+  mark(ok,it);
+  feedback(ok,it.q.s,it.q);
+  if(!ok){
+    var fix=document.createElement('button');fix.type='button';fix.className='btn ghost';fix.textContent='我的答案意思一樣，算我對';
+    fix.addEventListener('click',function(){
+      if(S.bad>0){S.bad--;S.ok++;if(it.res)it.res.ok=true;fixLog(it);var k=S.missed.indexOf(it);if(k>=0)S.missed.splice(k,1)}
+      $('sOk').textContent=S.ok;$('sBad').textContent=S.bad;
+      fix.disabled=true;fix.textContent='已改成答對';
+      var vd=document.querySelector('#fb .verdict');if(vd){vd.className='verdict ok';vd.textContent='答對了（你自己判斷）'}
+      inp.classList.remove('bad');inp.classList.add('ok');
+    });
+    $('fb').appendChild(fix);
+  }
+  afterAnswer();
+}
+function next(){
+  if(!S.answered)return;
+  if(S.i===S.items.length-1){finish();return}
+  S.i++;renderQ();
+}
+function finish(){
+  var n=S.items.length;
+  $('pBar').style.width='100%';
+  var retry=S.mode==='wrong';
+  $('eTitle').textContent=retry?'錯題練習完成':(S.mode==='mix'?'混合挑戰完成':'第 '+['一','二','三','四','五','六'][S.chap]+' 章完成');
+  $('eScore').textContent=S.ok+'/'+n;
+  var r=S.ok/n,msg;
+  if(r>=0.9)msg='很熟了。可以換下一章，或做混合挑戰。';
+  else if(r>=0.6)msg='不錯。把下面錯的題看一遍，再玩一次會更穩。';
+  else msg='先回去看這章的重點和口訣，再玩一次。';
+  $('eMsg').textContent=msg;
+  if(!retry){
+    var key=S.mode==='mix'?'mix':S.chap;
+    if(best[key]==null||S.ok>best[key]){best[key]=S.ok;saveBest()}
+  }
+  var m=$('eMiss');
+  if(S.missed.length){
+    var h='<h3>這次錯的題</h3><ul class="miss">';
+    S.missed.forEach(function(it){
+      var q=it.q,a=q.t==='f'?q.s:q.o[0];
+      h+='<li><p class="mq">'+esc(q.q)+'</p><p class="ma">正確答案：'+esc(a)+'</p><div class="blk"><b>解題技巧</b>'+esc(q.tip)+'</div><div class="blk m"><b>記憶方法</b>'+esc(q.mem)+'</div></li>';
+    });
+    h+='</ul>';m.innerHTML=h;
+  }else{m.innerHTML=''}
+  $('eWrong').hidden=!S.missed.length;
+  S.final={items:S.items,mode:S.mode,chap:S.chap,missed:S.missed.slice()};
+  show('end');
+}
+function chapItems(i){return shuffle(CH[i].qs.map(function(q){return{q:q,ch:i}}))}
+$('cGo').addEventListener('click',function(){startQuiz(chapItems(S.chap),'chap',S.chap)});
+$('cBack').addEventListener('click',function(){renderHome();show('home')});
+$('mix').addEventListener('click',function(){startQuiz(shuffle(allQs()).slice(0,12),'mix',null)});
+$('nextBtn').addEventListener('click',next);
+$('eHome').addEventListener('click',function(){renderHome();show('home')});
+$('eAgain').addEventListener('click',function(){
+  var f=S.final;
+  if(f.mode==='mix')startQuiz(shuffle(allQs()).slice(0,12),'mix',null);
+  else if(f.mode==='wrong'&&f.items.length){startQuiz(shuffle(f.items),'wrong',f.chap)}
+  else startQuiz(chapItems(f.chap),'chap',f.chap);
+});
+$('eWrong').addEventListener('click',function(){
+  var f=S.final;
+  startQuiz(shuffle(f.missed),'wrong',f.chap);
+});
+$('prevBtn').addEventListener('click',function(){if(S.i>0){S.i--;renderQ()}});
+$('quitBtn').addEventListener('click',function(){renderHome();show('home')});
+$('wb').addEventListener('click',function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),'wrong',null)});
+$('wl').addEventListener('click',function(){renderWl();show('wlp')});
+$('wlGo').addEventListener('click',function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),'wrong',null)});
+$('wlBack').addEventListener('click',function(){renderHome();show('home')});
+$('wlClr').addEventListener('click',function(){if(confirm('確定要清除全部答題紀錄嗎？清掉就找不回來。')){log={};saveLog();best={};saveBest();renderWl();renderHome()}});
+loadBest();loadLog();renderHome();show('home');
+})();
+</script>
+</body>
+</html>

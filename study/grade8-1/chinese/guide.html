@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國二上國文 圖解重點（翰林版）</title>
+<meta name="claude:search" content="國中二年級上學期國文（翰林版）圖解重點：十課作者、文體、寫法、口訣，加修辭怎麼認。可點開看說明和例句。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e9edf0;--card:#f8fafb;--ink:#1c2733;--mute:#58677a;--line:#c5ced8;
+  --indigo:#2c4a7a;--on:#ffffff;--ok:#1f7a5c;--okbg:#d8efe6;--bad:#a8431f;--badbg:#f6e0d6;--gold:#8a6a14;--goldbg:#f3e9c9;
+  --land:#dfe7ee;--nbf:#cdd7e0;--lineg:#9fb0c1;--river:#2a6fb0;--mtn:#7a5a34;
+  --r1:#a9bfe0;--r2:#a8d6c2;--r3:#efd890;--r4:#eab5a2;
+  --z1:#b6dccf;--z2:#ecd9a6;--z3:#cfc3e4;--sea:#dbe9f4;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;--gold:#e5c46a;--goldbg:#3a3014;
+  --land:#2a3745;--nbf:#222d39;--lineg:#4a5b6d;--river:#7db6ee;--mtn:#d1a96e;
+  --r1:#3a5886;--r2:#2c6a52;--r3:#7d6a22;--r4:#8a4b36;
+  --z1:#2b6558;--z2:#7a6a2e;--z3:#54487a;--sea:#17222d;color-scheme:dark;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 var(--sans)}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.wrap{max-width:820px;margin:0 auto;padding:18px 14px 60px}
+h1{font:900 clamp(26px,6.5vw,40px)/1.2 var(--serif);margin:6px 0 2px;letter-spacing:.04em}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:6px 0 12px;position:sticky;top:0;background:var(--paper);z-index:5;border-bottom:1px solid var(--line)}
+nav button{flex:0 0 auto;min-height:44px;padding:6px 14px;border:2px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;font-weight:700;white-space:nowrap}
+nav button[aria-selected="true"]{background:var(--indigo);color:var(--on);border-color:var(--indigo)}
+nav button:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+section.ch{display:none;padding-top:16px}
+section.ch.on{display:block}
+.kick{font:700 13px var(--serif);letter-spacing:.12em;color:var(--mute);margin:0}
+h2{font:900 clamp(22px,5.5vw,30px)/1.3 var(--serif);margin:2px 0 10px}
+h3{font:600 15px var(--serif);letter-spacing:.1em;color:var(--mute);margin:22px 0 8px}
+.one{font:600 19px/1.65 var(--serif);margin:0 0 14px;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--card);border-radius:0 10px 10px 0}
+figure{margin:12px 0;padding:12px 10px 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow-x:auto;cursor:zoom-in}
+figure.zoom{cursor:zoom-out}
+figure svg{display:block;width:100%;height:auto}
+figure.zoom svg{min-width:860px}
+figcaption{position:sticky;left:0;font-size:14px;color:var(--mute);padding:4px 6px 2px}
+.lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute);padding:4px 6px 0;position:sticky;left:0}
+.lg i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:2px solid #fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.cd{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.cd b{display:block;font:600 17px var(--serif);margin-bottom:2px}
+.cd p{margin:0;font-size:15.5px}
+.kz{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.kz li{background:var(--okbg);color:var(--ok);border-radius:99px;padding:5px 14px;font-weight:700;font-size:15.5px}
+.trap{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.trap li{background:var(--badbg);border-left:4px solid var(--bad);border-radius:0 10px 10px 0;padding:8px 12px;font-size:15.5px}
+.note{background:var(--goldbg);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:8px 12px;font-size:14.5px;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--paper);font-weight:700}
+.go{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.go button{min-height:44px;padding:8px 18px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+svg text{font-family:var(--sans);fill:var(--ink)}
+.bx{fill:var(--paper);stroke:var(--indigo);stroke-width:2}
+.bx2{fill:var(--okbg);stroke:var(--ok);stroke-width:2}
+.bx3{fill:var(--badbg);stroke:var(--bad);stroke-width:2}
+.bx4{fill:var(--goldbg);stroke:var(--gold);stroke-width:2}
+.seab{fill:var(--sea);stroke:var(--river);stroke-width:2}
+.ln{stroke:var(--indigo);stroke-width:2.5;fill:none}
+.ar{stroke:var(--indigo);stroke-width:3;fill:none;marker-end:url(#ah)}
+.ar2{stroke:var(--ok);stroke-width:3;fill:none;marker-end:url(#ahg)}
+.ar3{stroke:var(--bad);stroke-width:3;fill:none;marker-end:url(#ahr)}
+.t1{font-size:22px;font-weight:700}
+.t2{font-size:19px;fill:var(--mute)}
+.t3{font-size:17px;fill:var(--mute)}
+/* 地圖 */
+.pv{fill:var(--land);stroke:var(--lineg);stroke-width:.8;stroke-linejoin:round}
+.nb{fill:var(--nbf);stroke:var(--lineg);stroke-width:.6}
+.tw{fill:var(--land);stroke:var(--lineg);stroke-width:.8}
+.sea{fill:var(--sea)}.lnd{fill:var(--land);stroke:var(--lineg);stroke-width:.4}.cn3{fill:var(--r3);stroke:var(--gold);stroke-width:.8;opacity:.9}
+.tibet{fill:var(--gold);opacity:.38;stroke:var(--gold);stroke-width:1.5}
+.river{fill:none;stroke:var(--river);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.mtn{fill:none;stroke:var(--mtn);stroke-width:6;stroke-linecap:round;stroke-dasharray:1 9}
+.hit{fill:none;stroke:transparent;stroke-width:24;pointer-events:stroke;stroke-linecap:round}
+.pin{fill:var(--indigo);stroke:#fff;stroke-width:2}
+.pk{fill:#b98a1f}.pb{fill:#c0603a}.pp{fill:#1f7a5c}.ph{fill:#7a56b0}.pe{fill:#a8431f}.pc{fill:#1c2733}.pi{fill:#2c4a7a}.ps{fill:#d4551f}
+@media (prefers-color-scheme:dark){.pc{fill:#e6ebf0}.pin{stroke:#12181f}}
+.pinp{stroke:#fff;stroke-width:2;fill:none;pointer-events:none}
+@media (prefers-color-scheme:dark){.pc+.pinp{stroke:#12181f}}
+svg text.ml{font-size:18px;font-weight:600;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.ms{font-size:15.5px;fill:var(--mute);paint-order:stroke;stroke:var(--card);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+svg text.mb{font-size:22px;font-weight:800;paint-order:stroke;stroke:var(--card);stroke-width:5px;stroke-linejoin:round;pointer-events:none}
+svg text.mb2{font-size:17px;font-weight:800;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mr{font-size:16px;font-weight:700;fill:var(--river);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mtl{font-size:15px;font-weight:700;fill:var(--mtn);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mq{font-size:16px;font-weight:800;fill:var(--bad);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mw{font-size:15.5px;font-weight:700;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mp{font-size:15px;font-weight:700;fill:var(--indigo);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mx{font-size:15px;font-style:italic;fill:var(--river);pointer-events:none}
+svg text.mrg{font-size:30px;font-weight:900;opacity:.85;paint-order:stroke;stroke:var(--card);stroke-width:5px;pointer-events:none}
+.zmon{fill:var(--z1);stroke:none}.zdry{fill:var(--z2);stroke:none}.ztib{fill:var(--z3);stroke:none}
+.znw{fill:var(--z2);opacity:.75;stroke:none}.zse{fill:var(--z1);opacity:.7;stroke:none}
+.hu{fill:none;stroke:var(--bad);stroke-width:5;stroke-dasharray:14 7;stroke-linecap:round}
+.nl{fill:none;stroke:var(--gold);stroke-width:4.5;stroke-dasharray:3 8;stroke-linecap:round}
+.qh{fill:none;stroke:var(--bad);stroke-width:5;stroke-linecap:round}
+.wsum{stroke:var(--ok);stroke-width:5;fill:none;marker-end:url(#ahg)}
+.wwin{stroke:var(--indigo);stroke-width:5;fill:none;marker-end:url(#ah)}
+.rg-east{fill:var(--r1);stroke:var(--lineg);stroke-width:.8}.rg-central{fill:var(--r2);stroke:var(--lineg);stroke-width:.8}
+.rg-west{fill:var(--r3);stroke:var(--lineg);stroke-width:.8}.rg-northeast{fill:var(--r4);stroke:var(--lineg);stroke-width:.8}
+.bl{fill:none;stroke:var(--bad);stroke-width:4;stroke-dasharray:10 6;stroke-linecap:round}
+.rd{fill:none;stroke:var(--indigo);stroke-width:4;stroke-dasharray:3 7;stroke-linecap:round}
+.jp{fill:var(--r2);stroke:var(--ok);stroke-width:1.2}.sk{fill:var(--r1);stroke:var(--indigo);stroke-width:1.2}.nk{fill:var(--r4);stroke:var(--bad);stroke-width:1.2}.cnl{fill:var(--nbf);stroke:var(--lineg);stroke-width:.8}
+.trench{fill:none;stroke:var(--bad);stroke-width:6;stroke-linecap:round;stroke-dasharray:2 9}
+.parr{stroke:var(--indigo);stroke-width:5;fill:none;marker-end:url(#ah)}
+.dmz{fill:none;stroke:var(--bad);stroke-width:5;stroke-dasharray:5 6}
+/* 點開說明 */
+g.hot{cursor:pointer}
+g.hot:hover>.bx,g.hot:hover>.bx2,g.hot:hover>.bx3,g.hot:hover>.bx4{stroke-width:4}
+g.hot:hover>path.pv,g.hot:hover>path:not(.hit):not(.zmon){filter:brightness(1.12)}
+g.hot:hover .pin{stroke-width:4}
+g.hot:focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
+.badge{fill:var(--indigo)}
+.badge-p{stroke:#fff;stroke-width:2;fill:none}
+#md{position:fixed;inset:0;background:rgba(10,16,24,.55);display:none;align-items:center;justify-content:center;padding:14px;z-index:50}
+#md.on{display:flex}
+#mdc{background:var(--card);color:var(--ink);border-radius:16px;max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:18px 18px 16px;border:1px solid var(--line)}
+#mdc h4{font:900 22px/1.3 var(--serif);margin:0 0 6px}
+#mdc .sc{background:var(--paper);border-radius:12px;padding:8px 6px 2px;margin:8px 0 12px}
+#mdc .sc svg{display:block;width:100%;height:auto;max-height:130px}
+#mdc p{margin:0 0 9px;font-size:16.5px}
+#mdc .kk{background:var(--goldbg);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:8px 12px;font-weight:700;margin-top:10px;font-size:15.5px}
+#mdc button{margin-top:14px;min-height:44px;padding:8px 22px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.i1{fill:var(--card);stroke:var(--indigo);stroke-width:2.5;stroke-linejoin:round}
+.i2{fill:var(--goldbg);stroke:var(--gold);stroke-width:2.5;stroke-linejoin:round}
+.i3{fill:var(--okbg);stroke:var(--ok);stroke-width:2.5;stroke-linejoin:round}
+.is{stroke:var(--indigo);stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.id{fill:var(--indigo)}
+.hot2{cursor:pointer}
+.cd.hot2:hover,.kz li.hot2:hover{box-shadow:0 0 0 2px var(--indigo)}
+.hot2:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.plus{color:var(--indigo);font-weight:900;margin-left:6px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 9px;border-radius:99px;background:var(--goldbg);color:var(--gold);margin-left:6px;vertical-align:2px}
+.ex{background:var(--paper);border-radius:8px;padding:6px 10px;font-size:15.5px;margin-top:6px}
+
+.t1{font-size:28px}.t2{font-size:24px}.t3{font-size:21px}
+#c0 table{font-size:14.5px}#c0 td,#c0 th{padding:6px 5px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2c4a7a"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f7a5c"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a8431f"/></marker>
+</defs></svg>
+<div id="md" role="dialog" aria-modal="true" aria-labelledby="mdt"><div id="mdc"><h4 id="mdt"></h4><div class="sc" id="mds"></div><div id="mdb"></div><button type="button" id="mdx">關閉</button></div></div>
+<main class="wrap">
+<h1>國二上國文 圖解重點</h1>
+<p class="sub">翰林版 八年級上學期。每課一張圖：作者、文體、寫法、口訣。圖裡的方塊、卡片和口訣都可以點，會跳出說明、例句和小圖。點圖的空白處可以放大。</p>
+<nav id="nav" role="tablist" aria-label="課次"><button role="tab" data-k="0" aria-selected="true">總覽</button><button role="tab" data-k="1" aria-selected="false">1 田園之秋</button><button role="tab" data-k="2" aria-selected="false">2 古詩選</button><button role="tab" data-k="3" aria-selected="false">3 下雨天，真好</button><button role="tab" data-k="4" aria-selected="false">4 愛蓮說</button><button role="tab" data-k="5" aria-selected="false">5 生命中的碎珠</button><button role="tab" data-k="6" aria-selected="false">6 鳥</button><button role="tab" data-k="7" aria-selected="false">7 張釋之執法</button><button role="tab" data-k="8" aria-selected="false">8 找尋失落的水源</button><button role="tab" data-k="9" aria-selected="false">9 一棵開花的樹</button><button role="tab" data-k="10" aria-selected="false">10 畫的哀傷</button><button role="tab" data-k="11" aria-selected="false">修辭</button></nav>
+<section class="ch on" id="c0">
+<p class="kick">整學期一條線</p><h2>國二上國文：十課加修辭</h2>
+<p class="one">先認識作者和文體，再學寫法，最後用修辭收尾。</p>
+<h3>十課一張表</h3><table><tr><th>課</th><th>課名</th><th>作者</th><th>文體</th><th>要記</th></tr><tr><td>1</td><td>田園之秋（選）</td><td>陳冠學</td><td>散文，寫景抒情</td><td>摹寫、譬喻、擬人</td></tr><tr><td>2</td><td>古詩選</td><td>《古詩十九首》、白居易</td><td>古詩、近體詩</td><td>絕句4句、律詩8句；反哺＝孝順</td></tr><tr><td>3</td><td>下雨天，真好</td><td>琦君</td><td>懷舊散文</td><td>譬喻、擬人、疊字</td></tr><tr><td>4</td><td>愛蓮說</td><td>周敦頤（北宋）</td><td>論說文，藉物言志</td><td>菊隱逸、牡丹富貴、蓮君子</td></tr><tr><td>5</td><td>生命中的碎珠</td><td>陳幸蕙</td><td>散文</td><td>順敘、倒敘、插敘、補敘</td></tr><tr><td>6</td><td>鳥</td><td>梁實秋</td><td>詠物抒懷散文</td><td>詠物＝寫物，抒懷＝說情</td></tr><tr><td>7</td><td>張釋之執法</td><td>司馬遷《史記》</td><td>史傳文學</td><td>法律是天子與天下人共同遵守</td></tr><tr><td>8</td><td>找尋失落的水源</td><td>亞榮隆‧撒可努（排灣族）</td><td>原住民族文學</td><td>人和自然的關係</td></tr><tr><td>9</td><td>一棵開花的樹</td><td>席慕蓉</td><td>新詩</td><td>新詩自由；意象</td></tr><tr><td>10</td><td>畫的哀傷</td><td>（作者請看課本）</td><td>少年小說</td><td>小說三要素、第一人稱</td></tr></table><h3>點課跳到那一課</h3><div class="cards"><div class="cd" data-go="1" data-ic="tree"><b>第 一 課　田園之秋</b><p>寫景：先觀察、再聯想。</p></div><div class="cd" data-go="2" data-ic="scroll"><b>第 二 課　古詩選</b><p>絕句 4 句，律詩 8 句。</p></div><div class="cd" data-go="3" data-ic="rain"><b>第 三 課　下雨天，真好</b><p>雨天勾起回憶。</p></div><div class="cd" data-go="4" data-ic="lotus"><b>第 四 課　愛蓮說</b><p>蓮＝君子。</p></div><div class="cd" data-go="5" data-ic="clock"><b>第 五 課　生命中的碎珠</b><p>順倒插補。</p></div><div class="cd" data-go="6" data-ic="bird"><b>第 六 課　鳥</b><p>詠物抒懷。</p></div><div class="cd" data-go="7" data-ic="scale"><b>第 七 課　張釋之執法</b><p>依法判案。</p></div><div class="cd" data-go="8" data-ic="river"><b>第 八 課　找尋失落的水源</b><p>人和自然。</p></div><div class="cd" data-go="9" data-ic="tree"><b>第 九 課　一棵開花的樹</b><p>新詩、意象。</p></div><div class="cd" data-go="10" data-ic="book"><b>第 十 課　畫的哀傷</b><p>少年小說。</p></div><div class="cd" data-go="11" data-ic="speech"><b>修辭怎麼認</b><p>八種修辭，一張表。</p></div></div><h3>讀書通用小技巧（點開看）</h3><div class="cards"><div class="cd" data-k="t-read" data-ic="question"><b>閱讀題小技巧</b><p>先看題，再找句子。</p></div><div class="cd" data-k="t-wen" data-ic="book"><b>文體怎麼分</b><p>散文、詩、小說、史傳。</p></div></div><p class="note">這份是依課程計畫整理的。我查到的是彰化縣一所國中 115 學年度八上翰林版的課程計畫，不同學校的課次可能不同。請先對照你家小朋友的課本，沒有的課就跳過。</p>
+<div class="go"><button data-nav="1">下一課：第一課</button></div>
+</section>
+<section class="ch" id="c1">
+<p class="kick">第一課</p><h2>田園之秋（選）　陳冠學</h2>
+<p class="one">用細緻的眼睛和耳朵，寫田園的景物和西北雨，讓人像在現場。</p>
+<figure><svg viewBox="0 0 760 330" role="img" aria-label="摹寫五種感官與寫景三步"><g class="hot" data-k="s-see" data-ic="eye"><rect class="bx" x="10" y="10" width="140" height="150" rx="10"/><text x="80" y="96" text-anchor="middle" class="t1">視覺</text><text x="80" y="124" text-anchor="middle" class="t3">看到</text></g><g class="hot" data-k="s-hear" data-ic="ear"><rect class="bx" x="160" y="10" width="140" height="150" rx="10"/><text x="230" y="96" text-anchor="middle" class="t1">聽覺</text><text x="230" y="124" text-anchor="middle" class="t3">聽到</text></g><g class="hot" data-k="s-smell" data-ic="nose"><rect class="bx" x="310" y="10" width="140" height="150" rx="10"/><text x="380" y="96" text-anchor="middle" class="t1">嗅覺</text><text x="380" y="124" text-anchor="middle" class="t3">聞到</text></g><g class="hot" data-k="s-taste" data-ic="mouth"><rect class="bx" x="460" y="10" width="140" height="150" rx="10"/><text x="530" y="96" text-anchor="middle" class="t1">味覺</text><text x="530" y="124" text-anchor="middle" class="t3">嚐到</text></g><g class="hot" data-k="s-touch" data-ic="hand"><rect class="bx" x="610" y="10" width="140" height="150" rx="10"/><text x="680" y="96" text-anchor="middle" class="t1">觸覺</text><text x="680" y="124" text-anchor="middle" class="t3">摸到</text></g><text x="380" y="196" text-anchor="middle" class="t2">摹寫＝把五種感覺寫出來</text><g class="hot" data-k="f-obs"><rect class="bx4" x="10" y="220" width="220" height="96" rx="10"/><text x="120" y="280" text-anchor="middle" class="t2">1 先觀察</text></g><path class="ar" d="M232 268L270 268"/><g class="hot" data-k="f-assoc"><rect class="bx4" x="272" y="220" width="220" height="96" rx="10"/><text x="382" y="280" text-anchor="middle" class="t2">2 再聯想</text></g><path class="ar" d="M494 268L532 268"/><g class="hot" data-k="f-write"><rect class="bx2" x="534" y="220" width="216" height="96" rx="10"/><text x="642" y="280" text-anchor="middle" class="t2">3 寫生動</text></g></svg><figcaption>上面五格是摹寫的五種感官，下面三格是寫景的三個步驟。點開看例句。</figcaption></figure><h3>重點卡片</h3><div class="cards"><div class="cd" data-k="a-chen" data-ic="tree"><b>作者：陳冠學</b><p>臺灣作家，寫田園和自然。</p></div><div class="cd" data-k="a-sw" data-ic="leaf"><b>文體：散文</b><p>寫景抒情。</p></div></div><h3>口訣</h3><ul class="kz"><li data-k="k-1a">先觀察、再聯想、再寫</li><li data-k="k-1b">視聽嗅味觸</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>摹寫</b>是「把感覺寫出來」，<b>譬喻</b>是「把兩樣東西拿來比」。一句話可以同時有兩種。</li><li>寫景的文章不只寫景，通常還藏著作者的心情。</li></ul>
+<div class="go"><button data-nav="2">下一課：2 古詩選</button></div>
+</section>
+<section class="ch" id="c2">
+<p class="kick">第二課</p><h2>古詩選（《古詩十九首》、白居易）</h2>
+<p class="one">古詩比較自由；近體詩（絕句、律詩）有一定的格律。白居易的詩常借小事講大道理，例如孝順。</p>
+<figure><svg viewBox="0 0 760 360" role="img" aria-label="古體詩和近體詩分類"><g class="hot" data-k="p-poem"><rect class="bx4" x="270" y="6" width="220" height="56" rx="10"/><text x="380" y="46" text-anchor="middle" class="t2">中國古典詩</text></g><path class="ar" d="M330 64L160 100"/><path class="ar" d="M430 64L600 100"/><g class="hot" data-k="p-old"><rect class="bx" x="30" y="102" width="250" height="70" rx="10"/><text x="155" y="135" text-anchor="middle" class="t2">古體詩（古詩）</text><text x="155" y="163" text-anchor="middle" class="t3">自由</text></g><g class="hot" data-k="p-new"><rect class="bx" x="480" y="102" width="250" height="70" rx="10"/><text x="605" y="135" text-anchor="middle" class="t2">近體詩</text><text x="605" y="163" text-anchor="middle" class="t3">有格律</text></g><path class="ar" d="M560 174L440 214"/><path class="ar" d="M650 174L650 214"/><g class="hot" data-k="p-jue"><rect class="bx2" x="360" y="216" width="180" height="78" rx="10"/><text x="450" y="256" text-anchor="middle" class="t1">絕句</text><text x="450" y="284" text-anchor="middle" class="t3">4 句</text></g><g class="hot" data-k="p-lv"><rect class="bx2" x="580" y="216" width="170" height="78" rx="10"/><text x="665" y="256" text-anchor="middle" class="t1">律詩</text><text x="665" y="284" text-anchor="middle" class="t3">8 句</text></g><g class="hot" data-k="p-19"><rect class="bx4" x="30" y="196" width="300" height="100" rx="10"/><text x="180" y="244" text-anchor="middle" class="t2">《古詩十九首》</text><text x="180" y="272" text-anchor="middle" class="t3">漢代・五言</text></g><text x="380" y="334" text-anchor="middle" class="t2">每句 5 字＝五言，每句 7 字＝七言</text></svg><figcaption>點每個方塊看說明。</figcaption></figure><h3>重點卡片</h3><div class="cards"><div class="cd" data-k="p-bai" data-ic="pen"><b>白居易</b><p>唐代詩人，詩淺白，關心百姓。</p></div><div class="cd" data-k="p-tuo" data-ic="bird"><b>託物寄意</b><p>借物說心情。</p></div><div class="cd" data-k="p-fan" data-ic="elder"><b>反哺</b><p>比喻孝順。</p></div><div class="cd" data-k="p-19" data-ic="scroll"><b>《古詩十九首》</b><p>漢代五言古詩。</p></div></div><h3>口訣</h3><ul class="kz"><li data-k="k-2a">絕四律八</li><li data-k="k-2b">古詩自由、近體有格</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>五言七言</b>看「每句幾個字」，<b>絕句律詩</b>看「一首幾句」，兩件事不一樣。</li><li>古詩十九首是<b>漢代</b>，白居易是<b>唐代</b>，不要混。</li><li>「對仗」要求在律詩的<b>中間兩聯</b>，不是每一句。</li></ul><p class="note">這頁是依課程計畫和公開資料自己整理的，不是課本原文。課文細節請對照課本和老師講的。</p>
+<div class="go"><button data-nav="1">上一課</button><button data-nav="3">下一課：3 下雨天，真好</button></div>
+</section>
+<section class="ch" id="c3">
+<p class="kick">第三課</p><h2>下雨天，真好　琦君</h2>
+<p class="one">用下雨天的景物，帶出對家鄉和親人的回憶，是一篇溫暖的懷舊散文。</p>
+<figure><svg viewBox="0 0 760 330" role="img" aria-label="下雨天真好的寫法流程"><g class="hot" data-k="r-now" data-ic="rain"><rect class="bx" x="10" y="20" width="220" height="140" rx="10"/><text x="120" y="106" text-anchor="middle" class="t1">現在</text><text x="120" y="138" text-anchor="middle" class="t2">下雨天</text></g><path class="ar" d="M232 90L268 90"/><g class="hot" data-k="r-past" data-ic="house"><rect class="bx4" x="270" y="20" width="220" height="140" rx="10"/><text x="380" y="106" text-anchor="middle" class="t1">過去</text><text x="380" y="138" text-anchor="middle" class="t2">家鄉、親人</text></g><path class="ar" d="M492 90L528 90"/><g class="hot" data-k="r-back" data-ic="heart"><rect class="bx2" x="530" y="20" width="220" height="140" rx="10"/><text x="640" y="106" text-anchor="middle" class="t1">現在</text><text x="640" y="138" text-anchor="middle" class="t2">溫暖的感受</text></g><text x="380" y="196" text-anchor="middle" class="t2">用到的三種修辭（點開看例句）</text><g class="hot" data-k="h-simile"><rect class="bx" x="30" y="214" width="210" height="90" rx="10"/><text x="135" y="260" text-anchor="middle" class="t1">譬喻</text><text x="135" y="288" text-anchor="middle" class="t3">像、如、似</text></g><g class="hot" data-k="h-person"><rect class="bx" x="275" y="214" width="210" height="90" rx="10"/><text x="380" y="260" text-anchor="middle" class="t1">擬人</text><text x="380" y="288" text-anchor="middle" class="t3">物當成人</text></g><g class="hot" data-k="h-redup"><rect class="bx" x="520" y="214" width="210" height="90" rx="10"/><text x="625" y="260" text-anchor="middle" class="t1">疊字</text><text x="625" y="288" text-anchor="middle" class="t3">滴滴答答</text></g></svg><figcaption>上排是文章的順序，下排是常見修辭。</figcaption></figure><h3>重點卡片</h3><div class="cards"><div class="cd" data-k="a-qj" data-ic="pen"><b>作者：琦君</b><p>臺灣女作家，寫思鄉和親情。</p></div><div class="cd" data-k="a-nostal" data-ic="house"><b>文體：懷舊散文</b><p>景物勾起回憶。</p></div><div class="cd" data-k="r-line" data-ic="rain"><b>整篇怎麼讀</b><p>現在 → 回憶 → 現在。</p></div></div><h3>口訣</h3><ul class="kz"><li data-k="k-3">雨、回憶、心情</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>疊字</b>是「相鄰」的同一個字，例如「慢慢」。不相鄰的重複，叫「類疊」（不用急著記）。</li><li>「下雨天，真好」不是在講雨好玩，而是雨天讓作者想起<b>回憶和親人</b>。（細節請看課本）</li></ul><p class="note">這頁是依課程計畫和公開資料自己整理的，不是課本原文。課文細節請對照課本和老師講的。</p>
+<div class="go"><button data-nav="2">上一課</button><button data-nav="4">下一課：4 愛蓮說</button></div>
+</section>
+<section class="ch" id="c4">
+<p class="kick">第四課</p><h2>愛蓮說　周敦頤</h2>
+<p class="one">作者用「蓮」來說自己的志向：像君子一樣，生活在髒亂的環境裡，也不被帶壞。</p>
+<figure><svg viewBox="0 0 760 330" role="img" aria-label="菊、牡丹、蓮三種花比較"><g class="hot" data-k="l-ju" data-ic="chrys"><rect class="bx" x="10" y="10" width="230" height="190" rx="10"/><text x="125" y="96" text-anchor="middle" class="t1">菊</text><text x="125" y="128" text-anchor="middle" class="t2">花之隱逸者</text><text x="125" y="156" text-anchor="middle" class="t3">愛菊：陶淵明</text></g><g class="hot" data-k="l-mu" data-ic="peony"><rect class="bx4" x="265" y="10" width="230" height="190" rx="10"/><text x="380" y="96" text-anchor="middle" class="t1">牡丹</text><text x="380" y="128" text-anchor="middle" class="t2">花之富貴者</text><text x="380" y="156" text-anchor="middle" class="t3">愛牡丹：世人</text></g><g class="hot" data-k="l-lian" data-ic="lotus"><rect class="bx2" x="520" y="10" width="230" height="190" rx="10"/><text x="635" y="96" text-anchor="middle" class="t1">蓮</text><text x="635" y="128" text-anchor="middle" class="t2">花之君子者</text><text x="635" y="156" text-anchor="middle" class="t3">愛蓮：作者</text></g><text x="380" y="236" text-anchor="middle" class="t1">作者獨愛蓮：想做像蓮一樣的君子</text><text x="380" y="276" text-anchor="middle" class="t3">隱逸＝避世　富貴＝追求榮華　君子＝品格高尚</text></svg><figcaption>三種花，三種人。</figcaption></figure><h3>蓮的特徵 → 君子的品格</h3><figure><svg viewBox="0 0 760 396" role="img" aria-label="蓮的特徵對照君子品格"><text x="180" y="22" text-anchor="middle" class="t1">蓮的特徵</text><text x="580" y="22" text-anchor="middle" class="t1">象徵君子</text><g class="hot" data-k="l-1"><rect class="bx" x="10" y="40" width="330" height="48" rx="10"/><text x="175" y="74" text-anchor="middle" class="t3">出淤泥而不染</text></g><path class="ar2" d="M342 64L418 64"/><rect class="bx2" x="420" y="40" width="330" height="48" rx="10"/><text x="585" y="71" text-anchor="middle" class="t3">不被環境帶壞</text><g class="hot" data-k="l-2"><rect class="bx" x="10" y="98" width="330" height="48" rx="10"/><text x="175" y="132" text-anchor="middle" class="t3">濯清漣而不妖</text></g><path class="ar2" d="M342 122L418 122"/><rect class="bx2" x="420" y="98" width="330" height="48" rx="10"/><text x="585" y="129" text-anchor="middle" class="t3">樸素、不炫耀</text><g class="hot" data-k="l-3"><rect class="bx" x="10" y="156" width="330" height="48" rx="10"/><text x="175" y="190" text-anchor="middle" class="t3">中通外直</text></g><path class="ar2" d="M342 180L418 180"/><rect class="bx2" x="420" y="156" width="330" height="48" rx="10"/><text x="585" y="187" text-anchor="middle" class="t3">通達、正直</text><g class="hot" data-k="l-4"><rect class="bx" x="10" y="214" width="330" height="48" rx="10"/><text x="175" y="248" text-anchor="middle" class="t3">不蔓不枝</text></g><path class="ar2" d="M342 238L418 238"/><rect class="bx2" x="420" y="214" width="330" height="48" rx="10"/><text x="585" y="245" text-anchor="middle" class="t3">不攀附、不亂拉關係</text><g class="hot" data-k="l-5"><rect class="bx" x="10" y="272" width="330" height="48" rx="10"/><text x="175" y="306" text-anchor="middle" class="t3">香遠益清</text></g><path class="ar2" d="M342 296L418 296"/><rect class="bx2" x="420" y="272" width="330" height="48" rx="10"/><text x="585" y="303" text-anchor="middle" class="t3">名聲越遠越受敬重</text><g class="hot" data-k="l-6"><rect class="bx" x="10" y="330" width="330" height="48" rx="10"/><text x="175" y="364" text-anchor="middle" class="t3">亭亭淨植、可遠觀不可褻玩</text></g><path class="ar2" d="M342 354L418 354"/><rect class="bx2" x="420" y="330" width="330" height="48" rx="10"/><text x="585" y="361" text-anchor="middle" class="t3">令人敬重、不可輕慢</text></svg><figcaption>左邊是蓮，右邊是它象徵的品格。左邊每一格都可以點開。</figcaption></figure><h3>重點卡片</h3><div class="cards"><div class="cd" data-k="a-zhou" data-ic="pen"><b>作者：周敦頤</b><p>北宋理學家。</p></div><div class="cd" data-k="a-lun" data-ic="scroll"><b>文體：論說文</b><p>藉物言志。</p></div></div><h3>口訣</h3><ul class="kz"><li data-k="k-4a">菊隱、牡丹富貴、蓮君子</li><li data-k="k-4b">泥不染、中通外直</li></ul><h3>容易搞混</h3><ul class="trap"><li>蓮象徵<b>君子</b>，不是隱逸（那是菊）。</li><li>牡丹是「世人」愛的，作者說的是自己<b>獨愛蓮</b>。</li><li>「中通外直」：<b>中通</b>是內心，<b>外直</b>是行為，不是在講花莖的顏色。</li></ul><p class="note">愛蓮說是古文，內容大家都看得到（公有領域），所以這課整理得比較細。注釋和字詞解釋請看課本。</p>
+<div class="go"><button data-nav="3">上一課</button><button data-nav="5">下一課：5 生命中的碎珠</button></div>
+</section>
+<section class="ch" id="c5">
+<p class="kick">第五課</p><h2>生命中的碎珠　陳幸蕙</h2>
+<p class="one">用一個特別的比喻談時間：零碎的時間，也能累積成有價值的東西。</p>
+<figure><svg viewBox="0 0 760 390" role="img" aria-label="四種敘事順序"><g class="hot" data-k="o-seq"><rect class="bx" x="10" y="10" width="730" height="80" rx="10"/><text x="30" y="40" class="t1">順敘</text><text x="30" y="72" class="t3">照時間先後寫</text><circle cx="330" cy="52" r="16" class="pin"/><text x="330" y="58" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">1</text><circle cx="430" cy="52" r="16" class="pin"/><text x="430" y="58" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">2</text><circle cx="530" cy="52" r="16" class="pin"/><text x="530" y="58" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">3</text><circle cx="630" cy="52" r="16" class="pin"/><text x="630" y="58" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">4</text><path class="ar" d="M350 52L410 52"/><path class="ar" d="M450 52L510 52"/><path class="ar" d="M550 52L610 52"/></g><g class="hot" data-k="o-rev"><rect class="bx4" x="10" y="104" width="730" height="80" rx="10"/><text x="30" y="134" class="t1">倒敘</text><text x="30" y="166" class="t3">先講後面，再回頭</text><circle cx="330" cy="146" r="16" class="pin"/><text x="330" y="152" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">4</text><circle cx="430" cy="146" r="16" class="pin"/><text x="430" y="152" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">1</text><circle cx="530" cy="146" r="16" class="pin"/><text x="530" y="152" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">2</text><circle cx="630" cy="146" r="16" class="pin"/><text x="630" y="152" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">3</text><path class="ar" d="M350 146L410 146"/><path class="ar" d="M450 146L510 146"/><path class="ar" d="M550 146L610 146"/></g><g class="hot" data-k="o-ins"><rect class="bx2" x="10" y="198" width="730" height="80" rx="10"/><text x="30" y="228" class="t1">插敘</text><text x="30" y="260" class="t3">中間插一段，再回來</text><circle cx="330" cy="240" r="16" class="pin"/><text x="330" y="246" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">1</text><circle cx="430" cy="240" r="16" class="pin"/><text x="430" y="246" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">2</text><circle cx="630" cy="240" r="16" class="pin"/><text x="630" y="246" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">4</text><circle cx="530" cy="240" r="16" fill="#f3e9c9" stroke="#8a6a14" stroke-width="3"/><text x="530" y="246" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#8a6a14">插</text><path class="ar" d="M350 240L410 240"/><path class="ar" d="M450 240L510 240"/><path class="ar" d="M550 240L610 240"/></g><g class="hot" data-k="o-sup"><rect class="bx3" x="10" y="292" width="730" height="80" rx="10"/><text x="30" y="322" class="t1">補敘</text><text x="30" y="354" class="t3">後面補一句</text><circle cx="330" cy="334" r="16" class="pin"/><text x="330" y="340" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">1</text><circle cx="430" cy="334" r="16" class="pin"/><text x="430" y="340" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">2</text><circle cx="530" cy="334" r="16" class="pin"/><text x="530" y="340" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">3</text><circle cx="630" cy="334" r="16" fill="#f6e0d6" stroke="#a8431f" stroke-width="3"/><text x="630" y="340" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#a8431f">補</text><path class="ar" d="M350 334L410 334"/><path class="ar" d="M450 334L510 334"/><path class="ar" d="M550 334L610 334"/></g></svg><figcaption>數字是事情發生的真正順序；圓點排列是「寫出來」的順序。點每一列看說明。</figcaption></figure><h3>重點卡片</h3><div class="cards"><div class="cd" data-k="o-time" data-ic="clock"><b>時間管理</b><p>零碎的時間，也能累積成價值。</p></div><div class="cd" data-k="a-chen2" data-ic="pen"><b>作者：陳幸蕙</b><p>當代作家，寫生活感悟。</p></div></div><h3>口訣</h3><ul class="kz"><li data-k="k-5">順倒插補</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>倒敘</b>是先放後面的事、再回頭講；<b>插敘</b>是講到一半，插一段別的事，說完還要回來。</li><li><b>補敘</b>很短，通常只是一兩句；<b>插敘</b>是一整段。</li><li>「碎珠」是比喻零碎的時間，不是真的珠子。</li></ul><p class="note">這頁是依課程計畫和公開資料自己整理的，不是課本原文。課文細節請對照課本和老師講的。</p>
+<div class="go"><button data-nav="4">上一課</button><button data-nav="6">下一課：6 鳥</button></div>
+</section>
+<section class="ch" id="c6">
+<p class="kick">第六課</p><h2>鳥　梁實秋</h2>
+<p class="one">作者用鳥來說出自己對自由和自然的感受，是「詠物抒懷」的散文。</p>
+<figure><svg viewBox="0 0 760 280" role="img" aria-label="詠物抒懷的結構"><g class="hot" data-k="b-obj" data-ic="bird"><rect class="bx" x="10" y="20" width="220" height="140" rx="10"/><text x="120" y="106" text-anchor="middle" class="t1">詠物</text><text x="120" y="138" text-anchor="middle" class="t2">寫鳥</text></g><path class="ar" d="M232 90L288 90"/><g class="hot" data-k="b-meta"><rect class="bx4" x="290" y="20" width="200" height="140" rx="10"/><text x="390" y="91" text-anchor="middle" class="t1">用手法</text><text x="390" y="119" text-anchor="middle" class="t3">譬喻、摹寫</text></g><path class="ar" d="M492 90L528 90"/><g class="hot" data-k="b-feel" data-ic="heart"><rect class="bx2" x="530" y="20" width="220" height="140" rx="10"/><text x="640" y="106" text-anchor="middle" class="t1">抒懷</text><text x="640" y="138" text-anchor="middle" class="t2">說出感受</text></g><text x="380" y="200" text-anchor="middle" class="t2">寫鳥是手段，說出對自由和自然的感受才是重點</text><text x="380" y="242" text-anchor="middle" class="t3">讀文章時要問：作者為什麼寫這個？</text></svg><figcaption>鳥是「物」，感情在後面。</figcaption></figure><h3>重點卡片</h3><div class="cards"><div class="cd" data-k="a-liang" data-ic="book"><b>作者：梁實秋</b><p>《雅舍小品》、翻譯莎士比亞。</p></div><div class="cd" data-k="a-yong" data-ic="bird"><b>文體：散文</b><p>詠物抒懷。</p></div></div><h3>口訣</h3><ul class="kz"><li data-k="k-6">物是工具，情是重點</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>詠物</b>是「寫什麼」，<b>抒懷</b>是「為什麼寫」。</li><li>這課是散文，不是新詩，也不是小說。</li><li>梁實秋和琦君都是散文作家，但梁實秋的代表作是<b>雅舍小品</b>。</li></ul><p class="note">這頁是依課程計畫和公開資料自己整理的，不是課本原文。課文細節請對照課本和老師講的。</p>
+<div class="go"><button data-nav="5">上一課</button><button data-nav="7">下一課：7 張釋之執法</button></div>
+</section>
+<section class="ch" id="c7">
+<p class="kick">第七課</p><h2>張釋之執法　司馬遷《史記》</h2>
+<p class="one">漢文帝想重罰，但廷尉張釋之堅持依法律判，因為法律是天子和天下人共同遵守的。</p>
+<figure><svg viewBox="0 0 760 430" role="img" aria-label="史記五部分與張釋之的兩件事"><g class="hot" data-k="sj-5"><rect class="bx4" x="250" y="6" width="260" height="50" rx="10"/><text x="380" y="46" text-anchor="middle" class="t1">《史記》</text></g><path class="ar" d="M300 58L100 92"/><path class="ar" d="M340 58L260 92"/><path class="ar" d="M380 58L380 92"/><path class="ar" d="M420 58L500 92"/><path class="ar" d="M460 58L660 92"/><g class="hot" data-k="sj-ben"><rect class="bx" x="10" y="94" width="140" height="62" rx="10"/><text x="80" y="137" text-anchor="middle" class="t2">本紀</text></g><g class="hot" data-k="sj-biao"><rect class="bx" x="160" y="94" width="100" height="62" rx="10"/><text x="210" y="137" text-anchor="middle" class="t2">表</text></g><g class="hot" data-k="sj-shu"><rect class="bx" x="270" y="94" width="100" height="62" rx="10"/><text x="320" y="137" text-anchor="middle" class="t2">書</text></g><g class="hot" data-k="sj-shijia"><rect class="bx" x="380" y="94" width="140" height="62" rx="10"/><text x="450" y="137" text-anchor="middle" class="t2">世家</text></g><g class="hot" data-k="sj-lie"><rect class="bx2" x="530" y="94" width="220" height="72" rx="10"/><text x="640" y="128" text-anchor="middle" class="t2">列傳</text><text x="640" y="156" text-anchor="middle" class="t3">張釋之在這裡</text></g><path class="ar" d="M640 168L640 196"/><g class="hot" data-k="a-sima"><rect class="bx" x="10" y="170" width="200" height="60" rx="10"/><text x="110" y="210" text-anchor="middle" class="t3">作者：司馬遷</text></g><text x="750" y="224" text-anchor="end" class="t2">張釋之：廷尉（管司法的官）</text><g class="hot" data-k="sj-case1"><rect class="bx" x="10" y="262" width="230" height="110" rx="10"/><text x="125" y="315" text-anchor="middle" class="t2">事件一</text><text x="125" y="343" text-anchor="middle" class="t3">驚了馬</text></g><path class="ar" d="M242 316L288 316"/><g class="hot" data-k="sj-law"><rect class="bx2" x="290" y="262" width="190" height="110" rx="10"/><text x="385" y="327" text-anchor="middle" class="t3">法律大家都要守</text></g><path class="ar" d="M482 316L528 316"/><g class="hot" data-k="sj-case2"><rect class="bx" x="530" y="262" width="220" height="110" rx="10"/><text x="640" y="315" text-anchor="middle" class="t2">事件二</text><text x="640" y="343" text-anchor="middle" class="t3">偷玉環</text></g><text x="380" y="408" text-anchor="middle" class="t3">兩件事結果都是：文帝接受張釋之依法判決</text></svg><figcaption>上面是《史記》五部分，下面是張釋之的兩件事。課本可能只選其中一件。</figcaption></figure><h3>重點卡片</h3><div class="cards"><div class="cd" data-k="a-sima" data-ic="pen"><b>作者：司馬遷</b><p>西漢，寫《史記》。</p></div><div class="cd" data-k="sj-law" data-ic="scale"><b>主旨</b><p>法律大家都要守。</p></div></div><h3>口訣</h3><ul class="kz"><li data-k="k-7">本表書世列</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>廷尉</b>是管司法的官，不是將軍。</li><li>《史記》是<b>紀傳體通史</b>：以「人」為主；不是編年體（按年份記）。</li><li>張釋之不是故意跟皇帝作對，他是<b>依法辦事</b>，皇帝最後也接受。</li></ul><p class="note">這篇是《史記》的古文，內容我已對照原文核對過；課本可能只選其中一件事，請對照課本和老師的說明。</p>
+<div class="go"><button data-nav="6">上一課</button><button data-nav="8">下一課：8 找尋失落的水源</button></div>
+</section>
+<section class="ch" id="c8">
+<p class="kick">第八課</p><h2>找尋失落的水源　亞榮隆‧撒可努</h2>
+<p class="one">一位排灣族作家，寫族人和大自然相處的智慧，也表現原住民族的文化。</p>
+<figure><svg viewBox="0 0 760 340" role="img" aria-label="原住民文學三個重點"><g class="hot" data-k="w-lit" data-ic="book"><rect class="bx" x="10" y="20" width="230" height="130" rx="10"/><text x="125" y="100" text-anchor="middle" class="t2">原住民族文學</text><text x="125" y="128" text-anchor="middle" class="t3">部落、文化</text></g><g class="hot" data-k="w-nat" data-ic="tree"><rect class="bx2" x="265" y="20" width="230" height="130" rx="10"/><text x="380" y="100" text-anchor="middle" class="t2">人和自然</text><text x="380" y="128" text-anchor="middle" class="t3">和諧相處</text></g><g class="hot" data-k="w-water" data-ic="river"><rect class="bx4" x="520" y="20" width="230" height="130" rx="10"/><text x="635" y="100" text-anchor="middle" class="t2">水源</text><text x="635" y="128" text-anchor="middle" class="t3">生命的根</text></g><path class="ar" d="M380 158L380 190"/><g class="hot" data-k="w-pai" data-ic="mountain"><rect class="bx" x="200" y="194" width="360" height="132" rx="10"/><text x="380" y="280" text-anchor="middle" class="t1">作者是排灣族</text><text x="380" y="308" text-anchor="middle" class="t3">臺灣原住民族之一</text></g></svg><figcaption>點每格看說明。</figcaption></figure><h3>重點卡片</h3><div class="cards"><div class="cd" data-k="a-ya" data-ic="pen"><b>作者：亞榮隆‧撒可努</b><p>排灣族作家。</p></div><div class="cd" data-k="w-pai" data-ic="mountain"><b>排灣族</b><p>臺灣原住民族之一。</p></div><div class="cd" data-k="w-lit" data-ic="book"><b>原住民族文學</b><p>寫部落、文化、自然。</p></div></div><h3>口訣</h3><ul class="kz"><li data-k="k-8">部落、文化、自然</li></ul><h3>容易搞混</h3><ul class="trap"><li>作者是<b>排灣族</b>。不要和阿美、泰雅、布農等其他族群混在一起。</li><li>這課是<b>散文</b>，不是小說，也不是新詩。</li><li>「找水源」不只是找水，背後談的是人和自然的關係。</li></ul><p class="note">這頁是依課程計畫和公開資料自己整理的，不是課本原文。課文細節請對照課本和老師講的。</p>
+<div class="go"><button data-nav="7">上一課</button><button data-nav="9">下一課：9 一棵開花的樹</button></div>
+</section>
+<section class="ch" id="c9">
+<p class="kick">第九課</p><h2>一棵開花的樹　席慕蓉</h2>
+<p class="one">用一棵樹開花的畫面，寫出一份等待與愛的心情，是一首很美的新詩。</p>
+<figure><svg viewBox="0 0 760 330" role="img" aria-label="新詩和近體詩比較"><text x="190" y="26" text-anchor="middle" class="t1">近體詩</text><text x="570" y="26" text-anchor="middle" class="t1">新詩</text><g class="hot" data-k="n-cmp"><rect class="bx" x="10" y="40" width="350" height="56" rx="10"/><text x="185" y="78" text-anchor="middle" class="t3">句數、字數固定</text></g><g class="hot" data-k="n-cmp"><rect class="bx2" x="400" y="40" width="350" height="56" rx="10"/><text x="575" y="78" text-anchor="middle" class="t3">句數、字數不限</text></g><g class="hot" data-k="n-cmp"><rect class="bx" x="10" y="106" width="350" height="56" rx="10"/><text x="185" y="144" text-anchor="middle" class="t3">要講平仄、押韻</text></g><g class="hot" data-k="n-cmp"><rect class="bx2" x="400" y="106" width="350" height="56" rx="10"/><text x="575" y="144" text-anchor="middle" class="t3">不講平仄，押不押韻都行</text></g><g class="hot" data-k="n-cmp"><rect class="bx" x="10" y="172" width="350" height="56" rx="10"/><text x="185" y="210" text-anchor="middle" class="t3">絕句 4 句、律詩 8 句</text></g><g class="hot" data-k="n-cmp"><rect class="bx2" x="400" y="172" width="350" height="56" rx="10"/><text x="575" y="210" text-anchor="middle" class="t3">自由分行</text></g><g class="hot" data-k="n-img"><rect class="bx4" x="10" y="246" width="350" height="70" rx="10"/><text x="185" y="293" text-anchor="middle" class="t2">共同點：都會用意象</text></g><g class="hot" data-k="n-tree"><rect class="bx4" x="400" y="246" width="350" height="70" rx="10"/><text x="575" y="293" text-anchor="middle" class="t2">這首：樹＝等待的我</text></g></svg><figcaption>左邊近體詩，右邊新詩。點格子看說明。</figcaption></figure><h3>重點卡片</h3><div class="cards"><div class="cd" data-k="a-xi" data-ic="pen"><b>作者：席慕蓉</b><p>詩人、畫家，《七里香》。</p></div><div class="cd" data-k="n-new" data-ic="pen"><b>新詩</b><p>自由，不講平仄。</p></div><div class="cd" data-k="n-img" data-ic="tree"><b>意象</b><p>具體的東西寫感情。</p></div><div class="cd" data-k="n-tree" data-ic="tree"><b>這首詩</b><p>樹、花，寫等待與愛。</p></div></div><h3>口訣</h3><ul class="kz"><li data-k="k-9">新詩自由、意象寫情</li></ul><h3>容易搞混</h3><ul class="trap"><li>新詩可以押韻，只是<b>不一定要</b>。</li><li>意象是詩裡<b>具體的東西</b>（樹、花），不是詩的主題；主題是它代表的感情。</li><li>這首是<b>愛情詩</b>，不要寫成親情或友情。</li></ul><p class="note">這頁是依課程計畫和公開資料自己整理的；詩的原文有版權，我沒有放進來，不是課本原文。課文細節請對照課本和老師講的。</p>
+<div class="go"><button data-nav="8">上一課</button><button data-nav="10">下一課：10 畫的哀傷</button></div>
+</section>
+<section class="ch" id="c10">
+<p class="kick">第十課</p><h2>畫的哀傷</h2>
+<p class="one">一篇少年小說，用「我」的獨白，讓我們感受人物的心情。</p>
+<figure><svg viewBox="0 0 760 300" role="img" aria-label="小說三要素和人稱"><g class="hot" data-k="x-3"><rect class="bx4" x="10" y="20" width="500" height="86" rx="10"/><text x="260" y="62" text-anchor="middle" class="t1">小說三要素</text><text x="260" y="94" text-anchor="middle" class="t2">人物 ‧ 情節 ‧ 環境</text></g><g class="hot" data-k="x-teen"><rect class="bx" x="530" y="20" width="220" height="86" rx="10"/><text x="640" y="78" text-anchor="middle" class="t1">少年小說</text></g><g class="hot" data-k="x-p1"><rect class="bx2" x="10" y="130" width="240" height="86" rx="10"/><text x="130" y="174" text-anchor="middle" class="t1">第一人稱</text><text x="130" y="202" text-anchor="middle" class="t3">用「我」說</text></g><g class="hot" data-k="x-p3"><rect class="bx2" x="270" y="130" width="240" height="86" rx="10"/><text x="390" y="174" text-anchor="middle" class="t1">第三人稱</text><text x="390" y="202" text-anchor="middle" class="t3">用「他」說</text></g><g class="hot" data-k="x-contrast"><rect class="bx" x="530" y="130" width="220" height="86" rx="10"/><text x="640" y="174" text-anchor="middle" class="t1">對比</text><text x="640" y="202" text-anchor="middle" class="t3">相反放一起</text></g><text x="380" y="262" text-anchor="middle" class="t3">標題「畫的哀傷」是線索：要看課文才知道為什麼</text></svg><figcaption>點每格看說明。</figcaption></figure><h3>重點卡片</h3><div class="cards"><div class="cd" data-k="x-3" data-ic="book"><b>小說三要素</b><p>人物、情節、環境。</p></div><div class="cd" data-k="x-p1" data-ic="people"><b>第一人稱</b><p>用「我」說故事。</p></div><div class="cd" data-k="x-contrast" data-ic="rain"><b>對比</b><p>相反放一起。</p></div><div class="cd" data-k="x-title" data-ic="book"><b>標題線索</b><p>畫＋哀傷。</p></div></div><h3>口訣</h3><ul class="kz"><li data-k="k-10">人物、情節、環境</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>第一人稱</b>是「我」說，作者和故事裡的「我」不一定是同一個人。</li><li><b>環境</b>不只是地點，也包括時間和氣氛。</li><li>這課的作者和劇情我沒查到可靠資料，沒有寫。請看課本。</li></ul><p class="note">這頁是依課程計畫和公開資料自己整理的，不是課本原文。課文細節請對照課本和老師講的。</p>
+<div class="go"><button data-nav="9">上一課</button><button data-nav="11">下一課：修辭</button></div>
+</section>
+<section class="ch" id="c11">
+<p class="kick">小練習</p><h2>修辭怎麼認</h2>
+<p class="one">修辭就是讓句子更生動的方法。看見句子，要能指出是哪一種。</p>
+<figure><svg viewBox="0 0 760 340" role="img" aria-label="八種常見修辭"><g class="hot" data-k="m-simile" data-ic="people"><rect class="bx" x="10" y="10" width="170" height="150" rx="10"/><text x="95" y="96" text-anchor="middle" class="t1">譬喻</text><text x="95" y="124" text-anchor="middle" class="t3">像、如、似</text></g><g class="hot" data-k="m-person" data-ic="people"><rect class="bx4" x="195" y="10" width="170" height="150" rx="10"/><text x="280" y="96" text-anchor="middle" class="t1">擬人</text><text x="280" y="124" text-anchor="middle" class="t3">物當成人</text></g><g class="hot" data-k="m-hyper" data-ic="mountain"><rect class="bx" x="380" y="10" width="170" height="150" rx="10"/><text x="465" y="96" text-anchor="middle" class="t1">誇飾</text><text x="465" y="124" text-anchor="middle" class="t3">故意誇大</text></g><g class="hot" data-k="m-sense" data-ic="eye"><rect class="bx4" x="565" y="10" width="170" height="150" rx="10"/><text x="650" y="96" text-anchor="middle" class="t1">摹寫</text><text x="650" y="124" text-anchor="middle" class="t3">五感</text></g><g class="hot" data-k="m-contrast" data-ic="peony"><rect class="bx4" x="10" y="172" width="170" height="150" rx="10"/><text x="95" y="258" text-anchor="middle" class="t1">映襯</text><text x="95" y="286" text-anchor="middle" class="t3">相反放一起</text></g><g class="hot" data-k="m-ask" data-ic="question"><rect class="bx" x="195" y="172" width="170" height="150" rx="10"/><text x="280" y="258" text-anchor="middle" class="t1">設問</text><text x="280" y="286" text-anchor="middle" class="t3">問句</text></g><g class="hot" data-k="m-para" data-ic="scroll"><rect class="bx4" x="380" y="172" width="170" height="150" rx="10"/><text x="465" y="258" text-anchor="middle" class="t1">排比</text><text x="465" y="286" text-anchor="middle" class="t3">三句以上</text></g><g class="hot" data-k="m-redup" data-ic="wave"><rect class="bx" x="565" y="172" width="170" height="150" rx="10"/><text x="650" y="258" text-anchor="middle" class="t1">疊字</text><text x="650" y="286" text-anchor="middle" class="t3">相鄰重複</text></g></svg><figcaption>八種修辭，點每格看定義、例句和小技巧。</figcaption></figure><h3>怎麼分辨（一張表）</h3><table><tr><th>看到…</th><th>想到…</th></tr><tr><td>像、如、似、是</td><td>譬喻</td></tr><tr><td>把物當成人</td><td>擬人</td></tr><tr><td>說得太誇張、不可能</td><td>誇飾</td></tr><tr><td>看到、聽到、聞到、嚐到、摸到</td><td>摹寫</td></tr><tr><td>兩個相反的東西放一起</td><td>映襯</td></tr><tr><td>句子是問句</td><td>設問（再分提問、激問、懸問）</td></tr><tr><td>三句以上結構相似</td><td>排比</td></tr><tr><td>同一個字連在一起</td><td>疊字</td></tr></table><h3>重點卡片</h3><div class="cards"><div class="cd" data-k="m-other" data-ic="speech"><b>其他修辭</b><p>引用、層遞、轉化。</p></div></div><h3>口訣</h3><ul class="kz"><li data-k="k-11a">譬像是，擬人當人</li><li data-k="k-11b">三句相似是排比</li><li data-k="k-11c">相反放一起是映襯</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>譬喻</b>和<b>摹寫</b>可以同時出現：「雨聲像小鼓」有聲音（摹寫），也有比（譬喻）。</li><li><b>排比</b>要三句以上；兩句只是<b>對偶</b>。</li><li><b>激問</b>的答案在問題的反面；<b>懸問</b>沒有答案；<b>提問</b>自己回答。</li><li><b>疊字</b>是相鄰；<b>類疊</b>是隔開。</li></ul><p class="note">這頁是依課程計畫和公開資料自己整理的，不是課本原文。課文細節請對照課本和老師講的。</p>
+<div class="go"><button data-nav="10">上一課</button></div>
+</section>
+</main>
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg';
+var IC={
+mountain:'<path class="i1" d="M4 50L22 14L32 32L40 22L56 50Z"/><path class="is" d="M16 26l6-5 6 7"/>',
+river:'<path class="i3" d="M6 8h48v44H6z" opacity=".4"/><path class="is" d="M16 6c18 8-12 14 4 24s-8 14 6 24"/><path class="is" d="M34 6c10 10-10 14 2 24s-4 14 10 24"/>',
+rain:'<path class="i1" d="M16 34a10 10 0 0 1 2-20a14 14 0 0 1 26 4a9 9 0 0 1-2 16z"/><path class="is" d="M18 42l-3 8M30 42l-3 8M42 42l-3 8"/>',
+sun:'<circle class="i2" cx="30" cy="30" r="11"/><path class="is" d="M30 6v8M30 46v8M6 30h8M46 30h8M13 13l6 6M41 41l6 6M47 13l-6 6M19 41l-6 6"/>',
+snow:'<path class="is" d="M30 6v48M8 18l44 24M8 42l44-24"/><circle class="id" cx="30" cy="30" r="3"/>',
+people:'<circle class="i2" cx="20" cy="16" r="8"/><path class="i1" d="M6 52c0-16 28-16 28 0z"/><circle class="i2" cx="42" cy="22" r="7"/><path class="i1" d="M32 52c0-13 24-13 24 0z"/>',
+city:'<rect class="i1" x="6" y="22" width="16" height="32"/><rect class="i2" x="24" y="8" width="18" height="46"/><rect class="i1" x="44" y="28" width="12" height="26"/><path class="is" d="M30 16h6M30 26h6M30 36h6M10 30h8M10 40h8"/>',
+wheat:'<path class="is" d="M30 54V14"/><path class="i2" d="M30 18c-8-2-10-8-10-12c8 0 10 6 10 12zM30 18c8-2 10-8 10-12c-8 0-10 6-10 12zM30 30c-8-2-10-8-10-12c8 0 10 6 10 12zM30 30c8-2 10-8 10-12c-8 0-10 6-10 12zM30 42c-8-2-10-8-10-12c8 0 10 6 10 12zM30 42c8-2 10-8 10-12c-8 0-10 6-10 12z"/>',
+rice:'<path class="i3" d="M4 38h52c0 12-10 18-26 18S4 50 4 38z"/><path class="is" d="M14 34c2-14 8-22 16-26M30 34c0-12 4-20 12-24M44 34c-2-8-6-14-12-18"/>',
+factory:'<path class="i1" d="M6 54V28l14 8V28l14 8V28l14 8V12h8v42z"/><path class="is" d="M16 46h6M30 46h6M44 46h6"/>',
+ship:'<path class="i1" d="M6 38h48l-8 14H14z"/><path class="is" d="M30 36V8l16 22H30M22 36V16L10 36"/><path class="is" d="M2 56c6-4 10 4 16 0s10 4 16 0 10 4 16 0 6 2 8 0"/>',
+train:'<rect class="i1" x="10" y="8" width="40" height="36" rx="10"/><rect class="i2" x="16" y="14" width="28" height="14" rx="3"/><circle class="id" cx="20" cy="36" r="3"/><circle class="id" cx="40" cy="36" r="3"/><path class="is" d="M14 54l6-10M46 54l-6-10M8 54h44"/>',
+quake:'<path class="is" d="M4 30l8-10 6 18 8-24 6 26 8-20 6 12 8-4"/><path class="i1" d="M4 44h52v10H4z"/><path class="is" d="M20 44l4 10M38 44l-4 10"/>',
+wave:'<path class="is" d="M2 22c6-8 10 8 16 0s10 8 16 0 10 8 16 0 6 4 8 0M2 36c6-8 10 8 16 0s10 8 16 0 10 8 16 0 6 4 8 0M2 50c6-8 10 8 16 0s10 8 16 0 10 8 16 0 6 4 8 0"/>',
+cow:'<path class="i2" d="M10 22h34l8 6v14H44v10h-6V42H22v10h-6V42H8V28z"/><path class="is" d="M44 22l4-8M14 22l-4-8M50 30h.1"/><path class="i1" d="M20 28h8v6h-8z"/>',
+tree:'<path class="i3" d="M30 6L12 32h10L8 50h44L38 32h10z"/><path class="i2" d="M26 50h8v6h-8z"/>',
+desert:'<circle class="i2" cx="44" cy="14" r="8"/><path class="i2" d="M2 52c8-14 16-22 26-14c8 6 14 4 30 14z"/><path class="is" d="M2 56h56"/>',
+yak:'<path class="i1" d="M8 20c-2 8 0 14 4 14l2 16h6l-1-12h18l-1 12h6l3-16c8 0 10-10 6-18-2 6-6 8-12 8H20c-4 0-8-2-12-4z"/><path class="is" d="M8 20c-4-4-6-8-4-12M44 20c4-4 6-8 4-12"/>',
+camel:'<path class="i2" d="M6 30c4-2 6 2 10 0 2-6 6-8 10-4 2-6 8-6 10 0 4-4 8 0 8 6l8-12 2 4-6 12-2 18h-6l-2-14H22l-2 14h-6l-2-18z"/>',
+coin:'<circle class="i2" cx="30" cy="30" r="22"/><circle class="is" cx="30" cy="30" r="15"/><path class="is" d="M30 20v20M24 26h12M24 34h12"/>',
+book:'<path class="i1" d="M6 10h20c4 0 4 4 4 4v40s0-4-4-4H6zM54 10H34c-4 0-4 4-4 4v40s0-4 4-4h20z"/>',
+flag:'<path class="is" d="M14 6v50"/><path class="i2" d="M14 8h34l-8 12 8 12H14z"/>',
+house:'<path class="i1" d="M8 30L30 8l22 22v24H8z"/><path class="i2" d="M24 54V38h12v16z"/>',
+plane:'<path class="i1" d="M54 8L6 28l16 6 6 18 8-12 14 8z"/><path class="is" d="M22 34L54 8"/>',
+compass:'<circle class="i1" cx="30" cy="30" r="24"/><path class="i2" d="M30 10l7 20-7 20-7-20z"/><circle class="id" cx="30" cy="30" r="3"/>',
+baby:'<circle class="i2" cx="30" cy="22" r="14"/><path class="i1" d="M10 56c0-18 40-18 40 0z"/><path class="is" d="M24 22h.1M36 22h.1M25 28c3 3 7 3 10 0"/>',
+elder:'<circle class="i2" cx="30" cy="16" r="10"/><path class="i1" d="M16 54c0-18 28-18 28 0z"/><path class="is" d="M46 26v30M44 26h6M22 16h.1M34 16h.1"/>',
+truck:'<path class="i1" d="M4 16h30v26H4zM34 24h14l8 10v8H34z"/><circle class="i2" cx="16" cy="46" r="6"/><circle class="i2" cx="44" cy="46" r="6"/>',
+chip:'<rect class="i1" x="14" y="14" width="32" height="32" rx="4"/><rect class="i2" x="22" y="22" width="16" height="16"/><path class="is" d="M20 6v8M30 6v8M40 6v8M20 46v8M30 46v8M40 46v8M6 20h8M6 30h8M6 40h8M46 20h8M46 30h8M46 40h8"/>',
+car:'<path class="i1" d="M6 38l6-14h36l6 14v8H6z"/><circle class="i2" cx="18" cy="46" r="6"/><circle class="i2" cx="44" cy="46" r="6"/><path class="is" d="M16 28h28"/>',
+temple:'<path class="i1" d="M4 24L30 8l26 16z"/><path class="i2" d="M10 28h40v6H10z"/><path class="is" d="M16 34v20M30 34v20M44 34v20M6 54h48"/>',
+fish:'<path class="i1" d="M6 30c10-14 26-14 36 0c-10 14-26 14-36 0zM42 30l12-10v20z"/><circle class="id" cx="18" cy="27" r="2.5"/>',
+fuji:'<path class="i1" d="M2 52L24 12h12l22 40z"/><path class="i2" d="M16 28l8-16h12l8 16-8-4-6 4-6-4z"/>',
+map:'<path class="i1" d="M6 12l16-4 16 6 16-4v38l-16 4-16-6-16 4z"/><path class="is" d="M22 8v38M38 14v38"/>',
+leaf:'<path class="i3" d="M10 50C8 24 24 8 52 8c0 28-16 44-42 42z"/><path class="is" d="M10 50L40 20"/>',
+smoke:'<path class="i1" d="M14 54V30h14v24zM34 54V22h14v32z"/><path class="is" d="M20 24c-6-6 6-8 0-14M40 16c-6-6 6-8 0-14"/>'
+};
+IC['eye']='<path class="i1" d="M4 30Q30 8 56 30Q30 52 4 30Z"/><circle class="i2" cx="30" cy="30" r="9"/><circle class="id" cx="30" cy="30" r="3.5"/>';
+IC['ear']='<path class="i1" d="M18 24a12 12 0 0 1 24 0c0 10-8 12-8 20a7 7 0 0 1-14 0"/><path class="is" d="M30 26a4 4 0 0 1 8 0c0 4-4 5-4 8"/>';
+IC['nose']='<path class="i1" d="M30 6L20 40c-2 6 4 10 10 10s12-4 10-10z"/><circle class="id" cx="25" cy="43" r="2"/><circle class="id" cx="35" cy="43" r="2"/>';
+IC['mouth']='<path class="i1" d="M6 24c8-8 40-8 48 0c-4 22-44 22-48 0z"/><path class="i2" d="M20 36c4 10 16 10 20 0z"/>';
+IC['hand']='<path class="i1" d="M14 30V16a4 4 0 0 1 8 0v10V10a4 4 0 0 1 8 0v16V12a4 4 0 0 1 8 0v16V20a4 4 0 0 1 8 0v18c0 12-8 18-18 18s-14-6-18-14z"/>';
+IC['lotus']='<path class="i2" d="M30 48C16 46 8 36 8 26c10 0 18 6 22 14c4-8 12-14 22-14c0 10-8 20-22 22z"/><path class="i1" d="M30 46C22 38 22 22 30 8c8 14 8 30 0 38z"/><path class="is" d="M8 54h44"/>';
+IC['chrys']='<circle class="i2" cx="30" cy="26" r="7"/><path class="is" d="M30 4v12M30 36v8M8 26h12M40 26h12M14 10l8 8M38 34l8 6M46 10l-8 8M22 34l-8 6"/><path class="is" d="M30 44v14"/>';
+IC['peony']='<circle class="i2" cx="30" cy="30" r="22"/><circle class="i1" cx="30" cy="30" r="14"/><circle class="i2" cx="30" cy="30" r="6"/>';
+IC['bird']='<path class="i1" d="M6 34c10-14 28-16 40-6l8-4-4 12c-4 14-20 22-34 16z"/><circle class="id" cx="40" cy="27" r="2.2"/><path class="is" d="M28 52l-4 6M36 50l-2 8"/>';
+IC['scroll']='<rect class="i2" x="12" y="6" width="36" height="48" rx="4"/><path class="is" d="M20 20h20M20 30h20M20 40h12"/>';
+IC['pen']='<path class="i1" d="M8 52l4-14L40 10l10 10L22 48z"/><path class="is" d="M34 16l10 10"/>';
+IC['heart']='<path class="i2" d="M30 52C8 36 6 18 18 12c6-3 10 0 12 6c2-6 6-9 12-6c12 6 10 24-12 40z"/>';
+IC['clock']='<circle class="i1" cx="30" cy="30" r="22"/><path class="is" d="M30 16v15l10 6"/>';
+IC['question']='<circle class="i1" cx="30" cy="30" r="22"/><path class="is" d="M23 24c0-6 14-6 14 1c0 6-7 6-7 12"/><circle class="id" cx="30" cy="45" r="2.5"/>';
+IC['scale']='<path class="is" d="M30 8v42M14 52h32M12 16h36"/><path class="i2" d="M4 32l8-16 8 16z"/><path class="i2" d="M40 32l8-16 8 16z"/>';
+IC['drop']='<path class="i1" d="M30 6C20 22 14 30 14 38a16 16 0 0 0 32 0C46 30 40 22 30 6z"/>';
+IC['speech']='<path class="i1" d="M8 10h44v30H28l-10 10V40H8z"/><path class="is" d="M16 20h28M16 30h18"/>';
+var DB={"s-see": ["視覺摹寫", [["eye", "看到"]], ["把「看到的」寫出來：顏色、形狀、光影、動作。", "例（自己編的）：夕陽把雲染成橘紅色，像一鍋燒開的湯。", "西北雨來之前，天色先變暗、雲先變黑，這就是用眼睛觀察。"], "題目問「用哪種感官」，先找句子裡的顏色、形狀、亮暗。"], "s-hear": ["聽覺摹寫", [["ear", "聽到"]], ["把「聽到的」寫出來：聲音大小、節奏、聲音像什麼。", "例（自己編的）：雨點滴滴答答敲著屋簷，像有人在彈小鼓。", "雨聲、雷聲、風聲、蟲鳴，都是聽覺。"], "聲音詞（滴答、嘩啦、轟隆）通常就是聽覺摹寫。"], "s-smell": ["嗅覺摹寫", [["nose", "聞到"]], ["把「聞到的」寫出來：香、臭、泥土味。", "例（自己編的）：一場雨過後，空氣裡有泥土和青草的味道。"], "有「香、臭、味道」的句子，先想嗅覺。"], "s-taste": ["味覺摹寫", [["mouth", "嚐到"]], ["把「嚐到的」寫出來：酸、甜、苦、辣、鹹。", "例（自己編的）：檸檬酸得讓人皺起眉頭。"], "酸甜苦辣鹹＝味覺。"], "s-touch": ["觸覺摹寫", [["hand", "摸到、感覺到"]], ["把「摸到或皮膚感覺到的」寫出來：冷、熱、軟、硬、濕。", "例（自己編的）：冰涼的雨滴打在臉上，癢癢的。"], "冷熱軟硬濕滑＝觸覺。"], "f-obs": ["第一步：先觀察", [["eye", "看"], ["ear", "聽"], ["leaf", "想"]], ["寫景不是亂寫，要先停下來看、聽、感覺。", "作者把西北雨寫得像在現場，是因為他觀察得很細。", "小提醒：同一個景，不同時間看起來不一樣。", "（西北雨：夏天午後常見的陣雨，來得快、去得快，範圍通常不大。）"], "題目常問「作者用什麼方法寫景」：先看有沒有寫出感官細節。"], "f-assoc": ["第二步：聯想", [["rain", "雨"], ["people", "像什麼"]], ["看到一個景，再想到別的東西，用比喻或擬人寫出來。", "例（自己編的）：雲像一群黑色的大象，慢慢踩過天空。", "這就是把觀察變成生動的句子。"], "「像、如」多半是譬喻；把雲、風當人寫，是擬人。"], "f-write": ["第三步：寫生動", [["book", "寫"], ["rain", "雨"]], ["把觀察和聯想放進句子：用摹寫（五感）、譬喻、擬人、誇飾。", "句子短一點、有聲音、有顏色，就比較有畫面。"], ""], "a-chen": ["作者：陳冠學", [["tree", "田園"]], ["陳冠學是臺灣作家，以寫田園生活和大自然聞名。", "文章風格：細緻、安靜，常寫鳥、蟲、風、雨。", "這課選自他寫田園的散文（課本只選一部分）。"], "作者名和文體（散文）要記。"], "a-sw": ["文體：散文（寫景抒情）", [["leaf", "寫景"], ["heart", "抒情"]], ["散文：形式比較自由，可以寫景、記事、說理、抒情。", "這課偏「寫景抒情」：邊寫景物，邊讓人感覺到作者的心情。"], ""], "k-1a": ["口訣：寫景三步", [["eye", "觀察"], ["leaf", "聯想"], ["book", "寫出"]], ["先觀察、再聯想、再寫出來。", "考試想到寫景，就想：看到什麼？聽到什麼？像什麼？"], ""], "k-1b": ["口訣：摹寫五感", [["eye", "視"], ["ear", "聽"], ["nose", "嗅"], ["mouth", "味"], ["hand", "觸"]], ["視、聽、嗅、味、觸。", "口訣：「視聽嗅味觸」，一句一種感官。"], ""], "p-poem": ["詩分兩大類", [["scroll", "古體詩"], ["book", "近體詩"]], ["古體詩（古詩）：句數、字數、平仄、押韻比較自由。", "近體詩：唐代成熟，有固定格律，分「絕句」和「律詩」。", "新詩是現代才有的，不在這兩類裡。"], "先分「古體」和「近體」，再分絕句和律詩。"], "p-old": ["古體詩（古詩）", [["scroll", "古詩"]], ["比較自由：句數不一定、平仄不嚴格。", "《古詩十九首》就是漢代的五言古詩。", "注意：「古詩」有時指「古體詩」，有時泛指古代的詩，要看題目。"], ""], "p-new": ["近體詩", [["book", "近體"]], ["有一定規矩：句數、字數、平仄、押韻。", "分兩種：絕句（4 句）、律詩（8 句）。", "每句 5 個字叫五言，7 個字叫七言，所以有五絕、七絕、五律、七律。"], ""], "p-jue": ["絕句：4 句", [["scroll", "4 句"]], ["一首 4 句。", "每句 5 字＝五言絕句（五絕），每句 7 字＝七言絕句（七絕）。", "要押韻、講平仄，但不一定要對仗。"], "數句數：4 句絕句。"], "p-lv": ["律詩：8 句", [["scroll", "8 句"], ["scale", "對仗"]], ["一首 8 句，每 2 句叫一聯，共 4 聯：首聯、頷聯、頸聯、尾聯。", "中間兩聯（頷聯、頸聯）要對仗：詞性和結構相對。", "每句 5 字＝五律，7 字＝七律。"], "律詩 8 句＋中間兩聯對仗。"], "p-19": ["《古詩十九首》", [["scroll", "漢代"], ["heart", "情感"]], ["漢代的五言古詩，一共 19 首，多半不知道作者是誰。", "內容常寫離別、思念、人生短暫的感嘆。", "後人把它看成五言詩的重要起點。"], "記：漢代、五言、古體詩、作者多不詳。"], "p-bai": ["白居易", [["pen", "詩人"], ["people", "百姓"]], ["唐代詩人，寫過很多貼近生活、關心百姓的詩，特別是「諷諭詩」（用詩勸告、批評社會）。", "他的詩有名的特色是淺白，容易懂。", "這課選的白居易詩，重點是「孝順」。"], "題目常問「作者是誰、哪個朝代」：白居易＝唐代。"], "p-tuo": ["託物寄意", [["bird", "物"], ["heart", "意"]], ["借一件東西，說出心裡想說的話。", "例（自己編的）：看到老樹還開花，就想到人也要不放棄。", "這是古詩常用的寫法：不直接講，用物來講。"], "託物寄意＝借物說心情。《愛蓮說》也用這種方式（藉物言志）。"], "p-fan": ["反哺", [["bird", "小烏鴉"], ["elder", "老烏鴉"]], ["相傳小烏鴉長大後，會找食物來餵老烏鴉。", "所以「反哺」用來比喻子女長大後孝順、報答父母。", "近義：孝順、報答。"], "反哺＝孝順，不要選成「欺負」。"], "k-2a": ["口訣：絕四律八", [["scroll", "絕句 4"], ["scroll", "律詩 8"]], ["絕句 4 句，律詩 8 句。", "五言每句 5 字，七言每句 7 字。", "算總字數：五絕 20 字、七絕 28 字、五律 40 字、七律 56 字。"], ""], "k-2b": ["口訣：古自由、近有格", [["scroll", "古體"], ["book", "近體"]], ["古體詩比較自由；近體詩有格律（句數、平仄、押韻）。"], ""], "r-line": ["這課的寫法：從雨天想到回憶", [["rain", "雨天"], ["house", "家鄉"], ["heart", "心情"]], ["作者用雨天的景象和聲音，帶出小時候的回憶和對家人的思念。", "這種文章叫「懷舊散文」：現在的事物勾起過去的記憶。", "讀的時候可以畫時間線：現在（下雨）→ 過去（回憶）→ 現在（感受）。"], "問「作者為什麼喜歡下雨天」：從回憶和心情裡找答案，不要只看雨本身。"], "r-now": ["現在：下雨天", [["rain", "雨"]], ["先寫眼前的雨：聲音、景色、氣氛。", "雨聲是引子，用來帶出回憶。"], ""], "r-past": ["過去：回憶", [["house", "家鄉"], ["people", "親人"]], ["雨天讓作者想起家鄉和親人。", "回憶是整篇的重點，感情也最深。"], ""], "r-back": ["回到現在：感受", [["heart", "心情"]], ["最後回到眼前，說出雨天對作者的意義：溫暖、思念。", "結尾常有點出主旨的句子。"], ""], "a-qj": ["作者：琦君", [["pen", "作家"]], ["琦君是臺灣女作家，文章常寫思鄉、親情和童年。", "代表作之一有《橘子紅了》。", "風格：溫柔、有人情味。"], "作者名和主題（思鄉、親情）要記。"], "a-nostal": ["文體：懷舊散文", [["house", "懷舊"]], ["用景物或東西，勾起過去的記憶，表達思念。", "常見關鍵詞：家鄉、童年、母親（或家人）、思念。"], ""], "h-simile": ["譬喻", [["people", "比"]], ["把兩樣東西拿來比，讓人更容易想像。", "例（自己編的）：雨絲像一根根銀線。", "常見喻詞：像、好像、如、似。"], "有「像、如、似」，多半是譬喻。"], "h-person": ["擬人", [["people", "像人"]], ["把不是人的東西，寫得像人一樣會想、會說、會動。", "例（自己編的）：雨滴在窗上跳舞，輕聲和我說話。"], "東西做了「人才會做的事」，就是擬人。"], "h-redup": ["疊字", [["wave", "重複"]], ["同一個字連在一起重複，讓句子有節奏、更生動。", "例：滴滴答答、輕輕、慢慢、紛紛。", "疊字是「相鄰重複」。"], "疊字讓句子有聲音感和節奏感。"], "k-3": ["口訣：雨天回憶三格", [["rain", "雨"], ["house", "回憶"], ["heart", "心情"]], ["現在（下雨）→ 回憶（家鄉、親人）→ 現在（感受）。"], ""], "l-ju": ["菊：花之隱逸者", [["chrys", "菊"], ["house", "隱居"]], ["隱逸＝離開官場和世俗，安靜過日子的人。", "晉代的陶淵明愛菊，所以菊用來象徵隱士。", "作者說：菊是花中的「隱逸者」。"], "菊＝隱逸，愛菊的人是陶淵明。"], "l-mu": ["牡丹：花之富貴者", [["peony", "牡丹"], ["coin", "富貴"]], ["牡丹花大、顏色豔，象徵榮華富貴。", "作者說：從唐代以來，很多人都很愛牡丹。", "作者用牡丹代表追求富貴的世俗風氣。"], "牡丹＝富貴，愛牡丹的是「世人」。"], "l-lian": ["蓮：花之君子者", [["lotus", "蓮"], ["people", "君子"]], ["作者說自己「獨愛」蓮：蓮是花中的君子。", "蓮有許多特徵，每一個都象徵君子的品格（看下面那張對照圖）。", "整篇是「藉物言志」：借蓮說出自己想做的人。"], "蓮＝君子，愛蓮的人是作者周敦頤。"], "l-1": ["出淤泥而不染", [["lotus", "蓮"], ["leaf", "乾淨"]], ["蓮長在爛泥裡，花卻乾乾淨淨。", "象徵：君子生活在不好的環境，也不被帶壞。"], ""], "l-2": ["濯清漣而不妖", [["drop", "水"], ["lotus", "蓮"]], ["在清水裡洗過，卻不嬌媚豔麗。", "象徵：君子外表樸素、不炫耀、不矯飾。"], ""], "l-3": ["中通外直", [["leaf", "莖"], ["scale", "正直"]], ["蓮的莖中間是空的，外形筆直。", "象徵：君子心胸通達、做人正直。"], "「中通」是內心，「外直」是行為。"], "l-4": ["不蔓不枝", [["leaf", "不亂長"]], ["莖不亂爬藤，也不亂分枝。", "象徵：君子不亂攀附、不亂拉關係。"], ""], "l-5": ["香遠益清", [["nose", "香味"], ["wave", "傳遠"]], ["香氣傳得越遠，越覺得清香。", "象徵：君子的名聲和品德，傳得越遠越被人敬重。"], ""], "l-6": ["亭亭淨植、可遠觀而不可褻玩", [["lotus", "立"], ["people", "尊重"]], ["蓮高高直立、乾乾淨淨地長在水中。", "只可以遠遠欣賞，不可以隨便玩弄、輕慢。", "象徵：君子令人敬重，不能被隨便輕視。"], "「褻玩」＝輕慢地玩弄。"], "a-zhou": ["作者：周敦頤", [["pen", "理學家"]], ["北宋人，是宋代理學（講道德和人生道理的學問）的重要人物。", "代表著作有《太極圖說》《通書》。", "《愛蓮說》是他很短的一篇名文。"], "周敦頤＝北宋＝愛蓮說。"], "a-lun": ["文體：論說文（藉物言志）", [["scroll", "說理"], ["lotus", "借蓮"]], ["這篇很短，是「說」體文（說明自己的想法）。", "寫法：先介紹菊、牡丹，再寫蓮，最後用感嘆收尾。", "藉物言志：借東西說出自己的志向（想做什麼樣的人）。"], "藉物言志＝借物說志向；不是單純寫花。"], "k-4a": ["口訣：菊隱牡丹富，蓮是君子", [["chrys", "菊 隱逸"], ["peony", "牡丹 富貴"], ["lotus", "蓮 君子"]], ["菊＝隱逸，牡丹＝富貴，蓮＝君子。", "愛菊：陶淵明；愛牡丹：世人；愛蓮：周敦頤。"], ""], "k-4b": ["口訣：泥不染、中通直", [["lotus", "蓮"]], ["出污泥不染＝不被環境帶壞；中通外直＝內心通達、行為正直。"], ""], "o-seq": ["順敘：照時間順序", [["clock", "時間"]], ["事情發生的先後，怎麼發生就怎麼寫：先 1、再 2、再 3。", "最常見、最好懂的寫法。", "例（自己編的）：早上起床，中午吃飯，晚上睡覺。"], "題目沒有特別提示，通常是順敘。"], "o-rev": ["倒敘：先講後來的", [["clock", "先寫結果"], ["book", "再說原因"]], ["先寫「後來的結果」或「最重要的畫面」，再回頭從頭交代。", "效果：一開頭就吸引人，讓人想知道為什麼。", "例（自己編的）：第一句先說「我哭了」，然後再說之前發生了什麼事。"], "倒敘：先放後面的事，再回頭補前面的事。"], "o-ins": ["插敘：中間插一段", [["book", "主線"], ["clock", "插入"]], ["講主要的事到一半，暫時停下，插入另一件相關的往事，再回到主線。", "效果：補充背景，讓人更了解事情。", "例（自己編的）：講到爺爺的老房子，就停下來說小時候在那裡玩的事，再回到現在。"], "插敘：在中間插進來，說完還要回到主線。"], "o-sup": ["補敘：補一句說明", [["pen", "補充"]], ["在敘述之後，用一兩句話補充交代某件事的原因或背景。", "通常很短，補完就繼續。", "例（自己編的）：「他最後沒來。（因為前一天發了高燒。）」"], "補敘是「補一句」；插敘是「插一段」。"], "o-time": ["時間管理：零碎時間", [["clock", "零碎"], ["coin", "累積"]], ["這課用「碎珠」比喻零碎的時間。", "每一小段時間看起來不值錢，但聚在一起可以做很多事。", "寫作上，作者善用名言和事例，讓說理更有說服力。（細節請看課本）"], "這課主旨：珍惜、善用零碎時間。"], "a-chen2": ["作者：陳幸蕙", [["pen", "作家"]], ["當代作家，寫過不少散文和勵志、生活感悟的文章。", "這課文體：散文，兼有說理和抒情。"], ""], "k-5": ["口訣：順倒插補", [["clock", "順"], ["clock", "倒"], ["clock", "插"], ["clock", "補"]], ["順敘＝照順序；倒敘＝先講後面；插敘＝中間插一段；補敘＝補一句。", "「倒」往前拉，「插」往中間放，「補」放在後面。"], ""], "b-obj": ["詠物：寫一個東西", [["bird", "鳥"]], ["「詠物」＝把一個東西當主角，仔細寫。", "這課主角是「鳥」：外形、聲音、動作。", "寫物不是目的，要藉它說出心情或想法。"], "詠物抒懷：先看寫什麼物，再看想表達什麼情。"], "b-feel": ["抒懷：說出感受", [["heart", "感受"]], ["「抒懷」＝說出心裡的感受、想法。", "這課作者喜歡鳥的自由自在，也寫出對自然的喜愛。", "（課文細節、詳細內容，請看課本。）"], ""], "b-meta": ["常見手法：譬喻、摹寫", [["eye", "看"], ["ear", "聽"]], ["鳥的外形像什麼？叫聲聽起來像什麼？作者常用譬喻和摹寫來寫。", "看到「像」、聽到「聲音」的描寫，就是在找手法。"], ""], "a-liang": ["作者：梁實秋", [["pen", "作家"], ["book", "雅舍小品"]], ["現代散文名家，代表作是《雅舍小品》。", "也翻譯了《莎士比亞全集》。", "散文風格：幽默、機智、有生活味。"], "梁實秋＝雅舍小品＝莎士比亞全集。"], "a-yong": ["文體：散文（詠物抒懷）", [["bird", "詠物"], ["heart", "抒懷"]], ["用寫一個東西，帶出作者的感情和想法。", "與課本常見主題：愛鳥、自然、自由。"], ""], "k-6": ["口訣：詠物抒懷", [["bird", "物"], ["heart", "情"]], ["詠物＝寫東西；抒懷＝說心情。", "「物」是工具，「情」才是重點。"], ""], "sj-5": ["《史記》五個部分", [["book", "史記"]], ["《史記》是第一部紀傳體通史，作者是西漢的司馬遷。", "從黃帝寫到漢武帝，全書分五部分：本紀、表、書、世家、列傳。", "本課的張釋之，在「列傳」裡（〈張釋之馮唐列傳〉）。"], "五部分名稱和「紀傳體通史」要背。"], "sj-ben": ["本紀：帝王的事", [["flag", "皇帝"]], ["記錄帝王（天子）的事，是全書的主線。", "例：〈高祖本紀〉。"], ""], "sj-biao": ["表：大事年表", [["scroll", "年表"]], ["用表格整理年代、人物、事件。"], ""], "sj-shu": ["書：制度、典章", [["book", "制度"]], ["記禮樂、天文、水利、經濟等制度。"], ""], "sj-shijia": ["世家：諸侯", [["city", "諸侯"]], ["記諸侯和重要家族的事。"], ""], "sj-lie": ["列傳：各種人物", [["people", "人物"]], ["記各種人物的傳記，包括官員、學者、俠客，也有外國和少數民族。", "張釋之在列傳裡。"], "「列傳」是人物傳記，最常出題。"], "sj-case1": ["事件一：驚了皇帝的馬", [["car", "馬車"], ["scale", "罰金"]], ["有人躲在橋下，皇帝的車隊經過時，驚到了皇帝的馬。", "張釋之依法判他罰金。", "文帝很生氣，覺得太輕。張釋之說：法律是天子和天下人共同遵守的，如果因為皇帝一時生氣就加重，百姓以後就不信任法律了。", "最後文帝想了想，同意了。"], "「法者，天子與天下公共」常出現在這件事裡。（課本是否選這件，要看課本）"], "sj-case2": ["事件二：偷玉環", [["coin", "玉環"], ["scale", "判決"]], ["有人偷了高廟裡的玉環。文帝很生氣，想要處罰得更重（甚至滅族）。", "張釋之依「偷宗廟器物」的法律判刑，並說刑罰要和罪行相稱。", "文帝和太后商量後，同意照張釋之的判決。"], "重點：依法判案，不因皇帝的喜怒改變。"], "sj-law": ["主旨：法律大家都要守", [["scale", "法律"], ["people", "天下人"]], ["法律是天子和天下人共同遵守的，不能因為皇帝個人喜怒就隨便加重。", "這是「依法行政」的精神。", "也看得出文帝肯接受意見，是個能聽勸的皇帝。"], ""], "a-sima": ["作者：司馬遷", [["pen", "史家"]], ["西漢人，寫了《史記》。", "史傳文學：既是歷史，也有文學價值，人物寫得很生動。"], ""], "k-7": ["口訣：本表書世列", [["book", "五部分"]], ["本紀、表、書、世家、列傳。", "口訣：「本表書，世家列」。（記順序）"], ""], "w-pai": ["排灣族", [["mountain", "山"], ["people", "部落"]], ["排灣族是臺灣原住民族之一，主要住在臺灣南部山區（如屏東、臺東一帶）。", "臺灣目前官方認定的原住民族有 16 族。", "原住民族有自己的語言、祭典、生活智慧。"], ""], "w-lit": ["原住民族文學", [["book", "文學"], ["mountain", "部落"]], ["常寫部落生活、傳統文化，以及人和大自然的關係。", "很多作品是原住民作家用漢字寫出自己族群的故事。", "閱讀時，除了故事，也要看到「文化」。"], "題目常問：這篇文章表現了什麼文化？"], "w-nat": ["人和自然的關係", [["people", "人"], ["river", "水"], ["tree", "山林"]], ["原住民族長年生活在山林裡，常把自然當成要尊重、要感謝的對象。", "「找水源」的故事，可以看到族人和大自然相處的智慧。", "（故事細節請看課本。）"], "這課主旨：尊重自然、和自然和諧相處。"], "w-water": ["水源：生活的根", [["river", "水"], ["drop", "水滴"]], ["水是生命的根本。找水源不只是找水，也是在學習怎麼生活。", "文章會用細緻的描寫，讓人感覺到山林、溪水的畫面。"], ""], "a-ya": ["作者：亞榮隆‧撒可努", [["pen", "作家"]], ["排灣族作家，曾以獵人身分生活，用文字寫出部落的故事。", "代表作之一：《山豬、飛鼠、撒可努》。", "他的文章讓人認識排灣族的文化。"], "作者是排灣族，不是別的族群。"], "k-8": ["口訣：部落、文化、自然", [["mountain", "部落"], ["book", "文化"], ["river", "自然"]], ["原住民文學常見三個關鍵詞：部落、文化、自然。"], ""], "n-new": ["新詩", [["pen", "自由"]], ["新詩（現代詩）：不用平仄、不限字數和句數，可以自由分行。", "可以押韻，也可以不押韻。", "中國新詩從二十世紀初開始發展。"], "新詩＝不講平仄、不限字數句數。"], "n-cmp": ["新詩 vs 近體詩", [["pen", "新詩"], ["scroll", "近體詩"]], ["新詩：不用平仄、不限字數、不限句數、可以分行。", "近體詩（絕句、律詩）：有固定句數、字數、平仄、押韻。", "兩個最大的差別：有沒有固定格律。"], ""], "n-img": ["意象", [["tree", "樹"], ["heart", "感情"]], ["用具體的東西（樹、花、月亮）來表達抽象的感情（愛、思念）。", "讀詩時，先找出「具體的東西」，再問：它在代表什麼？"], "意象＝用看得到的東西，寫看不到的感情。"], "n-tree": ["這首詩的意象：樹和花", [["tree", "我（等待）"], ["peony", "花（最美的樣子）"], ["people", "你（心上人）"]], ["詩裡的「樹」，象徵一個在等待的人（也就是「我」）。", "「花開」，象徵把最美的樣子準備好，等心上人經過。", "整首是愛情詩，寫一份又深情、又有點遺憾的等待。"], "這首的主題：等待與愛。（細節請對照課本和老師的講解）"], "a-xi": ["作者：席慕蓉", [["pen", "詩人"], ["leaf", "畫家"]], ["詩人，也是畫家。", "詩集《七里香》很有名，〈一棵開花的樹〉就是她很多人讀過的作品。", "她的詩常寫愛情、鄉愁和時間。"], ""], "k-9": ["口訣：新詩自由、意象寫情", [["pen", "自由"], ["leaf", "意象"]], ["新詩＝自由分行；意象＝用具體東西寫感情。"], ""], "x-3": ["小說三要素", [["people", "人物"], ["book", "情節"], ["map", "環境"]], ["人物：誰（主角、配角）。", "情節：發生什麼事（開頭、經過、結果）。", "環境：在哪裡、什麼時候（時間、地點、氣氛）。", "三個要素缺一不可。"], "小說三要素＝人物、情節、環境。"], "x-p1": ["第一人稱", [["people", "我"]], ["用「我」來講故事。", "好處：像在說自己的心情，讀的人覺得很近、很真。", "限制：只能寫「我」看到、想到的事。"], "看到「我」一直出現，多半是第一人稱。"], "x-p3": ["第三人稱", [["people", "他／她"]], ["用「他、她」或人名來講故事，像旁邊的人在說。", "優點：可以交代很多人的事，比較客觀。"], ""], "x-contrast": ["對比（映襯）", [["peony", "快樂"], ["rain", "哀傷"]], ["把兩個相反或不同的東西放在一起，讓其中一個更明顯。", "例（自己編的）：滿屋子笑聲，只有他一個人安靜地坐著。", "這是修辭「映襯」，寫小說也常用。"], ""], "x-teen": ["少年小說", [["book", "小說"]], ["寫少年的生活和心情的小說，常見主題：成長、友情、家人、自我認識。", "讀的時候要看：主角想要什麼？遇到什麼困難？最後怎麼了？"], ""], "x-title": ["這課的標題", [["book", "畫"], ["heart", "哀傷"]], ["標題常常是整篇的線索：「畫」和「哀傷」放在一起，要想為什麼。", "（課文劇情和作者，我沒有查到可靠的公開資料，不亂寫；請看課本和老師的說明。）"], ""], "k-10": ["口訣：人情境，我他", [["people", "人物"], ["book", "情節"], ["map", "環境"]], ["小說三要素：人物、情節、環境。", "第一人稱＝我；第三人稱＝他／她。"], ""], "m-simile": ["譬喻", [["people", "比"]], ["把兩樣東西拿來比。有三種：", "明喻：用「像、如、似」。例（自己編的）：弟弟的臉紅得像熟透的蘋果。", "暗喻：用「是、成為」。例：時間是一個小偷。", "借喻：只留下被拿來比的東西。例：那隻縮頭烏龜又躲起來了。（指膽小的人）", "三個東西：喻體（被比的）、喻詞（像、是）、喻依（拿來比的）。"], "先找「像、如、似、是」；沒有喻詞但在比，可能是借喻。"], "m-person": ["擬人（轉化）", [["people", "像人"]], ["把不是人的東西，寫成像人一樣有想法、會說話、會做事。", "例（自己編的）：風兒輕輕唱著歌，哄樹葉睡覺。"], "東西做了「人才會做的事」＝擬人。"], "m-hyper": ["誇飾", [["mountain", "誇大"]], ["故意說得比事實更大、更多、更小、更少。", "例（自己編的）：他餓得可以吞下一頭牛。", "目的：讓感受更強烈。"], "一看就知道不可能是真的，多半是誇飾。"], "m-sense": ["摹寫", [["eye", "視"], ["ear", "聽"], ["nose", "嗅"], ["mouth", "味"], ["hand", "觸"]], ["把五種感官的感覺寫出來。", "視覺：夕陽把雲染成橘紅。聽覺：雨點滴滴答答敲屋簷。嗅覺：飯菜香撲鼻。味覺：檸檬酸得皺眉。觸覺：冬天的風刺得臉頰發疼。（都是自己編的例句）"], "先判斷是哪個感官，再選摹寫。"], "m-contrast": ["映襯", [["peony", "好"], ["rain", "壞"]], ["把相反的兩件事（或不同的事）放在一起，讓差別更明顯。", "例（自己編的）：富人錦衣玉食，窮人衣不蔽體。", "和「對偶」不一樣：映襯重在「對比」，對偶重在「形式相對」。"], "看到「相反的東西放一起」＝映襯。"], "m-ask": ["設問", [["question", "問"]], ["故意用問句，讓文章有變化。有三種：", "提問：自問自答。例（自己編的）：最珍貴的是什麼？是時間。", "激問（反問）：答案在問題的反面。例：誰不愛惜自己的生命呢？（答案：大家都愛惜）", "懸問：只問，答案不明、讓人想。例：明天會下雨嗎？"], "有問有答＝提問；意思反過來＝激問；只問不答＝懸問。"], "m-para": ["排比", [["scroll", "三句以上"]], ["三句或以上，結構相似、語氣一致、意思相關。", "例（自己編的）：讀書可以明理，讀書可以怡情，讀書可以增智。", "兩句結構相似，叫「對偶」；三句以上，才叫「排比」。"], "數句數：三句以上結構相似＝排比。"], "m-redup": ["疊字（類疊）", [["wave", "重複"]], ["疊字：相鄰重複同一個字。例：彎彎的小路、靜靜的月光。", "類疊：同一個字詞，隔開重複。例（自己編的）：我愛春天，春天讓我快樂。", "作用：加強語氣、讓句子有節奏。"], "相鄰＝疊字；隔開＝類疊。"], "m-other": ["其他可能出現的", [["speech", "引用"], ["scale", "層遞"]], ["引用：用別人的話或典故。", "層遞：按大小、輕重、先後排列，一層比一層強。", "轉化：把一種東西當成另一種（擬人是其中一種）。", "這些有的學校會教，請看課本和老師的進度。"], ""], "k-11a": ["口訣：譬像是，擬人當人", [["people", "譬喻"], ["people", "擬人"]], ["譬喻像、如、似；擬人把物當成人。"], ""], "k-11b": ["口訣：三句相似是排比", [["scroll", "排比"]], ["三句以上結構相似＝排比；兩句＝對偶。"], ""], "k-11c": ["口訣：相反放一起是映襯", [["peony", "映襯"]], ["富貴和貧窮、快樂和哀傷，放在一起，就是映襯。"], ""], "t-read": ["閱讀題小技巧", [["question", "先看題"], ["eye", "找句子"], ["heart", "主旨"]], ["先看題目問什麼，再回文章找答案。", "問「作者想表達什麼」：看開頭和結尾。", "問「用了什麼手法」：先看有沒有「像、如」（譬喻）、有沒有把物當人（擬人）。", "問「為什麼」：答案常在那句話的前後句。", "選擇題：先刪掉明顯不對的，再比剩下的。"], ""], "t-wen": ["文體怎麼分", [["book", "散文"], ["scroll", "詩"], ["people", "小說"]], ["散文：形式自由，寫景、記事、抒情、說理。", "詩：古詩、近體詩（絕句、律詩）、新詩。", "小說：有人物、情節、環境。", "史傳：記歷史人物的文章（《史記》）。", "論說文：說自己的想法和道理（《愛蓮說》）。"], ""]};
+IC.cannon='<rect class="i1" x="6" y="24" width="38" height="14" rx="5"/><circle class="i2" cx="18" cy="44" r="8"/><path class="is" d="M46 28l8-6M46 34l10 0"/>';
+IC.school='<path class="i1" d="M6 26L30 12l24 14v28H6z"/><path class="i2" d="M24 54V38h12v16z"/><path class="is" d="M30 12V4h8"/>';
+var STICK={};
+function iconSvg(name,sz){return '<svg viewBox="0 0 60 60" width="'+sz+'" height="'+sz+'" aria-hidden="true">'+(IC[name]||'')+'</svg>'}
+/* 彈窗 */
+var lastFocus=null;
+function openMd(k){
+  var d=DB[k];if(!d){return}
+  lastFocus=document.activeElement;
+  document.getElementById('mdt').textContent=d[0];
+  var sc='<svg viewBox="0 0 '+(d[1].length*100)+' 92" role="img" aria-label="示意圖">';
+  d[1].forEach(function(p,i){sc+='<g transform="translate('+(i*100+20)+',2)">'+(IC[p[0]]||'')+'</g><text x="'+(i*100+50)+'" y="86" text-anchor="middle" style="font-size:14px;font-weight:700">'+p[1]+'</text>'});
+  sc+='</svg>';
+  var s=document.getElementById('mds');s.innerHTML=sc;s.style.display=d[1].length?'':'none';
+  var b='';d[2].forEach(function(t){var p=document.createElement('p');p.textContent=t;b+=p.outerHTML});
+  if(d[3]){var kk=document.createElement('div');kk.className='kk';kk.textContent='考試重點：'+d[3];b+=kk.outerHTML}
+  document.getElementById('mdb').innerHTML=b;
+  document.getElementById('md').classList.add('on');
+  document.getElementById('mdx').focus();
+}
+function closeMd(){document.getElementById('md').classList.remove('on');if(lastFocus&&lastFocus.focus){try{lastFocus.focus()}catch(e){}}}
+document.getElementById('mdx').addEventListener('click',closeMd);
+document.getElementById('md').addEventListener('click',function(e){if(e.target===this)closeMd()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMd()});
+function act(el,k,label){
+  el.setAttribute('tabindex','0');el.setAttribute('role','button');
+  if(!el.getAttribute('aria-label'))el.setAttribute('aria-label',label+'，點開看說明');
+  el.addEventListener('click',function(ev){ev.stopPropagation();openMd(k)});
+  el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();ev.stopPropagation();openMd(k)}});
+}
+
+Array.prototype.forEach.call(document.querySelectorAll('svg g.hot[data-ic]'),function(g){
+  var r=g.querySelector('rect');if(!r)return;
+  var x=+r.getAttribute('x'),w=+r.getAttribute('width'),y=+r.getAttribute('y');
+  var s=document.createElementNS(NS,'g');s.setAttribute('transform','translate('+(x+w/2-20)+','+(y+6)+') scale(.67)');s.setAttribute('pointer-events','none');s.innerHTML=IC[g.getAttribute('data-ic')]||'';g.appendChild(s);
+});
+/* 圖裡的熱點 */
+Array.prototype.forEach.call(document.querySelectorAll('svg g.hot[data-k]'),function(g){
+  var k=g.getAttribute('data-k');
+  var first=g.firstElementChild;
+  if(first&&first.tagName==='rect'){
+    var cx=+first.getAttribute('x')+(+first.getAttribute('width'))-2,cy=+first.getAttribute('y')+2;
+    var b=document.createElementNS(NS,'circle');b.setAttribute('class','badge');b.setAttribute('cx',cx);b.setAttribute('cy',cy);b.setAttribute('r',9);g.appendChild(b);
+    var pp=document.createElementNS(NS,'path');pp.setAttribute('class','badge-p');pp.setAttribute('d','M'+(cx-4)+' '+cy+'h8M'+cx+' '+(cy-4)+'v8');g.appendChild(pp);
+  }
+  /* 地圖上的小圖貼紙 */
+  if(STICK[k]){
+    var pin=g.querySelector('circle.pin');
+    if(pin){var x=+pin.getAttribute('cx'),y=+pin.getAttribute('cy');
+      var s=document.createElementNS(NS,'g');s.setAttribute('transform','translate('+(x-17)+','+(y+10)+') scale(.6)');s.setAttribute('pointer-events','none');s.innerHTML=IC[STICK[k]];g.appendChild(s)}
+  }
+  act(g,k,g.getAttribute('aria-label')||k);
+  if(!DB[k])console.error('缺說明：'+k);
+});
+/* 卡片和口訣 */
+Array.prototype.forEach.call(document.querySelectorAll('.cd[data-k],.kz li[data-k]'),function(el){
+  var k=el.getAttribute('data-k');el.classList.add('hot2');
+  var t=(el.querySelector('b')||el).textContent.trim();
+  var ic=el.getAttribute('data-ic');
+  if(ic&&el.classList.contains('cd')){
+    var w=document.createElement('div');w.style.cssText='float:right;margin:0 0 4px 8px';w.innerHTML=iconSvg(ic,46);el.insertBefore(w,el.firstChild);
+  }
+  var pl=document.createElement('span');pl.className='plus';pl.textContent='＋';pl.setAttribute('aria-hidden','true');(el.querySelector('b')||el).appendChild(pl);
+  act(el,k,t);
+  if(!DB[k])console.error('缺說明：'+k);
+});
+/* 總覽卡片：跳章 */
+Array.prototype.forEach.call(document.querySelectorAll('#c0 .cd[data-go]'),function(c){
+  var i=c.getAttribute('data-go');c.classList.add('hot2');c.setAttribute('tabindex','0');c.setAttribute('role','button');
+  var w=document.createElement('div');w.style.cssText='float:right;margin:0 0 4px 8px';w.innerHTML=iconSvg(c.getAttribute('data-ic'),46);c.insertBefore(w,c.firstChild);
+  c.addEventListener('click',function(){show(i)});
+  c.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();show(i)}});
+});
+Array.prototype.forEach.call(document.querySelectorAll('figure'),function(f){f.addEventListener('click',function(){f.classList.toggle('zoom')})});
+var btns=document.querySelectorAll('#nav button'),secs=document.querySelectorAll('section.ch');
+function show(k){
+  Array.prototype.forEach.call(secs,function(s,i){s.classList.toggle('on',i==k)});
+  Array.prototype.forEach.call(btns,function(b){b.setAttribute('aria-selected',b.getAttribute('data-k')==k?'true':'false')});
+  window.scrollTo(0,0);
+  try{localStorage.setItem('cg-last',String(k))}catch(e){}
+}
+Array.prototype.forEach.call(btns,function(b){b.addEventListener('click',function(){show(b.getAttribute('data-k'))})});
+Array.prototype.forEach.call(document.querySelectorAll('[data-nav]'),function(b){b.addEventListener('click',function(){show(b.getAttribute('data-nav'))})});
+try{var l=localStorage.getItem('cg-last');if(l&&/^([0-9]|1[01])$/.test(l))show(l)}catch(e){}
+window.__DB=DB;
+})();
+</script>
+</body>
+</html>

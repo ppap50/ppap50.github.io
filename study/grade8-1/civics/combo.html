@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國二上公民 圖解重點（翰林版）</title>
+<meta name="claude:search" content="國中二年級上學期公民（翰林版）圖解重點：國家與民主、法治、權利與分權、中央與地方政府、政治參與。可點開看說明。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e9edf0;--card:#f8fafb;--ink:#1c2733;--mute:#58677a;--line:#c5ced8;
+  --indigo:#2c4a7a;--on:#ffffff;--ok:#1f7a5c;--okbg:#d8efe6;--bad:#a8431f;--badbg:#f6e0d6;--gold:#8a6a14;--goldbg:#f3e9c9;
+  --land:#dfe7ee;--nbf:#cdd7e0;--lineg:#9fb0c1;--river:#2a6fb0;--mtn:#7a5a34;
+  --r1:#a9bfe0;--r2:#a8d6c2;--r3:#efd890;--r4:#eab5a2;
+  --z1:#b6dccf;--z2:#ecd9a6;--z3:#cfc3e4;--sea:#dbe9f4;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;--gold:#e5c46a;--goldbg:#3a3014;
+  --land:#2a3745;--nbf:#222d39;--lineg:#4a5b6d;--river:#7db6ee;--mtn:#d1a96e;
+  --r1:#3a5886;--r2:#2c6a52;--r3:#7d6a22;--r4:#8a4b36;
+  --z1:#2b6558;--z2:#7a6a2e;--z3:#54487a;--sea:#17222d;color-scheme:dark;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 var(--sans)}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.wrap{max-width:820px;margin:0 auto;padding:18px 14px 60px}
+h1{font:900 clamp(26px,6.5vw,40px)/1.2 var(--serif);margin:6px 0 2px;letter-spacing:.04em}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:6px 0 12px;position:sticky;top:0;background:var(--paper);z-index:5;border-bottom:1px solid var(--line)}
+nav button{flex:0 0 auto;min-height:44px;padding:6px 14px;border:2px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;font-weight:700;white-space:nowrap}
+nav button[aria-selected="true"]{background:var(--indigo);color:var(--on);border-color:var(--indigo)}
+nav button:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+section.ch{display:none;padding-top:16px}
+section.ch.on{display:block}
+.kick{font:700 13px var(--serif);letter-spacing:.12em;color:var(--mute);margin:0}
+h2{font:900 clamp(22px,5.5vw,30px)/1.3 var(--serif);margin:2px 0 10px}
+h3{font:600 15px var(--serif);letter-spacing:.1em;color:var(--mute);margin:22px 0 8px}
+.one{font:600 19px/1.65 var(--serif);margin:0 0 14px;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--card);border-radius:0 10px 10px 0}
+figure{margin:12px 0;padding:12px 10px 8px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow-x:auto;cursor:zoom-in}
+figure.zoom{cursor:zoom-out}
+figure svg{display:block;width:100%;height:auto}
+figure.zoom svg{min-width:860px}
+figcaption{position:sticky;left:0;font-size:14px;color:var(--mute);padding:4px 6px 2px}
+.lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute);padding:4px 6px 0;position:sticky;left:0}
+.lg i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:2px solid #fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.cd{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.cd b{display:block;font:600 17px var(--serif);margin-bottom:2px}
+.cd p{margin:0;font-size:15.5px}
+.kz{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.kz li{background:var(--okbg);color:var(--ok);border-radius:99px;padding:5px 14px;font-weight:700;font-size:15.5px}
+.trap{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.trap li{background:var(--badbg);border-left:4px solid var(--bad);border-radius:0 10px 10px 0;padding:8px 12px;font-size:15.5px}
+.note{background:var(--goldbg);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:8px 12px;font-size:14.5px;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--paper);font-weight:700}
+.go{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.go button{min-height:44px;padding:8px 18px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+svg text{font-family:var(--sans);fill:var(--ink)}
+.bx{fill:var(--paper);stroke:var(--indigo);stroke-width:2}
+.bx2{fill:var(--okbg);stroke:var(--ok);stroke-width:2}
+.bx3{fill:var(--badbg);stroke:var(--bad);stroke-width:2}
+.bx4{fill:var(--goldbg);stroke:var(--gold);stroke-width:2}
+.seab{fill:var(--sea);stroke:var(--river);stroke-width:2}
+.ln{stroke:var(--indigo);stroke-width:2.5;fill:none}
+.ar{stroke:var(--indigo);stroke-width:3;fill:none;marker-end:url(#ah)}
+.ar2{stroke:var(--ok);stroke-width:3;fill:none;marker-end:url(#ahg)}
+.ar3{stroke:var(--bad);stroke-width:3;fill:none;marker-end:url(#ahr)}
+.t1{font-size:22px;font-weight:700}
+.t2{font-size:19px;fill:var(--mute)}
+.t3{font-size:17px;fill:var(--mute)}
+/* 地圖 */
+.pv{fill:var(--land);stroke:var(--lineg);stroke-width:.8;stroke-linejoin:round}
+.nb{fill:var(--nbf);stroke:var(--lineg);stroke-width:.6}
+.tw{fill:var(--land);stroke:var(--lineg);stroke-width:.8}
+.sea{fill:var(--sea)}.lnd{fill:var(--land);stroke:var(--lineg);stroke-width:.4}.cn3{fill:var(--r3);stroke:var(--gold);stroke-width:.8;opacity:.9}
+.tibet{fill:var(--gold);opacity:.38;stroke:var(--gold);stroke-width:1.5}
+.river{fill:none;stroke:var(--river);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.mtn{fill:none;stroke:var(--mtn);stroke-width:6;stroke-linecap:round;stroke-dasharray:1 9}
+.hit{fill:none;stroke:transparent;stroke-width:24;pointer-events:stroke;stroke-linecap:round}
+.pin{fill:var(--indigo);stroke:#fff;stroke-width:2}
+.pk{fill:#b98a1f}.pb{fill:#c0603a}.pp{fill:#1f7a5c}.ph{fill:#7a56b0}.pe{fill:#a8431f}.pc{fill:#1c2733}.pi{fill:#2c4a7a}.ps{fill:#d4551f}
+@media (prefers-color-scheme:dark){.pc{fill:#e6ebf0}.pin{stroke:#12181f}}
+.pinp{stroke:#fff;stroke-width:2;fill:none;pointer-events:none}
+@media (prefers-color-scheme:dark){.pc+.pinp{stroke:#12181f}}
+svg text.ml{font-size:18px;font-weight:600;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.ms{font-size:15.5px;fill:var(--mute);paint-order:stroke;stroke:var(--card);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+svg text.mb{font-size:22px;font-weight:800;paint-order:stroke;stroke:var(--card);stroke-width:5px;stroke-linejoin:round;pointer-events:none}
+svg text.mb2{font-size:17px;font-weight:800;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mr{font-size:16px;font-weight:700;fill:var(--river);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mtl{font-size:15px;font-weight:700;fill:var(--mtn);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mq{font-size:16px;font-weight:800;fill:var(--bad);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mw{font-size:15.5px;font-weight:700;paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mp{font-size:15px;font-weight:700;fill:var(--indigo);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+svg text.mx{font-size:15px;font-style:italic;fill:var(--river);pointer-events:none}
+svg text.mrg{font-size:30px;font-weight:900;opacity:.85;paint-order:stroke;stroke:var(--card);stroke-width:5px;pointer-events:none}
+.zmon{fill:var(--z1);stroke:none}.zdry{fill:var(--z2);stroke:none}.ztib{fill:var(--z3);stroke:none}
+.znw{fill:var(--z2);opacity:.75;stroke:none}.zse{fill:var(--z1);opacity:.7;stroke:none}
+.hu{fill:none;stroke:var(--bad);stroke-width:5;stroke-dasharray:14 7;stroke-linecap:round}
+.nl{fill:none;stroke:var(--gold);stroke-width:4.5;stroke-dasharray:3 8;stroke-linecap:round}
+.qh{fill:none;stroke:var(--bad);stroke-width:5;stroke-linecap:round}
+.wsum{stroke:var(--ok);stroke-width:5;fill:none;marker-end:url(#ahg)}
+.wwin{stroke:var(--indigo);stroke-width:5;fill:none;marker-end:url(#ah)}
+.rg-east{fill:var(--r1);stroke:var(--lineg);stroke-width:.8}.rg-central{fill:var(--r2);stroke:var(--lineg);stroke-width:.8}
+.rg-west{fill:var(--r3);stroke:var(--lineg);stroke-width:.8}.rg-northeast{fill:var(--r4);stroke:var(--lineg);stroke-width:.8}
+.bl{fill:none;stroke:var(--bad);stroke-width:4;stroke-dasharray:10 6;stroke-linecap:round}
+.rd{fill:none;stroke:var(--indigo);stroke-width:4;stroke-dasharray:3 7;stroke-linecap:round}
+.jp{fill:var(--r2);stroke:var(--ok);stroke-width:1.2}.sk{fill:var(--r1);stroke:var(--indigo);stroke-width:1.2}.nk{fill:var(--r4);stroke:var(--bad);stroke-width:1.2}.cnl{fill:var(--nbf);stroke:var(--lineg);stroke-width:.8}
+.trench{fill:none;stroke:var(--bad);stroke-width:6;stroke-linecap:round;stroke-dasharray:2 9}
+.parr{stroke:var(--indigo);stroke-width:5;fill:none;marker-end:url(#ah)}
+.dmz{fill:none;stroke:var(--bad);stroke-width:5;stroke-dasharray:5 6}
+/* 點開說明 */
+g.hot{cursor:pointer}
+g.hot:hover>.bx,g.hot:hover>.bx2,g.hot:hover>.bx3,g.hot:hover>.bx4{stroke-width:4}
+g.hot:hover>path.pv,g.hot:hover>path:not(.hit):not(.zmon){filter:brightness(1.12)}
+g.hot:hover .pin{stroke-width:4}
+g.hot:focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
+.badge{fill:var(--indigo)}
+.badge-p{stroke:#fff;stroke-width:2;fill:none}
+#md{position:fixed;inset:0;background:rgba(10,16,24,.55);display:none;align-items:center;justify-content:center;padding:14px;z-index:50}
+#md.on{display:flex}
+#mdc{background:var(--card);color:var(--ink);border-radius:16px;max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:18px 18px 16px;border:1px solid var(--line)}
+#mdc h4{font:900 22px/1.3 var(--serif);margin:0 0 6px}
+#mdc .sc{background:var(--paper);border-radius:12px;padding:8px 6px 2px;margin:8px 0 12px}
+#mdc .sc svg{display:block;width:100%;height:auto;max-height:130px}
+#mdc p{margin:0 0 9px;font-size:16.5px}
+#mdc .kk{background:var(--goldbg);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:8px 12px;font-weight:700;margin-top:10px;font-size:15.5px}
+#mdc button{margin-top:14px;min-height:44px;padding:8px 22px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.i1{fill:var(--card);stroke:var(--indigo);stroke-width:2.5;stroke-linejoin:round}
+.i2{fill:var(--goldbg);stroke:var(--gold);stroke-width:2.5;stroke-linejoin:round}
+.i3{fill:var(--okbg);stroke:var(--ok);stroke-width:2.5;stroke-linejoin:round}
+.is{stroke:var(--indigo);stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.id{fill:var(--indigo)}
+.hot2{cursor:pointer}
+.cd.hot2:hover,.kz li.hot2:hover{box-shadow:0 0 0 2px var(--indigo)}
+.hot2:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.plus{color:var(--indigo);font-weight:900;margin-left:6px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 9px;border-radius:99px;background:var(--goldbg);color:var(--gold);margin-left:6px;vertical-align:2px}
+.ex{background:var(--paper);border-radius:8px;padding:6px 10px;font-size:15.5px;margin-top:6px}
+
+.t1{font-size:28px}.t2{font-size:24px}.t3{font-size:21px}
+#c0 table{font-size:14.5px}#c0 td,#c0 th{padding:6px 5px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2c4a7a"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f7a5c"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a8431f"/></marker>
+</defs></svg>
+<div id="md" role="dialog" aria-modal="true" aria-labelledby="mdt"><div id="mdc"><h4 id="mdt"></h4><div class="sc" id="mds"></div><div id="mdb"></div><button type="button" id="mdx">關閉</button></div></div>
+<main class="wrap">
+<h1>國二上公民 圖解重點</h1>
+<p class="sub">翰林版 八年級上學期。每章一張圖和重點，圖裡的方塊、卡片和口訣都可以點，會跳出說明。點圖的空白處可以放大。</p>
+<nav id="nav" role="tablist" aria-label="章節"><button role="tab" data-k="0" aria-selected="true">總覽</button><button role="tab" data-k="1" aria-selected="false">1 國家與民主</button><button role="tab" data-k="2" aria-selected="false">2 法治社會</button><button role="tab" data-k="3" aria-selected="false">3 權利與分權</button><button role="tab" data-k="4" aria-selected="false">4 中央政府</button><button role="tab" data-k="5" aria-selected="false">5 地方政府</button><button role="tab" data-k="6" aria-selected="false">6 政治參與</button><button role="tab" data-k="7" aria-selected="false">闖關</button></nav>
+<section class="ch on" id="c0">
+<p class="kick">整學期一條線</p><h2>國二上公民：民主政治的運作</h2>
+<p class="one">先認識國家和民主，再看法治、權利、政府，最後看人民怎麼參與。</p>
+<h3>六章一張表</h3><table><tr><th>章</th><th>章名</th><th>最重要</th></tr><tr><td>1</td><td>國家與民主治理</td><td>四要素；主權在民</td></tr><tr><td>2</td><td>法治社會</td><td>憲法＞法律＞命令</td></tr><tr><td>3</td><td>權利保障與權力分立</td><td>三權制衡；基本權利</td></tr><tr><td>4</td><td>中央政府</td><td>總統加五院</td></tr><tr><td>5</td><td>地方政府</td><td>首長加議會</td></tr><tr><td>6</td><td>政治參與</td><td>選舉四原則</td></tr></table><h3>點章跳到那一章</h3><div class="cards"><div class="cd" data-go="1" data-ic="crown"><b>第 一 章　國家與民主治理</b><p>人地府權</p></div><div class="cd" data-go="2" data-ic="gavel"><b>第 二 章　法治社會</b><p>憲、法、命</p></div><div class="cd" data-go="3" data-ic="scale"><b>第 三 章　權利保障與權力分立</b><p>分權制衡</p></div><div class="cd" data-go="4" data-ic="bldg"><b>第 四 章　中央政府</b><p>行立司考監</p></div><div class="cd" data-go="5" data-ic="city"><b>第 五 章　地方政府</b><p>首長加議會</p></div><div class="cd" data-go="6" data-ic="vote"><b>第 六 章　政治參與</b><p>普平直無記名</p></div></div><p class="note">這份是依課程計畫整理的，不是課本原文。章名來自臺北市一所國中的 115 學年度八上翰林版課程計畫，章次和名稱各校可能略有不同，請對照小朋友的課本。</p>
+<div class="go"><button data-nav="1">下一章：1 國家與民主</button></div>
+</section>
+<section class="ch" id="c1">
+<p class="kick">第一章</p><h2>國家與民主治理</h2>
+<p class="one">國家有四個要素；民主的核心是主權在民。</p>
+<figure><svg viewBox="0 0 760 300" role="img" aria-label="國家四要素和民主"><g class="hot" data-k="c-ppl" data-ic="people"><rect class="bx" x="10" y="10" width="170" height="120" rx="10"/><text x="95" y="96" text-anchor="middle" class="t1">人民</text></g><g class="hot" data-k="c-land" data-ic="map"><rect class="bx" x="200" y="10" width="170" height="120" rx="10"/><text x="285" y="96" text-anchor="middle" class="t1">領土</text></g><g class="hot" data-k="c-gov" data-ic="bldg"><rect class="bx" x="390" y="10" width="170" height="120" rx="10"/><text x="475" y="96" text-anchor="middle" class="t1">政府</text></g><g class="hot" data-k="c-sov" data-ic="crown"><rect class="bx" x="580" y="10" width="170" height="120" rx="10"/><text x="665" y="96" text-anchor="middle" class="t1">主權</text></g><text x="380" y="170" text-anchor="middle" class="t2">國家的四個要素</text><g class="hot" data-k="c-diff"><rect class="bx4" x="10" y="190" width="360" height="90" rx="10"/><text x="190" y="236" text-anchor="middle" class="t1">國家 ≠ 政府</text><text x="190" y="264" text-anchor="middle" class="t3">政府會換，國家還在</text></g><g class="hot" data-k="c-demo"><rect class="bx2" x="390" y="190" width="360" height="90" rx="10"/><text x="570" y="236" text-anchor="middle" class="t1">民主政治</text><text x="570" y="264" text-anchor="middle" class="t3">主權在民</text></g></svg><figcaption>上排是國家四要素；下排是國家和政府的差別、民主的特色。</figcaption></figure><h3>口訣</h3><ul class="kz"><li data-k="k-c1">人地府權</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>政府</b>只是四要素之一，不是國家。</li><li>多數決也要<b>尊重少數</b>。</li></ul>
+<div class="go"><button data-nav="2">下一章：2 法治社會</button></div>
+</section>
+<section class="ch" id="c2">
+<p class="kick">第二章</p><h2>法治社會</h2>
+<p class="one">依法律治理，人人守法；法律有高低位階。</p>
+<figure><svg viewBox="0 0 760 370" role="img" aria-label="法律位階"><g class="hot" data-k="l-top"><path d="M380 14L300 80H460z" fill="#f3e9c9" stroke="#8a6a14" stroke-width="2"/><text x="380" y="68" text-anchor="middle" class="t1">憲法</text></g><g class="hot" data-k="l-law"><path d="M300 86L220 152H540L460 86z" fill="#d8efe6" stroke="#1f7a5c" stroke-width="2"/><text x="380" y="138" text-anchor="middle" class="t1">法律</text></g><g class="hot" data-k="l-ord"><path d="M220 158L140 224H620L540 158z" fill="#e9edf0" stroke="#2c4a7a" stroke-width="2"/><text x="380" y="210" text-anchor="middle" class="t1">命令</text></g><text x="380" y="252" text-anchor="middle" class="t2">越上面越大：下面不能違反上面</text><g class="hot" data-k="l-rule"><rect class="bx4" x="130" y="268" width="500" height="90" rx="10"/><text x="380" y="314" text-anchor="middle" class="t1">法治 vs 人治</text><text x="380" y="342" text-anchor="middle" class="t3">依法律，不依個人</text></g></svg><figcaption>憲法最大、法律次之、命令最小。</figcaption></figure><h3>口訣</h3><ul class="kz"><li data-k="k-l">憲、法、命</li></ul><h3>容易搞混</h3><ul class="trap"><li>法律是<b>立法院</b>制定；命令是<b>行政機關</b>訂定。</li><li>法律違憲就<b>不能有效</b>。</li></ul>
+<div class="go"><button data-nav="1">上一章</button><button data-nav="3">下一章：3 權利與分權</button></div>
+</section>
+<section class="ch" id="c3">
+<p class="kick">第三章</p><h2>權利保障與權力分立</h2>
+<p class="one">憲法保障人民權利；權力分開，互相制衡。</p>
+<figure><svg viewBox="0 0 760 370" role="img" aria-label="三權分立與基本權利"><g class="hot" data-k="r-exe"><rect class="bx" x="10" y="10" width="200" height="110" rx="10"/><text x="110" y="66" text-anchor="middle" class="t1">行政</text><text x="110" y="94" text-anchor="middle" class="t3">執行</text></g><g class="hot" data-k="r-leg"><rect class="bx" x="280" y="10" width="200" height="110" rx="10"/><text x="380" y="66" text-anchor="middle" class="t1">立法</text><text x="380" y="94" text-anchor="middle" class="t3">訂法</text></g><g class="hot" data-k="r-jud"><rect class="bx" x="550" y="10" width="200" height="110" rx="10"/><text x="650" y="66" text-anchor="middle" class="t1">司法</text><text x="650" y="94" text-anchor="middle" class="t3">審判</text></g><path class="ar2" d="M212 60L278 60"/><path class="ar2" d="M278 76L212 76"/><path class="ar2" d="M482 60L548 60"/><path class="ar2" d="M548 76L482 76"/><g class="hot" data-k="r-chk"><rect class="bx4" x="230" y="136" width="300" height="60" rx="10"/><text x="380" y="178" text-anchor="middle" class="t2">互相制衡</text></g><text x="380" y="236" text-anchor="middle" class="t2">人民的基本權利</text><g class="hot" data-k="r-eq"><rect class="bx2" x="10" y="248" width="170" height="100" rx="10"/><text x="95" y="310" text-anchor="middle" class="t2">平等權</text></g><g class="hot" data-k="r-fr"><rect class="bx2" x="200" y="248" width="170" height="100" rx="10"/><text x="285" y="310" text-anchor="middle" class="t2">自由權</text></g><g class="hot" data-k="r-pol"><rect class="bx2" x="390" y="248" width="170" height="100" rx="10"/><text x="475" y="310" text-anchor="middle" class="t2">參政權</text></g><g class="hot" data-k="r-lim"><rect class="bx3" x="580" y="248" width="170" height="100" rx="10"/><text x="665" y="296" text-anchor="middle" class="t2">限制人權</text><text x="665" y="324" text-anchor="middle" class="t3">要有法律</text></g></svg><figcaption>上排三權互相制衡；下排人民的基本權利。</figcaption></figure><h3>口訣</h3><ul class="kz"><li data-k="k-r">憲法保障人權，分權防濫權</li></ul><h3>容易搞混</h3><ul class="trap"><li>言論自由是<b>自由權</b>，投票是<b>參政權</b>。</li><li>限制人權不能隨便，要<b>有理由、依法律</b>。</li></ul>
+<div class="go"><button data-nav="2">上一章</button><button data-nav="4">下一章：4 中央政府</button></div>
+</section>
+<section class="ch" id="c4">
+<p class="kick">第四章</p><h2>中央政府</h2>
+<p class="one">總統加五院，各有職權。</p>
+<figure><svg viewBox="0 0 760 250" role="img" aria-label="中央政府五院"><g class="hot" data-k="g-pres"><rect class="bx4" x="260" y="10" width="240" height="80" rx="10"/><text x="380" y="51" text-anchor="middle" class="t1">總統</text><text x="380" y="79" text-anchor="middle" class="t3">國家元首</text></g><g class="hot" data-k="g-exe"><rect class="bx" x="10" y="130" width="138" height="100" rx="10"/><text x="79" y="178" text-anchor="middle" class="t2">行政院</text><text x="79" y="206" text-anchor="middle" class="t3">執行</text></g><g class="hot" data-k="g-leg"><rect class="bx" x="158" y="130" width="138" height="100" rx="10"/><text x="227" y="178" text-anchor="middle" class="t2">立法院</text><text x="227" y="206" text-anchor="middle" class="t3">訂法</text></g><g class="hot" data-k="g-jud"><rect class="bx" x="306" y="130" width="138" height="100" rx="10"/><text x="375" y="178" text-anchor="middle" class="t2">司法院</text><text x="375" y="206" text-anchor="middle" class="t3">審判</text></g><g class="hot" data-k="g-exam"><rect class="bx" x="454" y="130" width="138" height="100" rx="10"/><text x="523" y="178" text-anchor="middle" class="t2">考試院</text><text x="523" y="206" text-anchor="middle" class="t3">考試</text></g><g class="hot" data-k="g-sup"><rect class="bx" x="602" y="130" width="138" height="100" rx="10"/><text x="671" y="178" text-anchor="middle" class="t2">監察院</text><text x="671" y="206" text-anchor="middle" class="t3">彈劾</text></g><text x="380" y="118" text-anchor="middle" class="t3">五院各管一類事務，互相獨立</text></svg><figcaption>總統加五院。點每個機關看職權。</figcaption></figure><h3>口訣</h3><ul class="kz"><li data-k="k-g">行立司考監</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>行政院長</b>由總統任命；<b>總統</b>是人民直選。</li><li><b>彈劾</b>屬監察院；<b>考試</b>屬考試院。</li></ul>
+<div class="go"><button data-nav="3">上一章</button><button data-nav="5">下一章：5 地方政府</button></div>
+</section>
+<section class="ch" id="c5">
+<p class="kick">第五章</p><h2>地方政府</h2>
+<p class="one">地方有首長和議會，地方的事由地方自治。</p>
+<figure><svg viewBox="0 0 760 318" role="img" aria-label="地方政府"><g class="hot" data-k="p-cen"><rect class="bx4" x="230" y="10" width="300" height="70" rx="10"/><text x="380" y="60" text-anchor="middle" class="t1">中央政府</text></g><path class="ar" d="M380 82L380 112"/><g class="hot" data-k="p-city"><rect class="bx" x="150" y="114" width="460" height="80" rx="10"/><text x="380" y="169" text-anchor="middle" class="t1">直轄市、縣（市）</text></g><path class="ar" d="M380 196L380 226"/><g class="hot" data-k="p-town"><rect class="bx" x="230" y="228" width="300" height="70" rx="10"/><text x="380" y="278" text-anchor="middle" class="t1">鄉（鎮、市）</text></g><g class="hot" data-k="p-head"><rect class="bx2" x="10" y="120" width="120" height="70" rx="10"/><text x="70" y="167" text-anchor="middle" class="t2">首長</text></g><g class="hot" data-k="p-cou"><rect class="bx2" x="630" y="120" width="120" height="70" rx="10"/><text x="690" y="167" text-anchor="middle" class="t2">議會</text></g><g class="hot" data-k="p-self"><rect class="bx3" x="10" y="228" width="200" height="70" rx="10"/><text x="110" y="275" text-anchor="middle" class="t2">地方自治</text></g></svg><figcaption>中央、直轄市和縣市、鄉鎮三層；旁邊是首長、議會和自治。</figcaption></figure><h3>口訣</h3><ul class="kz"><li data-k="k-p">首長加議會</li></ul><h3>容易搞混</h3><ul class="trap"><li>國防、外交是<b>中央</b>的事。</li><li>自治法規<b>不能違反法律</b>。</li></ul>
+<div class="go"><button data-nav="4">上一章</button><button data-nav="6">下一章：6 政治參與</button></div>
+</section>
+<section class="ch" id="c6">
+<p class="kick">第六章</p><h2>政治參與</h2>
+<p class="one">人民可用投票、連署等方式參與政治；選舉有四大原則。</p>
+<figure><svg viewBox="0 0 760 300" role="img" aria-label="政治參與與選舉原則"><g class="hot" data-k="v-vote"><rect class="bx" x="10" y="10" width="360" height="100" rx="10"/><text x="190" y="61" text-anchor="middle" class="t1">投票</text><text x="190" y="89" text-anchor="middle" class="t3">最常見</text></g><g class="hot" data-k="v-other"><rect class="bx" x="390" y="10" width="360" height="100" rx="10"/><text x="570" y="61" text-anchor="middle" class="t1">其他參與</text><text x="570" y="89" text-anchor="middle" class="t3">公聽會、連署…</text></g><text x="380" y="152" text-anchor="middle" class="t1">選舉四大原則</text><g class="hot" data-k="v-pu"><rect class="bx2" x="10" y="170" width="170" height="110" rx="10"/><text x="95" y="226" text-anchor="middle" class="t1">普通</text><text x="95" y="254" text-anchor="middle" class="t3">人人可投</text></g><g class="hot" data-k="v-eq"><rect class="bx2" x="200" y="170" width="170" height="110" rx="10"/><text x="285" y="226" text-anchor="middle" class="t1">平等</text><text x="285" y="254" text-anchor="middle" class="t3">一人一票</text></g><g class="hot" data-k="v-dir"><rect class="bx2" x="390" y="170" width="170" height="110" rx="10"/><text x="475" y="226" text-anchor="middle" class="t1">直接</text><text x="475" y="254" text-anchor="middle" class="t3">直接投</text></g><g class="hot" data-k="v-sec"><rect class="bx2" x="580" y="170" width="170" height="110" rx="10"/><text x="665" y="226" text-anchor="middle" class="t1">無記名</text><text x="665" y="254" text-anchor="middle" class="t3">秘密</text></g></svg><figcaption>上排是參與方式；下排是選舉四大原則。</figcaption></figure><h3>口訣</h3><ul class="kz"><li data-k="k-v">普平直無記名</li></ul><h3>容易搞混</h3><ul class="trap"><li><b>一人一票</b>是平等，<b>人人可投</b>是普通。</li><li><b>無記名</b>與「公開」相反，目的是保護自由。</li></ul>
+<div class="go"><button data-nav="5">上一章</button></div>
+</section>
+<section class="ch" id="c7"><p class="kick">練習</p><h2>公民 闖關</h2><iframe title="闖關" style="width:100%;height:1700px;border:0;border-radius:12px;background:transparent" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;zh-Hant&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;國二上公民 章節闖關&lt;/title&gt;
+&lt;meta name=&quot;claude:search&quot; content=&quot;國中二年級上學期公民（翰林版）按章練習：國家與民主治理、法治社會、權利保障與權力分立、中央政府、地方政府、政治參與。&quot;&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@600;900&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+/* 設計：靛墨藍灰紙面，朝代時間軸當作視覺主線，答對用玉綠，答錯用磚橙 */
+:root{
+  --paper:#e9edf0;--card:#f8fafb;--ink:#1c2733;--mute:#58677a;--line:#c5ced8;
+  --indigo:#2c4a7a;--on:#ffffff;--ok:#1f7a5c;--okbg:#d8efe6;--bad:#a8431f;--badbg:#f6e0d6;
+  --serif:&quot;Noto Serif TC&quot;,&quot;Songti TC&quot;,&quot;PMingLiU&quot;,serif;--sans:&quot;Noto Sans TC&quot;,&quot;PingFang TC&quot;,&quot;Microsoft JhengHei&quot;,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=&quot;light&quot;]){
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}}
+:root[data-theme=&quot;dark&quot;]{
+  --paper:#12181f;--card:#1b242e;--ink:#e6ebf0;--mute:#9aa8b8;--line:#2e3b49;
+  --indigo:#8fb0e6;--on:#0f1d2e;--ok:#6fd3ab;--okbg:#163a2e;--bad:#f0a07e;--badbg:#432316;color-scheme:dark;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 var(--sans)}
+button,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;style&gt;
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+h1{font:900 clamp(28px,7vw,42px)/1.2 var(--serif);margin:8px 0 4px;letter-spacing:.04em}
+.sub{color:var(--mute);margin:0 0 18px;font-size:15px}
+.ribbon{display:flex;align-items:center;overflow-x:auto;padding:14px 4px 10px;margin:0 0 18px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.ribbon span{position:relative;flex:0 0 auto;padding:0 12px;font:600 15px var(--serif);white-space:nowrap}
+.ribbon span::after{content:&quot;&quot;;position:absolute;right:-1px;top:50%;width:2px;height:12px;margin-top:-6px;background:var(--line)}
+.ribbon span:last-child::after{display:none}
+.ribbon .on{color:var(--indigo)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 18px}
+.panel[hidden]{display:none}
+h2{font:900 24px/1.3 var(--serif);margin:0 0 4px}
+h3{font:600 15px var(--serif);color:var(--mute);letter-spacing:.1em;margin:18px 0 6px}
+.hint{color:var(--mute);margin:0 0 16px;font-size:15px}
+.btn{padding:10px 20px;border-radius:10px;border:2px solid var(--indigo);background:var(--indigo);color:var(--on);font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--indigo)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn:focus-visible,.opt:focus-visible,.chc:focus-visible,.inp:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 4px}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:12px 0 4px}
+.chc{text-align:left;padding:14px;border:2px solid var(--line);border-radius:12px;background:var(--paper);cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.chc:hover{border-color:var(--indigo)}
+.chc .no{font:700 13px var(--serif);color:var(--mute);letter-spacing:.1em}
+.chc .nm{font:600 18px/1.4 var(--serif)}
+.chc .bs{font-size:14px;color:var(--mute)}
+.chc .bs b{color:var(--ink)}
+.chc.done{border-color:var(--ok)}
+.one{font:600 19px/1.6 var(--serif);margin:6px 0 4px;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper)}
+.pl{margin:0;padding-left:1.2em}
+.pl li{margin:4px 0}
+.mm{margin:0;padding-left:1.2em;color:var(--ok);font-weight:500}
+.mm li{margin:4px 0}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:0 0 12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--indigo);transition:width .3s}
+.qno{font:600 14px var(--serif);color:var(--mute);letter-spacing:.08em}
+.q{font:600 20px/1.6 var(--serif);margin:4px 0 14px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{text-align:left;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--indigo)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.fillrow{display:flex;gap:8px;flex-wrap:wrap}
+.inp{flex:1 1 180px;min-width:0;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);font-size:18px}
+.inp.ok{border-color:var(--ok);background:var(--okbg)}
+.inp.bad{border-color:var(--bad);background:var(--badbg)}
+.fb{margin:14px 0 0}
+.fb[hidden]{display:none}
+.verdict{font:900 20px var(--serif);margin:0 0 4px}
+.verdict.ok{color:var(--ok)}
+.verdict.bad{color:var(--bad)}
+.ans{margin:0 0 10px;font-weight:700}
+.blk{margin:8px 0 0;padding:10px 14px;border-left:4px solid var(--indigo);background:var(--paper);font-size:16px}
+.blk b{display:block;font:600 13px var(--serif);letter-spacing:.12em;color:var(--mute);margin-bottom:2px}
+.blk.m{border-left-color:var(--ok)}
+.blk.t{border-left-color:var(--bad)}
+.score{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.score li{padding:2px 10px;border:1px solid var(--line);border-radius:99px}
+.end{text-align:center;padding:6px 0 0}
+.end .big{font:900 52px var(--serif);color:var(--indigo);margin:0}
+.miss{text-align:left;margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.miss li{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.miss .mq{font-weight:700;margin:0 0 4px}
+.miss .ma{color:var(--ok);font-weight:700;margin:0 0 4px}
+.note{margin:18px 0 0;font-size:13.5px;color:var(--mute)}
+@media (max-width:520px){.panel{padding:16px 14px}}
+
+.wl{margin:0;padding:0}
+.note2{margin:6px 0 0;font-size:13.5px;color:var(--mute)}
+.btn.sm{padding:8px 14px;font-size:15px}
+.actions .grow{flex:1}
+&lt;/style&gt;
+
+&lt;main class=&quot;wrap&quot;&gt;
+  &lt;h1&gt;國二上公民 章節闖關&lt;/h1&gt;
+  &lt;p class=&quot;sub&quot;&gt;翰林版 八年級上學期，民主政治的運作，六章各自練習。題目是依常考重點原創的，不是歷年原題。&lt;/p&gt;
+
+  &lt;section class=&quot;panel&quot; id=&quot;home&quot;&gt;
+    &lt;h2&gt;選一章開始&lt;/h2&gt;
+    &lt;p class=&quot;hint&quot;&gt;先點章名看重點，再開始練習。答對答錯都會告訴你怎麼想、怎麼記。&lt;/p&gt;
+    &lt;div class=&quot;chs&quot; id=&quot;chs&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;actions&quot;&gt;&lt;button class=&quot;btn&quot; id=&quot;wb&quot; disabled&gt;錯題本&lt;/button&gt;&lt;button class=&quot;btn ghost&quot; id=&quot;wl&quot; disabled&gt;看錯題清單&lt;/button&gt;&lt;button class=&quot;btn ghost&quot; id=&quot;mix&quot;&gt;全部混合挑戰（隨機 12 題）&lt;/button&gt;&lt;/div&gt;
+    &lt;p class=&quot;note&quot; id=&quot;mixBest&quot;&gt;&lt;/p&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;panel&quot; id=&quot;chap&quot; hidden&gt;
+    &lt;p class=&quot;qno&quot; id=&quot;cNo&quot;&gt;&lt;/p&gt;
+    &lt;h2 id=&quot;cName&quot;&gt;&lt;/h2&gt;
+    &lt;p class=&quot;one&quot; id=&quot;cOne&quot;&gt;&lt;/p&gt;
+    &lt;h3&gt;重點&lt;/h3&gt;
+    &lt;ul class=&quot;pl&quot; id=&quot;cPts&quot;&gt;&lt;/ul&gt;
+    &lt;h3&gt;口訣&lt;/h3&gt;
+    &lt;ul class=&quot;mm&quot; id=&quot;cMem&quot;&gt;&lt;/ul&gt;
+    &lt;div class=&quot;actions&quot;&gt;
+      &lt;button class=&quot;btn&quot; id=&quot;cGo&quot;&gt;開始練習&lt;/button&gt;
+      &lt;button class=&quot;btn ghost&quot; id=&quot;cBack&quot;&gt;回章列表&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;panel&quot; id=&quot;play&quot; hidden&gt;
+    &lt;ul class=&quot;score&quot; aria-label=&quot;戰績&quot;&gt;
+      &lt;li&gt;答對 &lt;b id=&quot;sOk&quot;&gt;0&lt;/b&gt;&lt;/li&gt;
+      &lt;li&gt;答錯 &lt;b id=&quot;sBad&quot;&gt;0&lt;/b&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;div class=&quot;bar&quot; aria-hidden=&quot;true&quot;&gt;&lt;i id=&quot;pBar&quot; style=&quot;width:0%&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+    &lt;p class=&quot;qno&quot; id=&quot;qNo&quot;&gt;&lt;/p&gt;
+    &lt;p class=&quot;q&quot; id=&quot;qText&quot;&gt;&lt;/p&gt;
+    &lt;div id=&quot;qBody&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;fb&quot; id=&quot;fb&quot; hidden aria-live=&quot;polite&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;actions&quot;&gt;&lt;button class=&quot;btn ghost&quot; id=&quot;prevBtn&quot; hidden&gt;上一題&lt;/button&gt;&lt;button class=&quot;btn&quot; id=&quot;nextBtn&quot; hidden&gt;下一題&lt;/button&gt;&lt;button class=&quot;btn ghost sm&quot; id=&quot;quitBtn&quot;&gt;回首頁&lt;/button&gt;&lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;panel&quot; id=&quot;wlp&quot; hidden&gt;
+    &lt;h2&gt;錯題清單&lt;/h2&gt;
+    &lt;p class=&quot;hint&quot;&gt;這裡是你答錯、還沒答對過的題。再答對一次，就會從清單拿掉。紀錄存在這個瀏覽器裡。&lt;/p&gt;
+    &lt;div id=&quot;wlBody&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;actions&quot;&gt;&lt;button class=&quot;btn&quot; id=&quot;wlGo&quot;&gt;練習這些錯題&lt;/button&gt;&lt;button class=&quot;btn ghost&quot; id=&quot;wlBack&quot;&gt;回首頁&lt;/button&gt;&lt;button class=&quot;btn ghost sm&quot; id=&quot;wlClr&quot;&gt;清除全部紀錄&lt;/button&gt;&lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;panel&quot; id=&quot;end&quot; hidden&gt;
+    &lt;div class=&quot;end&quot;&gt;
+      &lt;h2 id=&quot;eTitle&quot;&gt;完成&lt;/h2&gt;
+      &lt;p class=&quot;big&quot; id=&quot;eScore&quot;&gt;0/0&lt;/p&gt;
+      &lt;p class=&quot;hint&quot; id=&quot;eMsg&quot;&gt;&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div id=&quot;eMiss&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;actions&quot; style=&quot;justify-content:center&quot;&gt;
+      &lt;button class=&quot;btn&quot; id=&quot;eWrong&quot; hidden&gt;只練錯的題&lt;/button&gt;
+      &lt;button class=&quot;btn ghost&quot; id=&quot;eAgain&quot;&gt;再玩一次&lt;/button&gt;
+      &lt;button class=&quot;btn ghost&quot; id=&quot;eHome&quot;&gt;回章列表&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+
+&lt;script&gt;
+/* 題庫：選擇題 o 的第一個選項是正確答案（顯示時會打亂）；填空題 t:&#x27;f&#x27;，a 是可接受的答案 */
+var CH=[
+{name:&#x27;國家與民主治理&#x27;,
+ one:&#x27;國家有四個要素；政府是國家的治理機構。民主的核心是主權在民，人民可以參與政策。&#x27;,
+ pts:[&#x27;國家四要素：人民、領土、政府、主權。&#x27;,&#x27;國家和政府不同：政府是治理國家的機構，可以更換；國家的領土和人民不會因為政府換人就消失。&#x27;,&#x27;民主政治的特色：主權在民、多數決同時尊重少數、人民可以透過選舉更換政府。&#x27;,&#x27;民主治理：政府訂政策前，要給人民表達意見的機會，例如公聽會、座談、陳情。&#x27;],
+ mem:[&#x27;國家四要素：人、地、政府、主權。&#x27;,&#x27;政府會換，國家還在。&#x27;,&#x27;主權在民。&#x27;],
+ qs:[
+ {q:&#x27;下列哪一項不是國家的四要素之一？&#x27;,o:[&#x27;政黨&#x27;,&#x27;人民&#x27;,&#x27;領土&#x27;,&#x27;主權&#x27;],tip:&#x27;國家四要素是人民、領土、政府、主權。政黨不是構成國家的要素。&#x27;,mem:&#x27;人地府權。&#x27;},
+ {q:&#x27;選舉後換了新的執政團隊，這代表什麼？&#x27;,o:[&#x27;政府換人了，國家還是同一個國家&#x27;,&#x27;國家換成新國家&#x27;,&#x27;領土改變&#x27;,&#x27;人民換掉了&#x27;],tip:&#x27;政府是治理的機構，會更換；國家是長期存在的。&#x27;,mem:&#x27;政府會換，國家不換。&#x27;},
+ {q:&#x27;「主權在民」是什麼意思？&#x27;,o:[&#x27;國家最高的權力屬於全體人民&#x27;,&#x27;只有總統才有權力&#x27;,&#x27;主權屬於政黨&#x27;,&#x27;主權屬於軍隊&#x27;],tip:&#x27;民主國家的權力來自人民，人民透過選舉等方式行使。&#x27;,mem:&#x27;權力來自人民。&#x27;},
+ {q:&#x27;民主國家的「多數決」要注意什麼？&#x27;,o:[&#x27;要同時尊重少數人的權利&#x27;,&#x27;少數人不必被尊重&#x27;,&#x27;多數永遠對&#x27;,&#x27;多數決就是投票決定一切&#x27;],tip:&#x27;多數決是做決定的方法，但不能侵害少數人的基本權利。&#x27;,mem:&#x27;多數決，也要尊重少數。&#x27;},
+ {q:&#x27;政府在訂定重要政策前，舉辦公聽會，主要目的是什麼？&#x27;,o:[&#x27;讓人民表達意見，讓決策更周全&#x27;,&#x27;拖延時間&#x27;,&#x27;讓官員休息&#x27;,&#x27;只是形式，沒有作用&#x27;],tip:&#x27;民主治理要讓人民有參與和表達意見的機會。&#x27;,mem:&#x27;政策前，先聽人民。&#x27;},
+ {q:&#x27;下列哪一個是民主政府和專制政府的差別？&#x27;,o:[&#x27;民主政府可由人民透過選舉更換&#x27;,&#x27;民主政府沒有法律&#x27;,&#x27;專制政府一定比較有效率&#x27;,&#x27;民主政府沒有領導人&#x27;],tip:&#x27;民主的關鍵：人民有管道更換執政者。&#x27;,mem:&#x27;人民能換掉政府＝民主。&#x27;},
+ {q:&#x27;下列哪個說法正確？&#x27;,o:[&#x27;政府是國家的一部分，用來治理國家&#x27;,&#x27;政府就是國家&#x27;,&#x27;國家就是總統&#x27;,&#x27;政府永遠不會換&#x27;],tip:&#x27;政府只是治理的機構，不等於國家。&#x27;,mem:&#x27;政府≠國家。&#x27;},
+ {q:&#x27;「人民」在國家要素裡是指什麼？&#x27;,o:[&#x27;構成國家的全體國民&#x27;,&#x27;只有當官的人&#x27;,&#x27;只有有錢人&#x27;,&#x27;只有投票的人&#x27;],tip:&#x27;人民是國家的組成者，不分職業和身分。&#x27;,mem:&#x27;人民＝國民。&#x27;},
+ {t:&#x27;f&#x27;,q:&#x27;國家四要素是人民、領土、政府，還有什麼？（填兩個字）&#x27;,a:[&#x27;主權&#x27;],s:&#x27;主權&#x27;,tip:&#x27;主權是國家對內最高、對外獨立的權力。&#x27;,mem:&#x27;人地府權。&#x27;}
+ ]},
+{name:&#x27;法治社會&#x27;,
+ one:&#x27;法治就是依法律來治理，人人（包括掌權的人）都要守法；法律也有高低位階。&#x27;,
+ pts:[&#x27;法治：依法律治理，人人守法，包括政府官員；人治：依統治者個人想法治理。&#x27;,&#x27;法治的好處：規則公開、可預期、比較公平。&#x27;,&#x27;法律位階：憲法 ＞ 法律 ＞ 命令。&#x27;,&#x27;下位階的規定不能牴觸上位階的規定：命令不能牴觸法律，法律不能牴觸憲法。&#x27;,&#x27;法律由立法院制定，總統公布；命令由行政機關訂定。&#x27;],
+ mem:[&#x27;憲法最大，法律次之，命令最小。&#x27;,&#x27;下位不能違反上位。&#x27;,&#x27;法律由立法院通過。&#x27;],
+ qs:[
+ {q:&#x27;法治和人治最大的差別是什麼？&#x27;,o:[&#x27;法治依法律，人治依統治者個人意志&#x27;,&#x27;法治沒有領導人&#x27;,&#x27;人治比較公平&#x27;,&#x27;法治只管人民&#x27;],tip:&#x27;法治：人人守法，連掌權者也要守；人治容易因人而異。&#x27;,mem:&#x27;法治看法律，人治看人。&#x27;},
+ {q:&#x27;法律位階由高到低，正確的是？&#x27;,o:[&#x27;憲法、法律、命令&#x27;,&#x27;法律、憲法、命令&#x27;,&#x27;命令、法律、憲法&#x27;,&#x27;憲法、命令、法律&#x27;],tip:&#x27;憲法是國家最高的法，法律不能違反憲法，命令不能違反法律。&#x27;,mem:&#x27;憲、法、命。&#x27;},
+ {q:&#x27;行政機關訂的命令，如果和法律牴觸，會怎樣？&#x27;,o:[&#x27;不能適用（無效）&#x27;,&#x27;以命令為準&#x27;,&#x27;兩個都有效&#x27;,&#x27;法律失效&#x27;],tip:&#x27;位階低的不能違反位階高的。&#x27;,mem:&#x27;命令不能違反法律。&#x27;},
+ {q:&#x27;我國的「法律」是由哪個機關制定的？&#x27;,o:[&#x27;立法院&#x27;,&#x27;行政院&#x27;,&#x27;司法院&#x27;,&#x27;監察院&#x27;],tip:&#x27;立法院是最高立法機關，通過後由總統公布。&#x27;,mem:&#x27;法律＝立法院。&#x27;},
+ {q:&#x27;下列哪一項是法治社會的特色？&#x27;,o:[&#x27;政府官員也要依法行事&#x27;,&#x27;官員可以不受法律限制&#x27;,&#x27;法律只用來管人民&#x27;,&#x27;規則可以隨時由首長決定&#x27;],tip:&#x27;法治要求所有人，包括掌權者，都受法律拘束。&#x27;,mem:&#x27;人人守法，包含官員。&#x27;},
+ {q:&#x27;一條法律違反憲法，會怎樣？&#x27;,o:[&#x27;不能有效&#x27;,&#x27;還是有效&#x27;,&#x27;只有部分人要遵守&#x27;,&#x27;自動變成命令&#x27;],tip:&#x27;憲法是最高位階，法律不能違反。&#x27;,mem:&#x27;法律不能違憲。&#x27;},
+ {q:&#x27;法治的好處，下列何者最正確？&#x27;,o:[&#x27;規則公開，大家可以預期結果&#x27;,&#x27;官員說了算&#x27;,&#x27;不用規則&#x27;,&#x27;讓少數人得利&#x27;],tip:&#x27;法律事先公布，大家知道怎麼做會有什麼結果。&#x27;,mem:&#x27;可預期、較公平。&#x27;},
+ {q:&#x27;「依統治者個人想法決定怎麼處理」，這比較接近哪一種？&#x27;,o:[&#x27;人治&#x27;,&#x27;法治&#x27;,&#x27;民主&#x27;,&#x27;自治&#x27;],tip:&#x27;沒有固定規則，看掌權者心情，是人治。&#x27;,mem:&#x27;看人決定＝人治。&#x27;},
+ {t:&#x27;f&#x27;,q:&#x27;依法律來治理國家，叫做什麼？（填兩個字）&#x27;,a:[&#x27;法治&#x27;],s:&#x27;法治&#x27;,tip:&#x27;相反是人治。&#x27;,mem:&#x27;依法＝法治。&#x27;}
+ ]},
+{name:&#x27;權利保障與權力分立&#x27;,
+ one:&#x27;憲法是保障人民權利的書，也限制政府權力。權力分開、互相制衡，才不容易濫權。&#x27;,
+ pts:[&#x27;憲法被稱為人民權利的保障書；政府的權力要依憲法規定。&#x27;,&#x27;權力分立：把政府的權力分給不同機關，互相制衡，防止濫用權力。&#x27;,&#x27;三權：行政、立法、司法。我國中央政府是行政、立法、司法、考試、監察五個機關（五院）。&#x27;,&#x27;人民基本權利例如：平等權、自由權（如言論自由）、參政權（如投票）。&#x27;,&#x27;限制人民的權利，要有正當理由，並且要以法律規定。&#x27;],
+ mem:[&#x27;憲法保障人權，限制政府。&#x27;,&#x27;權力分開，互相制衡。&#x27;,&#x27;限制人權，要有理由、要有法律。&#x27;],
+ qs:[
+ {q:&#x27;為什麼說憲法是「人民權利的保障書」？&#x27;,o:[&#x27;它規定人民的基本權利，也限制政府的權力&#x27;,&#x27;它只規定人民的義務&#x27;,&#x27;它是政府的命令&#x27;,&#x27;它規定誰可以當官&#x27;],tip:&#x27;憲法一方面保障權利，一方面限制政府，避免侵害人民。&#x27;,mem:&#x27;保障人民，限制政府。&#x27;},
+ {q:&#x27;實施「權力分立與制衡」，最主要目的是什麼？&#x27;,o:[&#x27;防止權力集中、被濫用&#x27;,&#x27;讓政府沒有效率&#x27;,&#x27;讓人民不必投票&#x27;,&#x27;讓法官決定一切&#x27;],tip:&#x27;權力分給不同機關，互相監督，就不容易被濫用。&#x27;,mem:&#x27;分權，防濫權。&#x27;},
+ {q:&#x27;一般所說的「三權」是指哪三個？&#x27;,o:[&#x27;行政、立法、司法&#x27;,&#x27;總統、立法、監察&#x27;,&#x27;考試、監察、司法&#x27;,&#x27;行政、考試、監察&#x27;],tip:&#x27;行政執行、立法訂法、司法審判。我國另外有考試和監察，合成五權。&#x27;,mem:&#x27;行立司。&#x27;},
+ {q:&#x27;「言論自由」屬於哪一類基本權利？&#x27;,o:[&#x27;自由權&#x27;,&#x27;平等權&#x27;,&#x27;參政權&#x27;,&#x27;社會權&#x27;],tip:&#x27;表達意見、信仰、居住遷徙等，都屬於自由權。&#x27;,mem:&#x27;說話、信仰＝自由。&#x27;},
+ {q:&#x27;「年滿一定年齡的公民可以投票」屬於哪一類權利？&#x27;,o:[&#x27;參政權&#x27;,&#x27;自由權&#x27;,&#x27;平等權&#x27;,&#x27;財產權&#x27;],tip:&#x27;參與政治，如選舉、罷免，是參政權。&#x27;,mem:&#x27;投票＝參政。&#x27;},
+ {q:&#x27;「在法律之前，人人平等」是什麼權利的精神？&#x27;,o:[&#x27;平等權&#x27;,&#x27;參政權&#x27;,&#x27;受益權&#x27;,&#x27;自由權&#x27;],tip:&#x27;不因性別、種族、宗教、階級等不同而被不合理對待。&#x27;,mem:&#x27;一視同仁＝平等。&#x27;},
+ {q:&#x27;政府要限制人民的某項權利，下列何者正確？&#x27;,o:[&#x27;要有正當理由，且依法律規定&#x27;,&#x27;首長認為需要就可以&#x27;,&#x27;只要多數人同意就可以&#x27;,&#x27;不用任何規定&#x27;],tip:&#x27;限制人權必須有正當理由，且要以法律為依據。&#x27;,mem:&#x27;有理由，要依法。&#x27;},
+ {q:&#x27;三權分立若失去制衡，最可能發生什麼？&#x27;,o:[&#x27;權力被濫用，侵害人民&#x27;,&#x27;政府效率一定變好&#x27;,&#x27;人民更自由&#x27;,&#x27;法律不用遵守&#x27;],tip:&#x27;沒有制衡，權力集中就容易濫用。&#x27;,mem:&#x27;沒制衡，易濫權。&#x27;},
+ {t:&#x27;f&#x27;,q:&#x27;我國中央政府有行政、立法、司法、考試和什麼五個機關？（填兩個字）&#x27;,a:[&#x27;監察&#x27;],s:&#x27;監察&#x27;,tip:&#x27;五院：行政院、立法院、司法院、考試院、監察院。&#x27;,mem:&#x27;行立司考監。&#x27;}
+ ]},
+{name:&#x27;中央政府&#x27;,
+ one:&#x27;我國中央政府有總統和五院。要記每個機關做什麼事。&#x27;,
+ pts:[&#x27;總統是國家元首，由人民直接選舉產生，任期 4 年，可連任一次。&#x27;,&#x27;行政院是最高行政機關，院長由總統任命。&#x27;,&#x27;立法院是最高立法機關，立法委員由人民選出，任期 4 年。&#x27;,&#x27;司法院是最高司法機關，掌管審判（法院）和憲法的解釋與審理。&#x27;,&#x27;考試院掌管考試和公務人員的任用；監察院行使彈劾、糾舉、糾正和審計等職權。&#x27;],
+ mem:[&#x27;行政院執行、立法院訂法、司法院審判。&#x27;,&#x27;考試院管考試，監察院管糾舉彈劾。&#x27;,&#x27;總統任期 4 年。&#x27;],
+ qs:[
+ {q:&#x27;我國的「國家元首」是誰？&#x27;,o:[&#x27;總統&#x27;,&#x27;行政院長&#x27;,&#x27;立法院長&#x27;,&#x27;司法院長&#x27;],tip:&#x27;總統是國家元首，代表國家。行政院長是最高行政機關首長。&#x27;,mem:&#x27;元首＝總統。&#x27;},
+ {q:&#x27;我國最高的行政機關是哪個？&#x27;,o:[&#x27;行政院&#x27;,&#x27;立法院&#x27;,&#x27;司法院&#x27;,&#x27;考試院&#x27;],tip:&#x27;行政院負責執行法律、推動政策。&#x27;,mem:&#x27;執行＝行政院。&#x27;},
+ {q:&#x27;負責制定法律的是哪個機關？&#x27;,o:[&#x27;立法院&#x27;,&#x27;行政院&#x27;,&#x27;監察院&#x27;,&#x27;考試院&#x27;],tip:&#x27;立法院審查法案、預算，是最高立法機關。&#x27;,mem:&#x27;訂法＝立法院。&#x27;},
+ {q:&#x27;法院審理案件，屬於哪個院系統？&#x27;,o:[&#x27;司法院&#x27;,&#x27;立法院&#x27;,&#x27;行政院&#x27;,&#x27;考試院&#x27;],tip:&#x27;司法院負責審判，各級法院屬於司法系統。&#x27;,mem:&#x27;審判＝司法院。&#x27;},
+ {q:&#x27;負責辦理公務人員考試的是哪個院？&#x27;,o:[&#x27;考試院&#x27;,&#x27;監察院&#x27;,&#x27;行政院&#x27;,&#x27;司法院&#x27;],tip:&#x27;考試院掌管考試、銓敘等。&#x27;,mem:&#x27;考試＝考試院。&#x27;},
+ {q:&#x27;負責彈劾公務人員的是哪個院？&#x27;,o:[&#x27;監察院&#x27;,&#x27;考試院&#x27;,&#x27;立法院&#x27;,&#x27;行政院&#x27;],tip:&#x27;監察院有彈劾、糾舉、糾正和審計權，用來監督公務人員。&#x27;,mem:&#x27;彈劾＝監察院。&#x27;},
+ {q:&#x27;總統是怎麼產生的？&#x27;,o:[&#x27;由人民直接選舉&#x27;,&#x27;由立法院選出&#x27;,&#x27;由行政院長指定&#x27;,&#x27;由法官選出&#x27;],tip:&#x27;我國總統由人民直接選舉產生。&#x27;,mem:&#x27;總統民選。&#x27;},
+ {q:&#x27;行政院長是怎麼來的？&#x27;,o:[&#x27;由總統任命&#x27;,&#x27;由人民直接選舉&#x27;,&#x27;由立法院抽籤&#x27;,&#x27;由司法院推選&#x27;],tip:&#x27;行政院長由總統任命。&#x27;,mem:&#x27;院長由總統任。&#x27;},
+ {t:&#x27;f&#x27;,q:&#x27;我國總統的任期是幾年？（填數字）&#x27;,a:[&#x27;4&#x27;,&#x27;四&#x27;,&#x27;４&#x27;],s:&#x27;4&#x27;,tip:&#x27;任期 4 年，連選得連任一次。&#x27;,mem:&#x27;4 年一任。&#x27;}
+ ]},
+{name:&#x27;地方政府&#x27;,
+ one:&#x27;地方有直轄市和縣（市），要有地方首長和地方議會。地方自治讓地方的事由地方決定。&#x27;,
+ pts:[&#x27;我國地方政府分為直轄市、縣（市）。縣以下還有鄉（鎮、市）等。&#x27;,&#x27;地方首長：直轄市長、縣（市）長，由人民選出，任期 4 年。&#x27;,&#x27;地方議會：直轄市議會、縣（市）議會，負責審預算、訂自治法規，由議員組成。&#x27;,&#x27;地方自治：地方的事，原則上由地方自己決定，但不能違反法律。&#x27;,&#x27;中央和地方事務分工：國防、外交等是中央；地方的公共交通、市區建設等多由地方處理。&#x27;],
+ mem:[&#x27;地方：首長＋議會。&#x27;,&#x27;地方自治規定，不能違反法律。&#x27;,&#x27;國防外交歸中央。&#x27;],
+ qs:[
+ {q:&#x27;下列哪一個是我國的地方政府層級？&#x27;,o:[&#x27;直轄市、縣（市）&#x27;,&#x27;只有縣&#x27;,&#x27;只有鄉鎮&#x27;,&#x27;只有省&#x27;],tip:&#x27;現行地方政府：直轄市、縣（市）、再往下有鄉（鎮、市）。&#x27;,mem:&#x27;直轄市＋縣市。&#x27;},
+ {q:&#x27;直轄市的行政首長稱為什麼？&#x27;,o:[&#x27;市長&#x27;,&#x27;縣長&#x27;,&#x27;院長&#x27;,&#x27;署長&#x27;],tip:&#x27;直轄市是市長；縣是縣長；縣轄市也有市長。&#x27;,mem:&#x27;直轄市→市長。&#x27;},
+ {q:&#x27;縣（市）議會的主要工作是什麼？&#x27;,o:[&#x27;審預算、制定地方自治法規&#x27;,&#x27;執行中央政策&#x27;,&#x27;審判案件&#x27;,&#x27;考試用人&#x27;],tip:&#x27;議會是地方的立法和監督機關。&#x27;,mem:&#x27;議會＝審預算、訂自治法規。&#x27;},
+ {q:&#x27;地方自治的意思最接近下列哪一項？&#x27;,o:[&#x27;地方的事務由地方自己決定&#x27;,&#x27;地方可以不守法律&#x27;,&#x27;地方不需要經費&#x27;,&#x27;中央完全不管&#x27;],tip:&#x27;地方有自己的組織和權限，但不能違反法律。&#x27;,mem:&#x27;地方事，地方管。&#x27;},
+ {q:&#x27;地方政府訂的自治法規，不能違反什麼？&#x27;,o:[&#x27;法律和憲法&#x27;,&#x27;地方習慣&#x27;,&#x27;市長心情&#x27;,&#x27;鄰近縣市的規定&#x27;],tip:&#x27;位階比法律低，所以不能抵觸。&#x27;,mem:&#x27;下位不能違反上位。&#x27;},
+ {q:&#x27;下列哪一項事務主要是中央政府負責？&#x27;,o:[&#x27;國防&#x27;,&#x27;社區公園&#x27;,&#x27;縣市內公車路線&#x27;,&#x27;路燈維修&#x27;],tip:&#x27;國防、外交等是全國性的事務，由中央負責。&#x27;,mem:&#x27;全國性＝中央。&#x27;},
+ {q:&#x27;縣（市）長是怎麼產生的？&#x27;,o:[&#x27;由人民選舉&#x27;,&#x27;由總統指定&#x27;,&#x27;由議會議長指定&#x27;,&#x27;由法院選出&#x27;],tip:&#x27;地方首長由人民選舉產生，任期 4 年。&#x27;,mem:&#x27;地方首長民選。&#x27;},
+ {q:&#x27;地方政府的組成有哪兩部分？&#x27;,o:[&#x27;行政首長和議會&#x27;,&#x27;總統和議會&#x27;,&#x27;法院和監察院&#x27;,&#x27;考試院和議會&#x27;],tip:&#x27;地方行政首長負責執行，議會負責審議和監督。&#x27;,mem:&#x27;首長＋議會。&#x27;},
+ {t:&#x27;f&#x27;,q:&#x27;地方首長（市長、縣長）的任期是幾年？（填數字）&#x27;,a:[&#x27;4&#x27;,&#x27;四&#x27;,&#x27;４&#x27;],s:&#x27;4&#x27;,tip:&#x27;任期 4 年。&#x27;,mem:&#x27;4 年。&#x27;}
+ ]},
+{name:&#x27;政治參與&#x27;,
+ one:&#x27;人民可以用投票、連署、參加團體等方式參與政治。選舉要公平，有四大原則。&#x27;,
+ pts:[&#x27;政治參與：人民用各種方式影響公共事務，例如投票、參加公聽會、陳情、連署、加入政黨或團體。&#x27;,&#x27;投票是最常見的政治參與方式。&#x27;,&#x27;公平選舉的原則：普通（符合資格的人都可投）、平等（一人一票）、直接（直接投給候選人）、無記名（秘密投票）。&#x27;,&#x27;不只選舉，平時也可以關心公共事務、參與討論。&#x27;],
+ mem:[&#x27;普、平、直、無記名。&#x27;,&#x27;一人一票。&#x27;,&#x27;參與不只投票。&#x27;],
+ qs:[
+ {q:&#x27;下列哪一種屬於政治參與？&#x27;,o:[&#x27;參加公聽會表達意見&#x27;,&#x27;在家睡覺&#x27;,&#x27;只在朋友間抱怨&#x27;,&#x27;只看電視不討論&#x27;],tip:&#x27;政治參與是用實際的方式影響公共事務，例如公聽會、陳情、投票。&#x27;,mem:&#x27;有行動才是參與。&#x27;},
+ {q:&#x27;「一人一票」符合選舉的哪個原則？&#x27;,o:[&#x27;平等&#x27;,&#x27;普通&#x27;,&#x27;直接&#x27;,&#x27;無記名&#x27;],tip:&#x27;每個人票數一樣，票票等值，就是平等。&#x27;,mem:&#x27;一人一票＝平等。&#x27;},
+ {q:&#x27;「符合資格的公民，不因性別、財產等區別而都能投票」是哪個原則？&#x27;,o:[&#x27;普通&#x27;,&#x27;平等&#x27;,&#x27;直接&#x27;,&#x27;無記名&#x27;],tip:&#x27;普通＝資格符合的人都能投。&#x27;,mem:&#x27;人人有資格＝普通。&#x27;},
+ {q:&#x27;投票時不寫姓名，是為了什麼？&#x27;,o:[&#x27;保護投票人的自由，避免被施壓&#x27;,&#x27;節省紙張&#x27;,&#x27;讓計票更快&#x27;,&#x27;讓候選人知道誰投他&#x27;],tip:&#x27;無記名（秘密）投票，才能依自己的想法選。&#x27;,mem:&#x27;無記名保護自由。&#x27;},
+ {q:&#x27;「選民自己親自把票投給候選人，不是由別人轉投」是哪個原則？&#x27;,o:[&#x27;直接&#x27;,&#x27;普通&#x27;,&#x27;平等&#x27;,&#x27;無記名&#x27;],tip:&#x27;直接＝由選民直接選出，不經過中間人轉投。&#x27;,mem:&#x27;不經轉手＝直接。&#x27;},
+ {q:&#x27;下列哪一項不屬於選舉的四大原則？&#x27;,o:[&#x27;公開&#x27;,&#x27;普通&#x27;,&#x27;平等&#x27;,&#x27;直接&#x27;],tip:&#x27;四大原則：普通、平等、直接、無記名。「公開」與無記名相反。&#x27;,mem:&#x27;普平直無記名。&#x27;},
+ {q:&#x27;除了投票，下列哪一種也是政治參與的方式？&#x27;,o:[&#x27;連署支持一項提案&#x27;,&#x27;拒絕所有公共事務&#x27;,&#x27;只在網路匿名罵人&#x27;,&#x27;不關心也不討論&#x27;],tip:&#x27;連署、陳情、參加團體，都是理性的參與方式。&#x27;,mem:&#x27;連署、陳情也算。&#x27;},
+ {q:&#x27;為什麼說「投票是重要的政治參與」？&#x27;,o:[&#x27;人民可以選出代表、表達意見&#x27;,&#x27;因為一定會贏&#x27;,&#x27;因為能領錢&#x27;,&#x27;因為不投會被罰&#x27;],tip:&#x27;投票讓人民決定由誰代表自己做決策。&#x27;,mem:&#x27;投票＝表達意見。&#x27;},
+ {t:&#x27;f&#x27;,q:&#x27;「普通、平等、直接」和什麼投票，合稱選舉四原則？（填四個字）&#x27;,a:[&#x27;無記名&#x27;,&#x27;無記名投票&#x27;],s:&#x27;無記名&#x27;,tip:&#x27;普通、平等、直接、無記名。&#x27;,mem:&#x27;普平直無記名。&#x27;}
+ ]}
+];
+&lt;/script&gt;
+
+&lt;script&gt;
+(function(){
+var $=function(id){return document.getElementById(id)};
+var S=null;
+var best={};
+function loadBest(){try{best=JSON.parse(localStorage.getItem(&#x27;v3best&#x27;)||&#x27;{}&#x27;)||{}}catch(e){best={}}}
+function saveBest(){try{localStorage.setItem(&#x27;v3best&#x27;,JSON.stringify(best))}catch(e){}}
+var log={};
+function loadLog(){try{log=JSON.parse(localStorage.getItem(&#x27;v3log&#x27;)||&#x27;{}&#x27;)||{}}catch(e){log={}}}
+function saveLog(){try{localStorage.setItem(&#x27;v3log&#x27;,JSON.stringify(log))}catch(e){}}
+function qid(it){return it.ch+&#x27;|&#x27;+it.q.q}
+function rec(it,ok){var id=qid(it),r=log[id]||{n:0,w:0};r.n++;if(!ok)r.w++;r.last=ok?&#x27;ok&#x27;:&#x27;bad&#x27;;r.d=Date.now();log[id]=r;saveLog()}
+function fixLog(it){var r=log[qid(it)];if(r){r.last=&#x27;ok&#x27;;if(r.w&gt;0)r.w--;saveLog()}}
+function wrongItems(){var r=[];allQs().forEach(function(it){var l=log[qid(it)];if(l&amp;&amp;l.last===&#x27;bad&#x27;)r.push(it)});return r}
+function wcount(i){var n=0;wrongItems().forEach(function(it){if(it.ch===i)n++});return n?&#x27;待複習 &#x27;+n+&#x27; 題 · &#x27;:&#x27;&#x27;}
+function updWb(){var n=wrongItems().length;$(&#x27;wb&#x27;).textContent=&#x27;錯題本（&#x27;+n+&#x27; 題）&#x27;;$(&#x27;wb&#x27;).disabled=!n;$(&#x27;wl&#x27;).disabled=!n}
+function renderWl(){var l=wrongItems(),h=&#x27;&#x27;;
+  if(!l.length){h=&#x27;&lt;p class=&quot;hint&quot;&gt;目前沒有待複習的錯題。&lt;/p&gt;&#x27;}
+  else{h=&#x27;&lt;ul class=&quot;miss&quot;&gt;&#x27;;l.forEach(function(it){var q=it.q,a=q.t===&#x27;f&#x27;?q.s:q.o[0],lg=log[qid(it)];
+    h+=&#x27;&lt;li&gt;&lt;p class=&quot;qno&quot;&gt;&#x27;+NL(it.ch)+&#x27;&lt;/p&gt;&lt;p class=&quot;mq&quot;&gt;&#x27;+esc(q.q)+&#x27;&lt;/p&gt;&lt;p class=&quot;ma&quot;&gt;正確答案：&#x27;+esc(a)+&#x27;&lt;/p&gt;&lt;div class=&quot;blk&quot;&gt;&lt;b&gt;怎麼想&lt;/b&gt;&#x27;+esc(q.tip)+&#x27;&lt;/div&gt;&lt;div class=&quot;blk m&quot;&gt;&lt;b&gt;記憶方法&lt;/b&gt;&#x27;+esc(q.mem)+&#x27;&lt;/div&gt;&lt;p class=&quot;note2&quot;&gt;累積答錯 &#x27;+lg.w+&#x27; 次&lt;/p&gt;&lt;/li&gt;&#x27;});h+=&#x27;&lt;/ul&gt;&#x27;}
+  $(&#x27;wlBody&#x27;).innerHTML=h;$(&#x27;wlGo&#x27;).hidden=!l.length}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i&gt;0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function norm(s){return String(s).normalize(&#x27;NFKC&#x27;).replace(/[\s\u3000。，、．.]/g,&#x27;&#x27;)}
+function esc(s){return String(s).replace(/&amp;/g,&#x27;&amp;amp;&#x27;).replace(/&lt;/g,&#x27;&amp;lt;&#x27;).replace(/&gt;/g,&#x27;&amp;gt;&#x27;)}
+var views=[&#x27;home&#x27;,&#x27;chap&#x27;,&#x27;play&#x27;,&#x27;end&#x27;,&#x27;wlp&#x27;];
+function show(v){views.forEach(function(x){$(x).hidden=(x!==v)});window.scrollTo(0,0)}
+
+function renderHome(){
+  var box=$(&#x27;chs&#x27;);box.innerHTML=&#x27;&#x27;;
+  CH.forEach(function(c,i){
+    var b=document.createElement(&#x27;button&#x27;);b.className=&#x27;chc&#x27;;b.type=&#x27;button&#x27;;
+    var bs=best[i];
+    if(bs!=null){b.classList.add(&#x27;done&#x27;)}
+    b.innerHTML=&#x27;&lt;span class=&quot;no&quot;&gt;&#x27;+NL(i)+&#x27;&lt;/span&gt;&lt;span class=&quot;nm&quot;&gt;&#x27;+esc(c.name)+&#x27;&lt;/span&gt;&lt;span class=&quot;bs&quot;&gt;&#x27;+c.qs.length+&#x27; 題 · &#x27;+wcount(i)+(bs!=null?&#x27;最佳 &lt;b&gt;&#x27;+bs+&#x27;/&#x27;+c.qs.length+&#x27;&lt;/b&gt;&#x27;:&#x27;還沒玩過&#x27;)+&#x27;&lt;/span&gt;&#x27;;
+    b.addEventListener(&#x27;click&#x27;,function(){openChap(i)});
+    box.appendChild(b);
+  });
+  $(&#x27;mixBest&#x27;).textContent=best.mix!=null?&#x27;混合挑戰最佳：&#x27;+best.mix+&#x27;/12&#x27;:&#x27;&#x27;;
+  updWb();
+}
+function openChap(i){
+  var c=CH[i];S={chap:i};
+  $(&#x27;cNo&#x27;).textContent=NL(i);
+  $(&#x27;cName&#x27;).textContent=c.name;
+  $(&#x27;cOne&#x27;).textContent=c.one;
+  $(&#x27;cPts&#x27;).innerHTML=c.pts.map(function(p){return &#x27;&lt;li&gt;&#x27;+esc(p)+&#x27;&lt;/li&gt;&#x27;}).join(&#x27;&#x27;);
+  $(&#x27;cMem&#x27;).innerHTML=c.mem.map(function(p){return &#x27;&lt;li&gt;&#x27;+esc(p)+&#x27;&lt;/li&gt;&#x27;}).join(&#x27;&#x27;);
+  $(&#x27;cGo&#x27;).textContent=&#x27;開始練習（&#x27;+c.qs.length+&#x27; 題）&#x27;;
+  show(&#x27;chap&#x27;);
+}
+function allQs(){var r=[];CH.forEach(function(c,i){c.qs.forEach(function(q){r.push({q:q,ch:i})})});return r}
+function startQuiz(items,mode,chap){
+  items.forEach(function(it){it.res=null;it.ord=null;it.hs=0});
+  S={items:items,i:0,ok:0,bad:0,missed:[],mode:mode,chap:chap,answered:false};
+  $(&#x27;sOk&#x27;).textContent=&#x27;0&#x27;;$(&#x27;sBad&#x27;).textContent=&#x27;0&#x27;;
+  show(&#x27;play&#x27;);renderQ();
+}
+function NL(i){return &#x27;第 &#x27;+[&#x27;一&#x27;,&#x27;二&#x27;,&#x27;三&#x27;,&#x27;四&#x27;,&#x27;五&#x27;,&#x27;六&#x27;,&#x27;七&#x27;,&#x27;八&#x27;,&#x27;九&#x27;,&#x27;十&#x27;][i]+&#x27; 章&#x27;}
+function label(it){return NL(it.ch)}
+function renderQ(){
+  var it=S.items[S.i],q=it.q;S.answered=false;
+  $(&#x27;pBar&#x27;).style.width=(S.i/S.items.length*100)+&#x27;%&#x27;;
+  $(&#x27;qNo&#x27;).textContent=&#x27;第 &#x27;+(S.i+1)+&#x27; / &#x27;+S.items.length+&#x27; 題 · &#x27;+label(it)+(q.t===&#x27;f&#x27;?&#x27; · 填空&#x27;:&#x27;&#x27;);
+  $(&#x27;qText&#x27;).textContent=q.q;
+  $(&#x27;fb&#x27;).hidden=true;$(&#x27;fb&#x27;).innerHTML=&#x27;&#x27;;
+  $(&#x27;nextBtn&#x27;).hidden=true;$(&#x27;prevBtn&#x27;).hidden=(S.i===0);
+  var body=$(&#x27;qBody&#x27;);body.innerHTML=&#x27;&#x27;;
+  if(q.t===&#x27;f&#x27;){
+    var row=document.createElement(&#x27;div&#x27;);row.className=&#x27;fillrow&#x27;;
+    var inp=document.createElement(&#x27;input&#x27;);inp.type=&#x27;text&#x27;;inp.className=&#x27;inp&#x27;;inp.id=&#x27;fin&#x27;;inp.setAttribute(&#x27;autocomplete&#x27;,&#x27;off&#x27;);inp.setAttribute(&#x27;aria-label&#x27;,&#x27;你的答案&#x27;);inp.placeholder=&#x27;輸入答案&#x27;;
+    var go=document.createElement(&#x27;button&#x27;);go.type=&#x27;button&#x27;;go.className=&#x27;btn&#x27;;go.textContent=&#x27;送出&#x27;;
+    row.appendChild(inp);row.appendChild(go);body.appendChild(row);
+    var send=function(){if(S.answered)return;if(!inp.value.trim()){inp.focus();return}answerFill(it,inp,go)};
+    go.addEventListener(&#x27;click&#x27;,send);
+    inp.addEventListener(&#x27;keydown&#x27;,function(e){if(e.key===&#x27;Enter&#x27;){e.preventDefault();send()}});
+    inp.focus();
+  }else{
+    if(!it.ord)it.ord=shuffle(q.o.map(function(t,k){return k}));var opts=it.ord.map(function(k){return{t:q.o[k],ok:k===0}});
+    var wrap=document.createElement(&#x27;div&#x27;);wrap.className=&#x27;opts&#x27;;
+    opts.forEach(function(o){
+      var b=document.createElement(&#x27;button&#x27;);b.type=&#x27;button&#x27;;b.className=&#x27;opt&#x27;;b.textContent=o.t;b._ok=o.ok;
+      b.addEventListener(&#x27;click&#x27;,function(){answerMc(it,b,wrap)});
+      wrap.appendChild(b);
+    });
+    body.appendChild(wrap);
+  }
+  if(it.res)restore(it);
+}
+function restore(it){var q=it.q,r=it.res;S.answered=true;
+  if(q.t===&#x27;f&#x27;){var inp=$(&#x27;fin&#x27;);inp.value=r.pick;inp.disabled=true;inp.classList.add(r.ok?&#x27;ok&#x27;:&#x27;bad&#x27;);var g=inp.nextSibling;if(g)g.disabled=true;feedback(r.ok,q.s,q)}
+  else{Array.prototype.forEach.call($(&#x27;qBody&#x27;).firstChild.children,function(b){b.disabled=true;if(b._ok)b.classList.add(&#x27;ok&#x27;);else if(b.textContent===r.pick)b.classList.add(&#x27;bad&#x27;)});feedback(r.ok,q.o[0],q)}
+  afterAnswer()}
+function feedback(ok,ansText,q){
+  var h=&#x27;&lt;p class=&quot;verdict &#x27;+(ok?&#x27;ok&#x27;:&#x27;bad&#x27;)+&#x27;&quot;&gt;&#x27;+(ok?&#x27;答對了&#x27;:&#x27;答錯了，沒關係，看看怎麼想&#x27;)+&#x27;&lt;/p&gt;&#x27;;
+  h+=&#x27;&lt;p class=&quot;ans&quot;&gt;正確答案：&#x27;+esc(ansText)+&#x27;&lt;/p&gt;&#x27;;
+  h+=&#x27;&lt;div class=&quot;blk&quot;&gt;&lt;b&gt;解題技巧&lt;/b&gt;&#x27;+esc(q.tip)+&#x27;&lt;/div&gt;&#x27;;
+  h+=&#x27;&lt;div class=&quot;blk m&quot;&gt;&lt;b&gt;記憶方法&lt;/b&gt;&#x27;+esc(q.mem)+&#x27;&lt;/div&gt;&#x27;;
+  if(q.trap){h+=&#x27;&lt;div class=&quot;blk t&quot;&gt;&lt;b&gt;容易錯&lt;/b&gt;&#x27;+esc(q.trap)+&#x27;&lt;/div&gt;&#x27;}
+  var fb=$(&#x27;fb&#x27;);fb.innerHTML=h;fb.hidden=false;
+}
+function afterAnswer(){
+  var last=S.i===S.items.length-1;
+  var nb=$(&#x27;nextBtn&#x27;);nb.textContent=last?&#x27;看結果&#x27;:&#x27;下一題&#x27;;nb.hidden=false;nb.focus();
+}
+function mark(ok,it){
+  S.answered=true;
+  if(ok){S.ok++}else{S.bad++;S.missed.push(it)}
+  rec(it,ok);
+  $(&#x27;sOk&#x27;).textContent=S.ok;$(&#x27;sBad&#x27;).textContent=S.bad;
+}
+function answerMc(it,btn,wrap){
+  if(S.answered)return;
+  var ok=!!btn._ok;
+  Array.prototype.forEach.call(wrap.children,function(b){
+    b.disabled=true;
+    if(b._ok)b.classList.add(&#x27;ok&#x27;);
+    else if(b===btn)b.classList.add(&#x27;bad&#x27;);
+  });
+  it.res={ok:ok,pick:btn.textContent};
+  mark(ok,it);
+  feedback(ok,it.q.o[0],it.q);
+  afterAnswer();
+}
+function answerFill(it,inp,go){
+  var v=norm(inp.value);
+  var ok=it.q.a.some(function(a){return norm(a)===v});
+  inp.disabled=true;go.disabled=true;
+  inp.classList.add(ok?&#x27;ok&#x27;:&#x27;bad&#x27;);
+  it.res={ok:ok,pick:inp.value};
+  mark(ok,it);
+  feedback(ok,it.q.s,it.q);
+  if(!ok){
+    var fix=document.createElement(&#x27;button&#x27;);fix.type=&#x27;button&#x27;;fix.className=&#x27;btn ghost&#x27;;fix.textContent=&#x27;我的答案意思一樣，算我對&#x27;;
+    fix.addEventListener(&#x27;click&#x27;,function(){
+      if(S.bad&gt;0){S.bad--;S.ok++;if(it.res)it.res.ok=true;fixLog(it);var k=S.missed.indexOf(it);if(k&gt;=0)S.missed.splice(k,1)}
+      $(&#x27;sOk&#x27;).textContent=S.ok;$(&#x27;sBad&#x27;).textContent=S.bad;
+      fix.disabled=true;fix.textContent=&#x27;已改成答對&#x27;;
+      var vd=document.querySelector(&#x27;#fb .verdict&#x27;);if(vd){vd.className=&#x27;verdict ok&#x27;;vd.textContent=&#x27;答對了（你自己判斷）&#x27;}
+      inp.classList.remove(&#x27;bad&#x27;);inp.classList.add(&#x27;ok&#x27;);
+    });
+    $(&#x27;fb&#x27;).appendChild(fix);
+  }
+  afterAnswer();
+}
+function next(){
+  if(!S.answered)return;
+  if(S.i===S.items.length-1){finish();return}
+  S.i++;renderQ();
+}
+function finish(){
+  var n=S.items.length;
+  $(&#x27;pBar&#x27;).style.width=&#x27;100%&#x27;;
+  var retry=S.mode===&#x27;wrong&#x27;;
+  $(&#x27;eTitle&#x27;).textContent=retry?&#x27;錯題練習完成&#x27;:(S.mode===&#x27;mix&#x27;?&#x27;混合挑戰完成&#x27;:NL(S.chap)+&#x27;完成&#x27;);
+  $(&#x27;eScore&#x27;).textContent=S.ok+&#x27;/&#x27;+n;
+  var r=S.ok/n,msg;
+  if(r&gt;=0.9)msg=&#x27;很熟了。可以換下一章，或做混合挑戰。&#x27;;
+  else if(r&gt;=0.6)msg=&#x27;不錯。把下面錯的題看一遍，再玩一次會更穩。&#x27;;
+  else msg=&#x27;先回去看這章的重點和口訣，再玩一次。&#x27;;
+  $(&#x27;eMsg&#x27;).textContent=msg;
+  if(!retry){
+    var key=S.mode===&#x27;mix&#x27;?&#x27;mix&#x27;:S.chap;
+    if(best[key]==null||S.ok&gt;best[key]){best[key]=S.ok;saveBest()}
+  }
+  var m=$(&#x27;eMiss&#x27;);
+  if(S.missed.length){
+    var h=&#x27;&lt;h3&gt;這次錯的題&lt;/h3&gt;&lt;ul class=&quot;miss&quot;&gt;&#x27;;
+    S.missed.forEach(function(it){
+      var q=it.q,a=q.t===&#x27;f&#x27;?q.s:q.o[0];
+      h+=&#x27;&lt;li&gt;&lt;p class=&quot;mq&quot;&gt;&#x27;+esc(q.q)+&#x27;&lt;/p&gt;&lt;p class=&quot;ma&quot;&gt;正確答案：&#x27;+esc(a)+&#x27;&lt;/p&gt;&lt;div class=&quot;blk&quot;&gt;&lt;b&gt;解題技巧&lt;/b&gt;&#x27;+esc(q.tip)+&#x27;&lt;/div&gt;&lt;div class=&quot;blk m&quot;&gt;&lt;b&gt;記憶方法&lt;/b&gt;&#x27;+esc(q.mem)+&#x27;&lt;/div&gt;&lt;/li&gt;&#x27;;
+    });
+    h+=&#x27;&lt;/ul&gt;&#x27;;m.innerHTML=h;
+  }else{m.innerHTML=&#x27;&#x27;}
+  $(&#x27;eWrong&#x27;).hidden=!S.missed.length;
+  S.final={items:S.items,mode:S.mode,chap:S.chap,missed:S.missed.slice()};
+  show(&#x27;end&#x27;);
+}
+function chapItems(i){return shuffle(CH[i].qs.map(function(q){return{q:q,ch:i}}))}
+$(&#x27;cGo&#x27;).addEventListener(&#x27;click&#x27;,function(){startQuiz(chapItems(S.chap),&#x27;chap&#x27;,S.chap)});
+$(&#x27;cBack&#x27;).addEventListener(&#x27;click&#x27;,function(){renderHome();show(&#x27;home&#x27;)});
+$(&#x27;mix&#x27;).addEventListener(&#x27;click&#x27;,function(){startQuiz(shuffle(allQs()).slice(0,12),&#x27;mix&#x27;,null)});
+$(&#x27;nextBtn&#x27;).addEventListener(&#x27;click&#x27;,next);
+$(&#x27;eHome&#x27;).addEventListener(&#x27;click&#x27;,function(){renderHome();show(&#x27;home&#x27;)});
+$(&#x27;eAgain&#x27;).addEventListener(&#x27;click&#x27;,function(){
+  var f=S.final;
+  if(f.mode===&#x27;mix&#x27;)startQuiz(shuffle(allQs()).slice(0,12),&#x27;mix&#x27;,null);
+  else if(f.mode===&#x27;wrong&#x27;&amp;&amp;f.items.length){startQuiz(shuffle(f.items),&#x27;wrong&#x27;,f.chap)}
+  else startQuiz(chapItems(f.chap),&#x27;chap&#x27;,f.chap);
+});
+$(&#x27;eWrong&#x27;).addEventListener(&#x27;click&#x27;,function(){
+  var f=S.final;
+  startQuiz(shuffle(f.missed),&#x27;wrong&#x27;,f.chap);
+});
+$(&#x27;prevBtn&#x27;).addEventListener(&#x27;click&#x27;,function(){if(S.i&gt;0){S.i--;renderQ()}});
+$(&#x27;quitBtn&#x27;).addEventListener(&#x27;click&#x27;,function(){renderHome();show(&#x27;home&#x27;)});
+$(&#x27;wb&#x27;).addEventListener(&#x27;click&#x27;,function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),&#x27;wrong&#x27;,null)});
+$(&#x27;wl&#x27;).addEventListener(&#x27;click&#x27;,function(){renderWl();show(&#x27;wlp&#x27;)});
+$(&#x27;wlGo&#x27;).addEventListener(&#x27;click&#x27;,function(){var l=wrongItems();if(l.length)startQuiz(shuffle(l),&#x27;wrong&#x27;,null)});
+$(&#x27;wlBack&#x27;).addEventListener(&#x27;click&#x27;,function(){renderHome();show(&#x27;home&#x27;)});
+$(&#x27;wlClr&#x27;).addEventListener(&#x27;click&#x27;,function(){if(confirm(&#x27;確定要清除全部答題紀錄嗎？清掉就找不回來。&#x27;)){log={};saveLog();best={};saveBest();renderWl();renderHome()}});
+loadBest();loadLog();renderHome();show(&#x27;home&#x27;);
+})();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></section>
+</main>
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg';
+var IC={
+mountain:'<path class="i1" d="M4 50L22 14L32 32L40 22L56 50Z"/><path class="is" d="M16 26l6-5 6 7"/>',
+river:'<path class="i3" d="M6 8h48v44H6z" opacity=".4"/><path class="is" d="M16 6c18 8-12 14 4 24s-8 14 6 24"/><path class="is" d="M34 6c10 10-10 14 2 24s-4 14 10 24"/>',
+rain:'<path class="i1" d="M16 34a10 10 0 0 1 2-20a14 14 0 0 1 26 4a9 9 0 0 1-2 16z"/><path class="is" d="M18 42l-3 8M30 42l-3 8M42 42l-3 8"/>',
+sun:'<circle class="i2" cx="30" cy="30" r="11"/><path class="is" d="M30 6v8M30 46v8M6 30h8M46 30h8M13 13l6 6M41 41l6 6M47 13l-6 6M19 41l-6 6"/>',
+snow:'<path class="is" d="M30 6v48M8 18l44 24M8 42l44-24"/><circle class="id" cx="30" cy="30" r="3"/>',
+people:'<circle class="i2" cx="20" cy="16" r="8"/><path class="i1" d="M6 52c0-16 28-16 28 0z"/><circle class="i2" cx="42" cy="22" r="7"/><path class="i1" d="M32 52c0-13 24-13 24 0z"/>',
+city:'<rect class="i1" x="6" y="22" width="16" height="32"/><rect class="i2" x="24" y="8" width="18" height="46"/><rect class="i1" x="44" y="28" width="12" height="26"/><path class="is" d="M30 16h6M30 26h6M30 36h6M10 30h8M10 40h8"/>',
+wheat:'<path class="is" d="M30 54V14"/><path class="i2" d="M30 18c-8-2-10-8-10-12c8 0 10 6 10 12zM30 18c8-2 10-8 10-12c-8 0-10 6-10 12zM30 30c-8-2-10-8-10-12c8 0 10 6 10 12zM30 30c8-2 10-8 10-12c-8 0-10 6-10 12zM30 42c-8-2-10-8-10-12c8 0 10 6 10 12zM30 42c8-2 10-8 10-12c-8 0-10 6-10 12z"/>',
+rice:'<path class="i3" d="M4 38h52c0 12-10 18-26 18S4 50 4 38z"/><path class="is" d="M14 34c2-14 8-22 16-26M30 34c0-12 4-20 12-24M44 34c-2-8-6-14-12-18"/>',
+factory:'<path class="i1" d="M6 54V28l14 8V28l14 8V28l14 8V12h8v42z"/><path class="is" d="M16 46h6M30 46h6M44 46h6"/>',
+ship:'<path class="i1" d="M6 38h48l-8 14H14z"/><path class="is" d="M30 36V8l16 22H30M22 36V16L10 36"/><path class="is" d="M2 56c6-4 10 4 16 0s10 4 16 0 10 4 16 0 6 2 8 0"/>',
+train:'<rect class="i1" x="10" y="8" width="40" height="36" rx="10"/><rect class="i2" x="16" y="14" width="28" height="14" rx="3"/><circle class="id" cx="20" cy="36" r="3"/><circle class="id" cx="40" cy="36" r="3"/><path class="is" d="M14 54l6-10M46 54l-6-10M8 54h44"/>',
+quake:'<path class="is" d="M4 30l8-10 6 18 8-24 6 26 8-20 6 12 8-4"/><path class="i1" d="M4 44h52v10H4z"/><path class="is" d="M20 44l4 10M38 44l-4 10"/>',
+wave:'<path class="is" d="M2 22c6-8 10 8 16 0s10 8 16 0 10 8 16 0 6 4 8 0M2 36c6-8 10 8 16 0s10 8 16 0 10 8 16 0 6 4 8 0M2 50c6-8 10 8 16 0s10 8 16 0 10 8 16 0 6 4 8 0"/>',
+cow:'<path class="i2" d="M10 22h34l8 6v14H44v10h-6V42H22v10h-6V42H8V28z"/><path class="is" d="M44 22l4-8M14 22l-4-8M50 30h.1"/><path class="i1" d="M20 28h8v6h-8z"/>',
+tree:'<path class="i3" d="M30 6L12 32h10L8 50h44L38 32h10z"/><path class="i2" d="M26 50h8v6h-8z"/>',
+desert:'<circle class="i2" cx="44" cy="14" r="8"/><path class="i2" d="M2 52c8-14 16-22 26-14c8 6 14 4 30 14z"/><path class="is" d="M2 56h56"/>',
+yak:'<path class="i1" d="M8 20c-2 8 0 14 4 14l2 16h6l-1-12h18l-1 12h6l3-16c8 0 10-10 6-18-2 6-6 8-12 8H20c-4 0-8-2-12-4z"/><path class="is" d="M8 20c-4-4-6-8-4-12M44 20c4-4 6-8 4-12"/>',
+camel:'<path class="i2" d="M6 30c4-2 6 2 10 0 2-6 6-8 10-4 2-6 8-6 10 0 4-4 8 0 8 6l8-12 2 4-6 12-2 18h-6l-2-14H22l-2 14h-6l-2-18z"/>',
+coin:'<circle class="i2" cx="30" cy="30" r="22"/><circle class="is" cx="30" cy="30" r="15"/><path class="is" d="M30 20v20M24 26h12M24 34h12"/>',
+book:'<path class="i1" d="M6 10h20c4 0 4 4 4 4v40s0-4-4-4H6zM54 10H34c-4 0-4 4-4 4v40s0-4 4-4h20z"/>',
+flag:'<path class="is" d="M14 6v50"/><path class="i2" d="M14 8h34l-8 12 8 12H14z"/>',
+house:'<path class="i1" d="M8 30L30 8l22 22v24H8z"/><path class="i2" d="M24 54V38h12v16z"/>',
+plane:'<path class="i1" d="M54 8L6 28l16 6 6 18 8-12 14 8z"/><path class="is" d="M22 34L54 8"/>',
+compass:'<circle class="i1" cx="30" cy="30" r="24"/><path class="i2" d="M30 10l7 20-7 20-7-20z"/><circle class="id" cx="30" cy="30" r="3"/>',
+baby:'<circle class="i2" cx="30" cy="22" r="14"/><path class="i1" d="M10 56c0-18 40-18 40 0z"/><path class="is" d="M24 22h.1M36 22h.1M25 28c3 3 7 3 10 0"/>',
+elder:'<circle class="i2" cx="30" cy="16" r="10"/><path class="i1" d="M16 54c0-18 28-18 28 0z"/><path class="is" d="M46 26v30M44 26h6M22 16h.1M34 16h.1"/>',
+truck:'<path class="i1" d="M4 16h30v26H4zM34 24h14l8 10v8H34z"/><circle class="i2" cx="16" cy="46" r="6"/><circle class="i2" cx="44" cy="46" r="6"/>',
+chip:'<rect class="i1" x="14" y="14" width="32" height="32" rx="4"/><rect class="i2" x="22" y="22" width="16" height="16"/><path class="is" d="M20 6v8M30 6v8M40 6v8M20 46v8M30 46v8M40 46v8M6 20h8M6 30h8M6 40h8M46 20h8M46 30h8M46 40h8"/>',
+car:'<path class="i1" d="M6 38l6-14h36l6 14v8H6z"/><circle class="i2" cx="18" cy="46" r="6"/><circle class="i2" cx="44" cy="46" r="6"/><path class="is" d="M16 28h28"/>',
+temple:'<path class="i1" d="M4 24L30 8l26 16z"/><path class="i2" d="M10 28h40v6H10z"/><path class="is" d="M16 34v20M30 34v20M44 34v20M6 54h48"/>',
+fish:'<path class="i1" d="M6 30c10-14 26-14 36 0c-10 14-26 14-36 0zM42 30l12-10v20z"/><circle class="id" cx="18" cy="27" r="2.5"/>',
+fuji:'<path class="i1" d="M2 52L24 12h12l22 40z"/><path class="i2" d="M16 28l8-16h12l8 16-8-4-6 4-6-4z"/>',
+map:'<path class="i1" d="M6 12l16-4 16 6 16-4v38l-16 4-16-6-16 4z"/><path class="is" d="M22 8v38M38 14v38"/>',
+leaf:'<path class="i3" d="M10 50C8 24 24 8 52 8c0 28-16 44-42 42z"/><path class="is" d="M10 50L40 20"/>',
+smoke:'<path class="i1" d="M14 54V30h14v24zM34 54V22h14v32z"/><path class="is" d="M20 24c-6-6 6-8 0-14M40 16c-6-6 6-8 0-14"/>'
+};
+IC['eye']='<path class="i1" d="M4 30Q30 8 56 30Q30 52 4 30Z"/><circle class="i2" cx="30" cy="30" r="9"/><circle class="id" cx="30" cy="30" r="3.5"/>';
+IC['ear']='<path class="i1" d="M18 24a12 12 0 0 1 24 0c0 10-8 12-8 20a7 7 0 0 1-14 0"/><path class="is" d="M30 26a4 4 0 0 1 8 0c0 4-4 5-4 8"/>';
+IC['nose']='<path class="i1" d="M30 6L20 40c-2 6 4 10 10 10s12-4 10-10z"/><circle class="id" cx="25" cy="43" r="2"/><circle class="id" cx="35" cy="43" r="2"/>';
+IC['mouth']='<path class="i1" d="M6 24c8-8 40-8 48 0c-4 22-44 22-48 0z"/><path class="i2" d="M20 36c4 10 16 10 20 0z"/>';
+IC['hand']='<path class="i1" d="M14 30V16a4 4 0 0 1 8 0v10V10a4 4 0 0 1 8 0v16V12a4 4 0 0 1 8 0v16V20a4 4 0 0 1 8 0v18c0 12-8 18-18 18s-14-6-18-14z"/>';
+IC['lotus']='<path class="i2" d="M30 48C16 46 8 36 8 26c10 0 18 6 22 14c4-8 12-14 22-14c0 10-8 20-22 22z"/><path class="i1" d="M30 46C22 38 22 22 30 8c8 14 8 30 0 38z"/><path class="is" d="M8 54h44"/>';
+IC['chrys']='<circle class="i2" cx="30" cy="26" r="7"/><path class="is" d="M30 4v12M30 36v8M8 26h12M40 26h12M14 10l8 8M38 34l8 6M46 10l-8 8M22 34l-8 6"/><path class="is" d="M30 44v14"/>';
+IC['peony']='<circle class="i2" cx="30" cy="30" r="22"/><circle class="i1" cx="30" cy="30" r="14"/><circle class="i2" cx="30" cy="30" r="6"/>';
+IC['bird']='<path class="i1" d="M6 34c10-14 28-16 40-6l8-4-4 12c-4 14-20 22-34 16z"/><circle class="id" cx="40" cy="27" r="2.2"/><path class="is" d="M28 52l-4 6M36 50l-2 8"/>';
+IC['scroll']='<rect class="i2" x="12" y="6" width="36" height="48" rx="4"/><path class="is" d="M20 20h20M20 30h20M20 40h12"/>';
+IC['pen']='<path class="i1" d="M8 52l4-14L40 10l10 10L22 48z"/><path class="is" d="M34 16l10 10"/>';
+IC['heart']='<path class="i2" d="M30 52C8 36 6 18 18 12c6-3 10 0 12 6c2-6 6-9 12-6c12 6 10 24-12 40z"/>';
+IC['clock']='<circle class="i1" cx="30" cy="30" r="22"/><path class="is" d="M30 16v15l10 6"/>';
+IC['question']='<circle class="i1" cx="30" cy="30" r="22"/><path class="is" d="M23 24c0-6 14-6 14 1c0 6-7 6-7 12"/><circle class="id" cx="30" cy="45" r="2.5"/>';
+IC['scale']='<path class="is" d="M30 8v42M14 52h32M12 16h36"/><path class="i2" d="M4 32l8-16 8 16z"/><path class="i2" d="M40 32l8-16 8 16z"/>';
+IC['drop']='<path class="i1" d="M30 6C20 22 14 30 14 38a16 16 0 0 0 32 0C46 30 40 22 30 6z"/>';
+IC['speech']='<path class="i1" d="M8 10h44v30H28l-10 10V40H8z"/><path class="is" d="M16 20h28M16 30h18"/>';
+IC['vote']='<rect class="i1" x="8" y="26" width="44" height="28" rx="3"/><path class="i2" d="M20 26l4-14 16 4-4 10z"/><path class="is" d="M16 40h28"/>';
+IC['gavel']='<path class="i2" d="M10 20l16-10 14 18-16 10z"/><path class="is" d="M32 34l18 18M8 54h24"/>';
+IC['bldg']='<path class="i1" d="M6 24L30 8l24 16z"/><path class="i2" d="M12 24v26M24 24v26M36 24v26M48 24v26"/><path class="is" d="M6 54h48"/>';
+IC['crown']='<path class="i2" d="M8 44L6 16l14 14 10-20 10 20 14-14-2 28z"/><path class="is" d="M8 52h44"/>';
+IC['megaphone']='<path class="i2" d="M8 24h12l24-14v40L20 36H8z"/><path class="is" d="M48 22c6 4 6 12 0 16"/>';
+var DB={"c-ppl": ["人民", [["people", "人民"]], ["構成國家的全體國民。"], ""], "c-land": ["領土", [["map", "領土"]], ["國家的土地、領海和領空。"], ""], "c-gov": ["政府", [["bldg", "政府"]], ["治理國家的機構。政府會因為選舉等而更換。"], "政府≠國家。"], "c-sov": ["主權", [["crown", "主權"]], ["國家對內最高、對外獨立的權力。民主國家主權屬於人民（主權在民）。"], ""], "c-demo": ["民主政治的特色", [["vote", "投票"], ["people", "參與"]], ["主權在民；多數決，同時尊重少數；人民可透過選舉更換執政者。", "民主治理：政府訂政策前，要讓人民表達意見（公聽會、座談、陳情）。"], ""], "c-diff": ["國家和政府不同", [["map", "國家"], ["bldg", "政府"]], ["政府是治理國家的機構，會換；國家有人民、領土、主權，不會因為政府換人而消失。"], ""], "k-c1": ["口訣：人地府權", [["map", "四要素"]], ["國家四要素：人民、領土、政府、主權。"], ""], "l-top": ["憲法", [["book", "憲法"]], ["國家最高位階的法。其他法律、命令不能違反它。"], ""], "l-law": ["法律", [["gavel", "法律"]], ["由立法院制定，總統公布。不能違反憲法。"], ""], "l-ord": ["命令", [["megaphone", "命令"]], ["由行政機關訂定。不能違反法律和憲法。"], ""], "l-rule": ["法治 vs 人治", [["gavel", "法治"], ["crown", "人治"]], ["法治：依法律治理，人人守法，包括官員。", "人治：依統治者個人想法，沒有固定規則。", "法治好處：規則公開、可預期、比較公平。"], ""], "k-l": ["口訣：憲、法、命", [["book", "位階"]], ["位階由高到低：憲法＞法律＞命令。下位階不能違反上位階。"], ""], "r-exe": ["行政", [["bldg", "執行"]], ["執行法律、推動政策（行政院）。"], ""], "r-leg": ["立法", [["gavel", "訂法"]], ["制定法律、審預算（立法院）。"], ""], "r-jud": ["司法", [["gavel", "審判"]], ["審判案件、解釋憲法（司法院）。"], ""], "r-chk": ["制衡", [["scale", "平衡"]], ["權力分給不同機關，互相監督，避免濫用。", "我國還有考試、監察，合稱五權。"], ""], "r-eq": ["平等權", [["people", "平等"]], ["法律之前人人平等，不因性別、種族、宗教、階級而不合理地對待。"], ""], "r-fr": ["自由權", [["megaphone", "言論"]], ["例：言論、信仰、居住遷徙、集會結社。"], ""], "r-pol": ["參政權", [["vote", "投票"]], ["參與政治：選舉、罷免、創制、複決等。"], ""], "r-lim": ["限制人權", [["scale", "限制"]], ["限制人民權利要有正當理由，且依法律規定。"], ""], "k-r": ["口訣：憲法保障人權，分權防濫權", [["book", "憲法"]], ["憲法保障人民權利，也限制政府；權力分立互相制衡。"], ""], "g-pres": ["總統", [["crown", "元首"]], ["國家元首，由人民直接選舉，任期 4 年，連選得連任一次。"], ""], "g-exe": ["行政院", [["bldg", "行政"]], ["最高行政機關，院長由總統任命。"], ""], "g-leg": ["立法院", [["gavel", "立法"]], ["最高立法機關，立法委員由人民選出，任期 4 年。"], ""], "g-jud": ["司法院", [["scale", "司法"]], ["最高司法機關，管審判（各級法院）和憲法的解釋與審理。"], ""], "g-exam": ["考試院", [["book", "考試"]], ["掌管考試、公務人員的任用等。"], ""], "g-sup": ["監察院", [["megaphone", "監察"]], ["行使彈劾、糾舉、糾正和審計等職權，監督公務人員。"], ""], "k-g": ["口訣：行立司考監", [["bldg", "五院"]], ["行政院執行、立法院訂法、司法院審判、考試院管考試、監察院管糾舉彈劾。"], ""], "p-cen": ["中央政府", [["bldg", "中央"]], ["全國性的事務，如國防、外交。"], ""], "p-city": ["直轄市、縣（市）", [["city", "地方"]], ["第一層地方政府。", "直轄市長、縣（市）長由人民選舉，任期 4 年。"], ""], "p-town": ["鄉（鎮、市）", [["house", "鄉鎮"]], ["縣以下的地方政府。"], ""], "p-head": ["地方首長", [["people", "首長"]], ["負責執行地方事務。由人民選出。"], ""], "p-cou": ["地方議會", [["gavel", "議會"]], ["審預算、制定地方自治法規、監督首長。"], ""], "p-self": ["地方自治", [["house", "自治"]], ["地方的事務由地方自己決定，但不能違反法律。"], ""], "k-p": ["口訣：首長加議會", [["people", "首長"], ["gavel", "議會"]], ["地方政府＝首長＋議會；自治法規不能違反法律。"], ""], "v-vote": ["投票", [["vote", "投票"]], ["最常見的政治參與方式。"], ""], "v-other": ["其他參與", [["megaphone", "公聽會"], ["people", "團體"]], ["參加公聽會、陳情、連署、加入政黨或公民團體、關心公共事務。"], ""], "v-pu": ["普通", [["people", "人人"]], ["符合資格的公民都可以投票。"], ""], "v-eq": ["平等", [["scale", "一人一票"]], ["一人一票，票票等值。"], ""], "v-dir": ["直接", [["vote", "直接"]], ["選民直接把票投給候選人。"], ""], "v-sec": ["無記名", [["book", "秘密"]], ["不寫姓名，秘密投票，保護投票人的自由。"], ""], "k-v": ["口訣：普平直無記名", [["vote", "四原則"]], ["選舉四大原則：普通、平等、直接、無記名。"], ""]};
+IC.cannon='<rect class="i1" x="6" y="24" width="38" height="14" rx="5"/><circle class="i2" cx="18" cy="44" r="8"/><path class="is" d="M46 28l8-6M46 34l10 0"/>';
+IC.school='<path class="i1" d="M6 26L30 12l24 14v28H6z"/><path class="i2" d="M24 54V38h12v16z"/><path class="is" d="M30 12V4h8"/>';
+var STICK={};
+function iconSvg(name,sz){return '<svg viewBox="0 0 60 60" width="'+sz+'" height="'+sz+'" aria-hidden="true">'+(IC[name]||'')+'</svg>'}
+/* 彈窗 */
+var lastFocus=null;
+function openMd(k){
+  var d=DB[k];if(!d){return}
+  lastFocus=document.activeElement;
+  document.getElementById('mdt').textContent=d[0];
+  var sc='<svg viewBox="0 0 '+(d[1].length*100)+' 92" role="img" aria-label="示意圖">';
+  d[1].forEach(function(p,i){sc+='<g transform="translate('+(i*100+20)+',2)">'+(IC[p[0]]||'')+'</g><text x="'+(i*100+50)+'" y="86" text-anchor="middle" style="font-size:14px;font-weight:700">'+p[1]+'</text>'});
+  sc+='</svg>';
+  var s=document.getElementById('mds');s.innerHTML=sc;s.style.display=d[1].length?'':'none';
+  var b='';d[2].forEach(function(t){var p=document.createElement('p');p.textContent=t;b+=p.outerHTML});
+  if(d[3]){var kk=document.createElement('div');kk.className='kk';kk.textContent='考試重點：'+d[3];b+=kk.outerHTML}
+  document.getElementById('mdb').innerHTML=b;
+  document.getElementById('md').classList.add('on');
+  document.getElementById('mdx').focus();
+}
+function closeMd(){document.getElementById('md').classList.remove('on');if(lastFocus&&lastFocus.focus){try{lastFocus.focus()}catch(e){}}}
+document.getElementById('mdx').addEventListener('click',closeMd);
+document.getElementById('md').addEventListener('click',function(e){if(e.target===this)closeMd()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeMd()});
+function act(el,k,label){
+  el.setAttribute('tabindex','0');el.setAttribute('role','button');
+  if(!el.getAttribute('aria-label'))el.setAttribute('aria-label',label+'，點開看說明');
+  el.addEventListener('click',function(ev){ev.stopPropagation();openMd(k)});
+  el.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();ev.stopPropagation();openMd(k)}});
+}
+
+Array.prototype.forEach.call(document.querySelectorAll('svg g.hot[data-ic]'),function(g){
+  var r=g.querySelector('rect');if(!r)return;
+  var x=+r.getAttribute('x'),w=+r.getAttribute('width'),y=+r.getAttribute('y');
+  var s=document.createElementNS(NS,'g');s.setAttribute('transform','translate('+(x+w/2-20)+','+(y+6)+') scale(.67)');s.setAttribute('pointer-events','none');s.innerHTML=IC[g.getAttribute('data-ic')]||'';g.appendChild(s);
+});
+/* 圖裡的熱點 */
+Array.prototype.forEach.call(document.querySelectorAll('svg g.hot[data-k]'),function(g){
+  var k=g.getAttribute('data-k');
+  var first=g.firstElementChild;
+  if(first&&first.tagName==='rect'){
+    var cx=+first.getAttribute('x')+(+first.getAttribute('width'))-2,cy=+first.getAttribute('y')+2;
+    var b=document.createElementNS(NS,'circle');b.setAttribute('class','badge');b.setAttribute('cx',cx);b.setAttribute('cy',cy);b.setAttribute('r',9);g.appendChild(b);
+    var pp=document.createElementNS(NS,'path');pp.setAttribute('class','badge-p');pp.setAttribute('d','M'+(cx-4)+' '+cy+'h8M'+cx+' '+(cy-4)+'v8');g.appendChild(pp);
+  }
+  /* 地圖上的小圖貼紙 */
+  if(STICK[k]){
+    var pin=g.querySelector('circle.pin');
+    if(pin){var x=+pin.getAttribute('cx'),y=+pin.getAttribute('cy');
+      var s=document.createElementNS(NS,'g');s.setAttribute('transform','translate('+(x-17)+','+(y+10)+') scale(.6)');s.setAttribute('pointer-events','none');s.innerHTML=IC[STICK[k]];g.appendChild(s)}
+  }
+  act(g,k,g.getAttribute('aria-label')||k);
+  if(!DB[k])console.error('缺說明：'+k);
+});
+/* 卡片和口訣 */
+Array.prototype.forEach.call(document.querySelectorAll('.cd[data-k],.kz li[data-k]'),function(el){
+  var k=el.getAttribute('data-k');el.classList.add('hot2');
+  var t=(el.querySelector('b')||el).textContent.trim();
+  var ic=el.getAttribute('data-ic');
+  if(ic&&el.classList.contains('cd')){
+    var w=document.createElement('div');w.style.cssText='float:right;margin:0 0 4px 8px';w.innerHTML=iconSvg(ic,46);el.insertBefore(w,el.firstChild);
+  }
+  var pl=document.createElement('span');pl.className='plus';pl.textContent='＋';pl.setAttribute('aria-hidden','true');(el.querySelector('b')||el).appendChild(pl);
+  act(el,k,t);
+  if(!DB[k])console.error('缺說明：'+k);
+});
+/* 總覽卡片：跳章 */
+Array.prototype.forEach.call(document.querySelectorAll('#c0 .cd[data-go]'),function(c){
+  var i=c.getAttribute('data-go');c.classList.add('hot2');c.setAttribute('tabindex','0');c.setAttribute('role','button');
+  var w=document.createElement('div');w.style.cssText='float:right;margin:0 0 4px 8px';w.innerHTML=iconSvg(c.getAttribute('data-ic'),46);c.insertBefore(w,c.firstChild);
+  c.addEventListener('click',function(){show(i)});
+  c.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();show(i)}});
+});
+Array.prototype.forEach.call(document.querySelectorAll('figure'),function(f){f.addEventListener('click',function(){f.classList.toggle('zoom')})});
+var btns=document.querySelectorAll('#nav button'),secs=document.querySelectorAll('section.ch');
+function show(k){
+  Array.prototype.forEach.call(secs,function(s,i){s.classList.toggle('on',i==k)});
+  Array.prototype.forEach.call(btns,function(b){b.setAttribute('aria-selected',b.getAttribute('data-k')==k?'true':'false')});
+  window.scrollTo(0,0);
+  try{localStorage.setItem('cv-last',String(k))}catch(e){}
+}
+Array.prototype.forEach.call(btns,function(b){b.addEventListener('click',function(){show(b.getAttribute('data-k'))})});
+Array.prototype.forEach.call(document.querySelectorAll('[data-nav]'),function(b){b.addEventListener('click',function(){show(b.getAttribute('data-nav'))})});
+try{var l=localStorage.getItem('cv-last');if(l&&/^[0-9]$/.test(l))show(l)}catch(e){}
+window.__DB=DB;
+})();
+</script>
+</body>
+</html>
